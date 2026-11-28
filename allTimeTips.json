@@ -1,14 +1,14 @@
 {
   "data_type": "all_time_tips",
-  "last_updated": "2026-11-28T23:16:07.488923+00:00",
-  "last_updated_timestamp": 1795907767,
+  "last_updated": "2026-11-28T23:26:07.567556+00:00",
+  "last_updated_timestamp": 1795908367,
   "summary": {
-    "total_tips_sent": 5372,
-    "total_amount_sent": 121979.34999999999,
+    "total_tips_sent": 5373,
+    "total_amount_sent": 121980.34999999999,
     "by_type": {
       "milestone": {
-        "total_amount": 30605.7,
-        "tip_count": 4163
+        "total_amount": 30606.7,
+        "tip_count": 4164
       },
       "monthly_leaderboard": {
         "total_amount": 31835.0,
@@ -2195,6 +2195,19 @@
       "total_received": 3.0
     },
     {
+      "user_id": "f726cbf9-075c-4a2e-8ba9-05817aa24172",
+      "username": "Calabaza333",
+      "tips_by_type": {
+        "milestone": {
+          "amount": 3.0,
+          "count": 3,
+          "first_tip": "2026-10-31T23:05:04.883054",
+          "latest_tip": "2026-11-28T23:17:34.174137"
+        }
+      },
+      "total_received": 3.0
+    },
+    {
       "user_id": "943097ba-d9be-456e-9059-3ceb0ec6ad81",
       "username": "vipa1",
       "tips_by_type": {
@@ -2229,19 +2242,6 @@
           "count": 2,
           "first_tip": "2026-08-20T19:03:21.941602",
           "latest_tip": "2026-08-20T19:03:57.421014"
-        }
-      },
-      "total_received": 2.0
-    },
-    {
-      "user_id": "f726cbf9-075c-4a2e-8ba9-05817aa24172",
-      "username": "Calabaza333",
-      "tips_by_type": {
-        "milestone": {
-          "amount": 2.0,
-          "count": 2,
-          "first_tip": "2026-10-31T23:05:04.883054",
-          "latest_tip": "2026-11-27T21:33:25.470253"
         }
       },
       "total_received": 2.0
@@ -2773,8 +2773,8 @@
       "tip_type": "milestone",
       "month": 11,
       "year": 2026,
-      "amount": 1.0,
-      "count": 1,
+      "amount": 2.0,
+      "count": 2,
       "period_key": "2026-11"
     },
     {
