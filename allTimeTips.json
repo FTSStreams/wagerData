@@ -1,10 +1,10 @@
 {
   "data_type": "all_time_tips",
-  "last_updated": "2026-11-29T00:46:07.282527+00:00",
-  "last_updated_timestamp": 1795913167,
+  "last_updated": "2026-11-29T00:56:07.801932+00:00",
+  "last_updated_timestamp": 1795913767,
   "summary": {
-    "total_tips_sent": 5373,
-    "total_amount_sent": 121980.34999999999,
+    "total_tips_sent": 5374,
+    "total_amount_sent": 121983.43999999999,
     "by_type": {
       "milestone": {
         "total_amount": 30606.7,
@@ -27,8 +27,8 @@
         "tip_count": 8
       },
       "check_in": {
-        "total_amount": 378.08,
-        "tip_count": 131
+        "total_amount": 381.17,
+        "tip_count": 132
       },
       "weekly_multiplier": {
         "total_amount": 1967.0,
@@ -1466,13 +1466,13 @@
           "latest_tip": "2026-11-22T15:58:30.101788"
         },
         "check_in": {
-          "amount": 23.26,
-          "count": 18,
+          "amount": 26.35,
+          "count": 19,
           "first_tip": "2026-09-05T04:09:32.257955",
-          "latest_tip": "2026-11-27T02:05:30.316939"
+          "latest_tip": "2026-11-29T00:53:18.031479"
         }
       },
-      "total_received": 107.76
+      "total_received": 110.85
     },
     {
       "user_id": "a77a45e6-df2e-4db0-a1e5-d1eaa5eae121",
@@ -2570,21 +2570,21 @@
     {
       "user_id": "3eef6ec4-55e2-4325-9290-11104b59c924",
       "username": "wwMww",
-      "tip_type": "milestone",
+      "tip_type": "check_in",
       "month": 11,
       "year": 2026,
-      "amount": 13.0,
+      "amount": 14.27,
       "count": 10,
       "period_key": "2026-11"
     },
     {
       "user_id": "3eef6ec4-55e2-4325-9290-11104b59c924",
       "username": "wwMww",
-      "tip_type": "check_in",
+      "tip_type": "milestone",
       "month": 11,
       "year": 2026,
-      "amount": 11.18,
-      "count": 9,
+      "amount": 13.0,
+      "count": 10,
       "period_key": "2026-11"
     },
     {
