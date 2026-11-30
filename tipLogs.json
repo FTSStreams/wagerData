@@ -1,11 +1,21 @@
 {
   "data_type": "tip_logs",
-  "last_updated": "2026-11-30T17:54:03.022408+00:00",
-  "last_updated_timestamp": 1796061243,
-  "total_tips": 5387,
+  "last_updated": "2026-11-30T18:04:03.348044+00:00",
+  "last_updated_timestamp": 1796061843,
+  "total_tips": 5388,
   "source_table": "manualtips",
   "used_fallback_query": false,
   "tips": [
+    {
+      "user_id": "c07bb1d1-4168-4a9a-85fd-3e12255b4de2",
+      "username": "ftsrewards",
+      "amount": 10.0,
+      "tip_type": "manual",
+      "month": 11,
+      "year": 2026,
+      "period_key": "2026-11",
+      "tipped_at": "2026-11-30T17:57:29.929301"
+    },
     {
       "user_id": "cc81a926-c6cc-4e65-accf-5c2f7eaa4aeb",
       "username": "hubbi911",
