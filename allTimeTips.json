@@ -1,10 +1,10 @@
 {
   "data_type": "all_time_tips",
-  "last_updated": "2026-12-01T21:49:25.626009+00:00",
-  "last_updated_timestamp": 1796161765,
+  "last_updated": "2026-12-01T21:59:25.393217+00:00",
+  "last_updated_timestamp": 1796162365,
   "summary": {
-    "total_tips_sent": 5448,
-    "total_amount_sent": 122926.95999999999,
+    "total_tips_sent": 5449,
+    "total_amount_sent": 122928.23,
     "by_type": {
       "milestone": {
         "total_amount": 30785.7,
@@ -27,8 +27,8 @@
         "tip_count": 8
       },
       "check_in": {
-        "total_amount": 384.69,
-        "tip_count": 134
+        "total_amount": 385.96,
+        "tip_count": 135
       },
       "weekly_multiplier": {
         "total_amount": 1967.0,
@@ -1478,13 +1478,13 @@
           "latest_tip": "2026-11-29T04:38:01.525950"
         },
         "check_in": {
-          "amount": 29.87,
-          "count": 21,
+          "amount": 31.14,
+          "count": 22,
           "first_tip": "2026-09-05T04:09:32.257955",
-          "latest_tip": "2026-12-01T20:00:44.787718"
+          "latest_tip": "2026-12-01T21:52:21.864143"
         }
       },
-      "total_received": 116.87
+      "total_received": 118.14
     },
     {
       "user_id": "a77a45e6-df2e-4db0-a1e5-d1eaa5eae121",
@@ -2442,6 +2442,16 @@
       "period_key": "2026-12"
     },
     {
+      "user_id": "3eef6ec4-55e2-4325-9290-11104b59c924",
+      "username": "wwMww",
+      "tip_type": "check_in",
+      "month": 12,
+      "year": 2026,
+      "amount": 2.58,
+      "count": 2,
+      "period_key": "2026-12"
+    },
+    {
       "user_id": "f726cbf9-075c-4a2e-8ba9-05817aa24172",
       "username": "Calabaza333",
       "tip_type": "milestone",
@@ -2459,16 +2469,6 @@
       "year": 2026,
       "amount": 2.0,
       "count": 2,
-      "period_key": "2026-12"
-    },
-    {
-      "user_id": "3eef6ec4-55e2-4325-9290-11104b59c924",
-      "username": "wwMww",
-      "tip_type": "check_in",
-      "month": 12,
-      "year": 2026,
-      "amount": 1.31,
-      "count": 1,
       "period_key": "2026-12"
     },
     {
