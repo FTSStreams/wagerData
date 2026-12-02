@@ -1,14 +1,14 @@
 {
   "data_type": "all_time_tips",
-  "last_updated": "2026-12-02T23:32:46.609070+00:00",
-  "last_updated_timestamp": 1796254366,
+  "last_updated": "2026-12-02T23:42:46.523570+00:00",
+  "last_updated_timestamp": 1796254966,
   "summary": {
-    "total_tips_sent": 5478,
-    "total_amount_sent": 123125.73,
+    "total_tips_sent": 5479,
+    "total_amount_sent": 123126.73,
     "by_type": {
       "milestone": {
-        "total_amount": 30933.2,
-        "tip_count": 4250
+        "total_amount": 30934.2,
+        "tip_count": 4251
       },
       "monthly_leaderboard": {
         "total_amount": 32570.0,
@@ -1619,6 +1619,31 @@
       "total_received": 76.0
     },
     {
+      "user_id": "ea574ea5-c03b-4ef5-9461-28a5774097f4",
+      "username": "Altforjackpots",
+      "tips_by_type": {
+        "monthly_leaderboard": {
+          "amount": 40.0,
+          "count": 1,
+          "first_tip": "2026-12-01T15:27:20.916454",
+          "latest_tip": "2026-12-01T15:27:20.916454"
+        },
+        "milestone": {
+          "amount": 25.0,
+          "count": 19,
+          "first_tip": "2026-11-26T00:25:36.909357",
+          "latest_tip": "2026-12-02T23:34:13.200119"
+        },
+        "manual": {
+          "amount": 1.0,
+          "count": 1,
+          "first_tip": "2026-11-25T23:37:51.827804",
+          "latest_tip": "2026-11-25T23:37:51.827804"
+        }
+      },
+      "total_received": 66.0
+    },
+    {
       "user_id": "7531f2d4-c277-4209-9ecc-4c71817e08be",
       "username": "gtggioflip83",
       "tips_by_type": {
@@ -1642,31 +1667,6 @@
         }
       },
       "total_received": 66.0
-    },
-    {
-      "user_id": "ea574ea5-c03b-4ef5-9461-28a5774097f4",
-      "username": "Altforjackpots",
-      "tips_by_type": {
-        "monthly_leaderboard": {
-          "amount": 40.0,
-          "count": 1,
-          "first_tip": "2026-12-01T15:27:20.916454",
-          "latest_tip": "2026-12-01T15:27:20.916454"
-        },
-        "milestone": {
-          "amount": 24.0,
-          "count": 18,
-          "first_tip": "2026-11-26T00:25:36.909357",
-          "latest_tip": "2026-12-02T23:24:12.941176"
-        },
-        "manual": {
-          "amount": 1.0,
-          "count": 1,
-          "first_tip": "2026-11-25T23:37:51.827804",
-          "latest_tip": "2026-11-25T23:37:51.827804"
-        }
-      },
-      "total_received": 65.0
     },
     {
       "user_id": "8db52919-093e-4dc2-b3c6-0b8b8ccf9ad7",
@@ -1969,19 +1969,6 @@
       "total_received": 11.0
     },
     {
-      "user_id": "6bed54e4-2744-4ef1-97a2-3073e0a7e858",
-      "username": "tpgd",
-      "tips_by_type": {
-        "manual": {
-          "amount": 10.0,
-          "count": 1,
-          "first_tip": "2025-12-24T18:49:53.328134",
-          "latest_tip": "2025-12-24T18:49:53.328134"
-        }
-      },
-      "total_received": 10.0
-    },
-    {
       "user_id": "7c6bb3a1-7818-48a9-a7d4-8099d8e3b22f",
       "username": "SnowK77",
       "tips_by_type": {
@@ -2003,6 +1990,19 @@
           "count": 2,
           "first_tip": "2026-01-27T22:18:25.916013",
           "latest_tip": "2026-03-12T23:58:34.838259"
+        }
+      },
+      "total_received": 10.0
+    },
+    {
+      "user_id": "6bed54e4-2744-4ef1-97a2-3073e0a7e858",
+      "username": "tpgd",
+      "tips_by_type": {
+        "manual": {
+          "amount": 10.0,
+          "count": 1,
+          "first_tip": "2025-12-24T18:49:53.328134",
+          "latest_tip": "2025-12-24T18:49:53.328134"
         }
       },
       "total_received": 10.0
@@ -2167,19 +2167,6 @@
       "total_received": 7.0
     },
     {
-      "user_id": "f726cbf9-075c-4a2e-8ba9-05817aa24172",
-      "username": "Calabaza333",
-      "tips_by_type": {
-        "milestone": {
-          "amount": 6.0,
-          "count": 6,
-          "first_tip": "2026-10-31T23:05:04.883054",
-          "latest_tip": "2026-12-01T15:35:01.118567"
-        }
-      },
-      "total_received": 6.0
-    },
-    {
       "user_id": "f905931f-0edb-4e65-9afd-e4613cbca1f5",
       "username": "Raphaelsefriou",
       "tips_by_type": {
@@ -2188,6 +2175,19 @@
           "count": 6,
           "first_tip": "2026-06-17T21:43:55.505828",
           "latest_tip": "2026-06-17T23:53:55.788595"
+        }
+      },
+      "total_received": 6.0
+    },
+    {
+      "user_id": "f726cbf9-075c-4a2e-8ba9-05817aa24172",
+      "username": "Calabaza333",
+      "tips_by_type": {
+        "milestone": {
+          "amount": 6.0,
+          "count": 6,
+          "first_tip": "2026-10-31T23:05:04.883054",
+          "latest_tip": "2026-12-01T15:35:01.118567"
         }
       },
       "total_received": 6.0
@@ -2219,19 +2219,6 @@
       "total_received": 4.0
     },
     {
-      "user_id": "656fe910-1f0d-4bc3-b93f-66e28794facd",
-      "username": "mirrosi",
-      "tips_by_type": {
-        "manual": {
-          "amount": 3.0,
-          "count": 1,
-          "first_tip": "2026-01-16T17:12:25.796245",
-          "latest_tip": "2026-01-16T17:12:25.796245"
-        }
-      },
-      "total_received": 3.0
-    },
-    {
       "user_id": "943097ba-d9be-456e-9059-3ceb0ec6ad81",
       "username": "vipa1",
       "tips_by_type": {
@@ -2240,6 +2227,19 @@
           "count": 1,
           "first_tip": "2026-01-22T21:35:33.908218",
           "latest_tip": "2026-01-22T21:35:33.908218"
+        }
+      },
+      "total_received": 3.0
+    },
+    {
+      "user_id": "656fe910-1f0d-4bc3-b93f-66e28794facd",
+      "username": "mirrosi",
+      "tips_by_type": {
+        "manual": {
+          "amount": 3.0,
+          "count": 1,
+          "first_tip": "2026-01-16T17:12:25.796245",
+          "latest_tip": "2026-01-16T17:12:25.796245"
         }
       },
       "total_received": 3.0
@@ -2284,19 +2284,6 @@
       "total_received": 1.0
     },
     {
-      "user_id": "b9bfa8ed-b4d3-4799-92c0-8d60f5b8474f",
-      "username": "Kohei2000",
-      "tips_by_type": {
-        "milestone": {
-          "amount": 1.0,
-          "count": 1,
-          "first_tip": "2026-08-14T06:00:35.219071",
-          "latest_tip": "2026-08-14T06:00:35.219071"
-        }
-      },
-      "total_received": 1.0
-    },
-    {
       "user_id": "002aa088-f1cc-4641-ac75-045ef2f8d411",
       "username": "sniperskin",
       "tips_by_type": {
@@ -2305,6 +2292,19 @@
           "count": 1,
           "first_tip": "2026-08-28T07:25:34.638395",
           "latest_tip": "2026-08-28T07:25:34.638395"
+        }
+      },
+      "total_received": 1.0
+    },
+    {
+      "user_id": "b9bfa8ed-b4d3-4799-92c0-8d60f5b8474f",
+      "username": "Kohei2000",
+      "tips_by_type": {
+        "milestone": {
+          "amount": 1.0,
+          "count": 1,
+          "first_tip": "2026-08-14T06:00:35.219071",
+          "latest_tip": "2026-08-14T06:00:35.219071"
         }
       },
       "total_received": 1.0
@@ -2447,8 +2447,8 @@
       "tip_type": "milestone",
       "month": 12,
       "year": 2026,
-      "amount": 6.0,
-      "count": 6,
+      "amount": 7.0,
+      "count": 7,
       "period_key": "2026-12"
     },
     {
