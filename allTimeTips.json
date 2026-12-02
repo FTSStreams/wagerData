@@ -1,14 +1,14 @@
 {
   "data_type": "all_time_tips",
-  "last_updated": "2026-12-02T18:29:25.616242+00:00",
-  "last_updated_timestamp": 1796236165,
+  "last_updated": "2026-12-02T18:39:25.851408+00:00",
+  "last_updated_timestamp": 1796236765,
   "summary": {
-    "total_tips_sent": 5474,
-    "total_amount_sent": 123097.73,
+    "total_tips_sent": 5475,
+    "total_amount_sent": 123098.73,
     "by_type": {
       "milestone": {
-        "total_amount": 30905.2,
-        "tip_count": 4246
+        "total_amount": 30906.2,
+        "tip_count": 4247
       },
       "monthly_leaderboard": {
         "total_amount": 32570.0,
@@ -76,8 +76,8 @@
     {
       "user_id": "c07bb1d1-4168-4a9a-85fd-3e12255b4de2",
       "username": "ftsrewards",
-      "total_received": 7948.0,
-      "total_tips": 85
+      "total_received": 7949.0,
+      "total_tips": 86
     },
     {
       "user_id": "ee7092eb-12c5-4187-89c2-6a970abe4647",
@@ -380,10 +380,10 @@
           "latest_tip": "2026-12-02T18:01:57.821760"
         },
         "milestone": {
-          "amount": 182.0,
-          "count": 34,
+          "amount": 183.0,
+          "count": 35,
           "first_tip": "2026-10-21T15:32:51.387629",
-          "latest_tip": "2026-12-02T18:21:23.790434"
+          "latest_tip": "2026-12-02T18:30:52.295695"
         },
         "weekly_multiplier": {
           "amount": 25.0,
@@ -392,7 +392,7 @@
           "latest_tip": "2026-11-20T00:18:26.158913"
         }
       },
-      "total_received": 7948.0
+      "total_received": 7949.0
     },
     {
       "user_id": "ee7092eb-12c5-4187-89c2-6a970abe4647",
@@ -2492,19 +2492,19 @@
       "period_key": "2026-12"
     },
     {
-      "user_id": "ec5371fd-0e98-40d0-897f-e389773c0684",
-      "username": "Meepflips",
-      "tip_type": "manual",
-      "month": 12,
-      "year": 2026,
-      "amount": 1.0,
-      "count": 1,
-      "period_key": "2026-12"
-    },
-    {
       "user_id": "c07bb1d1-4168-4a9a-85fd-3e12255b4de2",
       "username": "ftsrewards",
       "tip_type": "milestone",
+      "month": 12,
+      "year": 2026,
+      "amount": 2.0,
+      "count": 2,
+      "period_key": "2026-12"
+    },
+    {
+      "user_id": "ec5371fd-0e98-40d0-897f-e389773c0684",
+      "username": "Meepflips",
+      "tip_type": "manual",
       "month": 12,
       "year": 2026,
       "amount": 1.0,
