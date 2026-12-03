@@ -1,11 +1,21 @@
 {
   "data_type": "tip_logs",
-  "last_updated": "2026-12-03T01:12:46.566010+00:00",
-  "last_updated_timestamp": 1796260366,
-  "total_tips": 5479,
+  "last_updated": "2026-12-03T01:22:46.496805+00:00",
+  "last_updated_timestamp": 1796260966,
+  "total_tips": 5480,
   "source_table": "manualtips",
   "used_fallback_query": false,
   "tips": [
+    {
+      "user_id": "ec5371fd-0e98-40d0-897f-e389773c0684",
+      "username": "Meepflips",
+      "amount": 25.0,
+      "tip_type": "milestone",
+      "month": 12,
+      "year": 2026,
+      "period_key": "2026-12",
+      "tipped_at": "2026-12-03T01:14:12.998132"
+    },
     {
       "user_id": "ea574ea5-c03b-4ef5-9461-28a5774097f4",
       "username": "Altforjackpots",
