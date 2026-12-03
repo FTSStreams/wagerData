@@ -1,14 +1,14 @@
 {
   "data_type": "all_time_tips",
-  "last_updated": "2026-12-03T01:12:46.551190+00:00",
-  "last_updated_timestamp": 1796260366,
+  "last_updated": "2026-12-03T01:22:46.481555+00:00",
+  "last_updated_timestamp": 1796260966,
   "summary": {
-    "total_tips_sent": 5479,
-    "total_amount_sent": 123126.73,
+    "total_tips_sent": 5480,
+    "total_amount_sent": 123151.73,
     "by_type": {
       "milestone": {
-        "total_amount": 30934.2,
-        "tip_count": 4251
+        "total_amount": 30959.2,
+        "tip_count": 4252
       },
       "monthly_leaderboard": {
         "total_amount": 32570.0,
@@ -52,8 +52,8 @@
     {
       "user_id": "ec5371fd-0e98-40d0-897f-e389773c0684",
       "username": "Meepflips",
-      "total_received": 10793.8,
-      "total_tips": 289
+      "total_received": 10818.8,
+      "total_tips": 290
     },
     {
       "user_id": "fb2475ce-e59f-4fd1-8edb-17b3e743423e",
@@ -220,10 +220,10 @@
       "username": "Meepflips",
       "tips_by_type": {
         "milestone": {
-          "amount": 7185.5,
-          "count": 189,
+          "amount": 7210.5,
+          "count": 190,
           "first_tip": "2026-06-14T18:25:26.361490",
-          "latest_tip": "2026-12-01T19:32:58.034870"
+          "latest_tip": "2026-12-03T01:14:12.998132"
         },
         "monthly_leaderboard": {
           "amount": 2050.0,
@@ -256,7 +256,7 @@
           "latest_tip": "2026-08-22T12:19:19.918241"
         }
       },
-      "total_received": 10793.800000000001
+      "total_received": 10818.800000000001
     },
     {
       "user_id": "fb2475ce-e59f-4fd1-8edb-17b3e743423e",
@@ -2322,6 +2322,16 @@
       "period_key": "2026-12"
     },
     {
+      "user_id": "ec5371fd-0e98-40d0-897f-e389773c0684",
+      "username": "Meepflips",
+      "tip_type": "milestone",
+      "month": 12,
+      "year": 2026,
+      "amount": 144.5,
+      "count": 13,
+      "period_key": "2026-12"
+    },
+    {
       "user_id": "7f921117-01a7-4d12-9605-3e33f03c14de",
       "username": "Alxxwilson",
       "tip_type": "monthly_leaderboard",
@@ -2349,16 +2359,6 @@
       "year": 2026,
       "amount": 120.5,
       "count": 13,
-      "period_key": "2026-12"
-    },
-    {
-      "user_id": "ec5371fd-0e98-40d0-897f-e389773c0684",
-      "username": "Meepflips",
-      "tip_type": "milestone",
-      "month": 12,
-      "year": 2026,
-      "amount": 119.5,
-      "count": 12,
       "period_key": "2026-12"
     },
     {
