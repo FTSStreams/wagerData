@@ -1,11 +1,21 @@
 {
   "data_type": "tip_logs",
-  "last_updated": "2026-12-06T11:07:45.295025+00:00",
-  "last_updated_timestamp": 1796555265,
-  "total_tips": 5544,
+  "last_updated": "2026-12-06T11:17:45.251292+00:00",
+  "last_updated_timestamp": 1796555865,
+  "total_tips": 5545,
   "source_table": "manualtips",
   "used_fallback_query": false,
   "tips": [
+    {
+      "user_id": "84bcbd5b-a80a-49b0-9dbb-030bfeb0f52a",
+      "username": "Keno8",
+      "amount": 1.0,
+      "tip_type": "milestone",
+      "month": 12,
+      "year": 2026,
+      "period_key": "2026-12",
+      "tipped_at": "2026-12-06T11:12:13.167133"
+    },
     {
       "user_id": "ea574ea5-c03b-4ef5-9461-28a5774097f4",
       "username": "Altforjackpots",
