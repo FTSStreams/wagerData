@@ -1,11 +1,21 @@
 {
   "data_type": "tip_logs",
-  "last_updated": "2026-12-08T07:57:16.712124+00:00",
-  "last_updated_timestamp": 1796716636,
-  "total_tips": 5556,
+  "last_updated": "2026-12-08T08:07:16.986127+00:00",
+  "last_updated_timestamp": 1796717236,
+  "total_tips": 5557,
   "source_table": "manualtips",
   "used_fallback_query": false,
   "tips": [
+    {
+      "user_id": "84bcbd5b-a80a-49b0-9dbb-030bfeb0f52a",
+      "username": "Keno8",
+      "amount": 1.0,
+      "tip_type": "milestone",
+      "month": 12,
+      "year": 2026,
+      "period_key": "2026-12",
+      "tipped_at": "2026-12-08T07:58:43.408660"
+    },
     {
       "user_id": "b6ea05f7-28b2-4c81-8adc-8afce3b53c64",
       "username": "F1Fan1997",
