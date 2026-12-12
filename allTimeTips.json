@@ -1,10 +1,10 @@
 {
   "data_type": "all_time_tips",
-  "last_updated": "2026-12-12T22:12:45.313581+00:00",
-  "last_updated_timestamp": 1797113565,
+  "last_updated": "2026-12-12T22:22:45.170705+00:00",
+  "last_updated_timestamp": 1797114165,
   "summary": {
-    "total_tips_sent": 5570,
-    "total_amount_sent": 124117.85999999999,
+    "total_tips_sent": 5573,
+    "total_amount_sent": 124417.85999999999,
     "by_type": {
       "milestone": {
         "total_amount": 31820.7,
@@ -19,8 +19,8 @@
         "tip_count": 80
       },
       "manual": {
-        "total_amount": 50786.57,
-        "tip_count": 664
+        "total_amount": 51086.57,
+        "tip_count": 667
       },
       "roo_vs_flip": {
         "total_amount": 560.0,
@@ -62,6 +62,12 @@
       "total_tips": 163
     },
     {
+      "user_id": "c07bb1d1-4168-4a9a-85fd-3e12255b4de2",
+      "username": "ftsrewards",
+      "total_received": 8317.0,
+      "total_tips": 103
+    },
+    {
       "user_id": "a4fd519d-4cb0-478c-b08f-d062a6755b15",
       "username": "fliptheswitchop",
       "total_received": 8076.35,
@@ -72,12 +78,6 @@
       "username": "slicksloth97",
       "total_received": 8029.74,
       "total_tips": 279
-    },
-    {
-      "user_id": "c07bb1d1-4168-4a9a-85fd-3e12255b4de2",
-      "username": "ftsrewards",
-      "total_received": 8017.0,
-      "total_tips": 100
     },
     {
       "user_id": "ee7092eb-12c5-4187-89c2-6a970abe4647",
@@ -296,6 +296,31 @@
       "total_received": 9404.17
     },
     {
+      "user_id": "c07bb1d1-4168-4a9a-85fd-3e12255b4de2",
+      "username": "ftsrewards",
+      "tips_by_type": {
+        "manual": {
+          "amount": 8083.0,
+          "count": 56,
+          "first_tip": "2026-10-21T16:40:01.083900",
+          "latest_tip": "2026-12-12T22:20:07.530170"
+        },
+        "milestone": {
+          "amount": 209.0,
+          "count": 46,
+          "first_tip": "2026-10-21T15:32:51.387629",
+          "latest_tip": "2026-12-07T16:40:43.986667"
+        },
+        "weekly_multiplier": {
+          "amount": 25.0,
+          "count": 1,
+          "first_tip": "2026-11-20T00:18:26.158913",
+          "latest_tip": "2026-11-20T00:18:26.158913"
+        }
+      },
+      "total_received": 8317.0
+    },
+    {
       "user_id": "a4fd519d-4cb0-478c-b08f-d062a6755b15",
       "username": "fliptheswitchop",
       "tips_by_type": {
@@ -368,31 +393,6 @@
         }
       },
       "total_received": 8029.74
-    },
-    {
-      "user_id": "c07bb1d1-4168-4a9a-85fd-3e12255b4de2",
-      "username": "ftsrewards",
-      "tips_by_type": {
-        "manual": {
-          "amount": 7783.0,
-          "count": 53,
-          "first_tip": "2026-10-21T16:40:01.083900",
-          "latest_tip": "2026-12-04T03:08:52.101147"
-        },
-        "milestone": {
-          "amount": 209.0,
-          "count": 46,
-          "first_tip": "2026-10-21T15:32:51.387629",
-          "latest_tip": "2026-12-07T16:40:43.986667"
-        },
-        "weekly_multiplier": {
-          "amount": 25.0,
-          "count": 1,
-          "first_tip": "2026-11-20T00:18:26.158913",
-          "latest_tip": "2026-11-20T00:18:26.158913"
-        }
-      },
-      "total_received": 8017.0
     },
     {
       "user_id": "ee7092eb-12c5-4187-89c2-6a970abe4647",
@@ -2328,6 +2328,16 @@
       "period_key": "2026-12"
     },
     {
+      "user_id": "c07bb1d1-4168-4a9a-85fd-3e12255b4de2",
+      "username": "ftsrewards",
+      "tip_type": "manual",
+      "month": 12,
+      "year": 2026,
+      "amount": 392.0,
+      "count": 7,
+      "period_key": "2026-12"
+    },
+    {
       "user_id": "d57ed2f5-814a-42cd-b347-0675b4dc3dcd",
       "username": "slicksloth97",
       "tip_type": "monthly_leaderboard",
@@ -2365,16 +2375,6 @@
       "year": 2026,
       "amount": 125.0,
       "count": 1,
-      "period_key": "2026-12"
-    },
-    {
-      "user_id": "c07bb1d1-4168-4a9a-85fd-3e12255b4de2",
-      "username": "ftsrewards",
-      "tip_type": "manual",
-      "month": 12,
-      "year": 2026,
-      "amount": 92.0,
-      "count": 4,
       "period_key": "2026-12"
     },
     {
