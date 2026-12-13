@@ -1,11 +1,21 @@
 {
   "data_type": "tip_logs",
-  "last_updated": "2026-12-13T02:52:45.049361+00:00",
-  "last_updated_timestamp": 1797130365,
-  "total_tips": 5577,
+  "last_updated": "2026-12-13T03:02:45.528392+00:00",
+  "last_updated_timestamp": 1797130965,
+  "total_tips": 5578,
   "source_table": "manualtips",
   "used_fallback_query": false,
   "tips": [
+    {
+      "user_id": "84bcbd5b-a80a-49b0-9dbb-030bfeb0f52a",
+      "username": "Keno8",
+      "amount": 1.0,
+      "tip_type": "milestone",
+      "month": 12,
+      "year": 2026,
+      "period_key": "2026-12",
+      "tipped_at": "2026-12-13T02:54:11.794252"
+    },
     {
       "user_id": "c07bb1d1-4168-4a9a-85fd-3e12255b4de2",
       "username": "ftsrewards",
