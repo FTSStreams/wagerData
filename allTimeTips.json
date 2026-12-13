@@ -1,10 +1,10 @@
 {
   "data_type": "all_time_tips",
-  "last_updated": "2026-12-13T06:12:45.834380+00:00",
-  "last_updated_timestamp": 1797142365,
+  "last_updated": "2026-12-13T06:22:47.073761+00:00",
+  "last_updated_timestamp": 1797142967,
   "summary": {
-    "total_tips_sent": 5581,
-    "total_amount_sent": 124912.35999999999,
+    "total_tips_sent": 5585,
+    "total_amount_sent": 125272.35999999999,
     "by_type": {
       "milestone": {
         "total_amount": 31835.2,
@@ -19,8 +19,8 @@
         "tip_count": 80
       },
       "manual": {
-        "total_amount": 51566.57,
-        "tip_count": 672
+        "total_amount": 51926.57,
+        "tip_count": 676
       },
       "roo_vs_flip": {
         "total_amount": 560.0,
@@ -64,8 +64,8 @@
     {
       "user_id": "c07bb1d1-4168-4a9a-85fd-3e12255b4de2",
       "username": "ftsrewards",
-      "total_received": 8809.5,
-      "total_tips": 109
+      "total_received": 9169.5,
+      "total_tips": 113
     },
     {
       "user_id": "a4fd519d-4cb0-478c-b08f-d062a6755b15",
@@ -300,10 +300,10 @@
       "username": "ftsrewards",
       "tips_by_type": {
         "manual": {
-          "amount": 8563.0,
-          "count": 61,
+          "amount": 8923.0,
+          "count": 65,
           "first_tip": "2026-10-21T16:40:01.083900",
-          "latest_tip": "2026-12-13T06:12:10.149527"
+          "latest_tip": "2026-12-13T06:18:49.614074"
         },
         "milestone": {
           "amount": 221.5,
@@ -318,7 +318,7 @@
           "latest_tip": "2026-11-20T00:18:26.158913"
         }
       },
-      "total_received": 8809.5
+      "total_received": 9169.5
     },
     {
       "user_id": "a4fd519d-4cb0-478c-b08f-d062a6755b15",
@@ -2323,8 +2323,8 @@
       "tip_type": "manual",
       "month": 12,
       "year": 2026,
-      "amount": 872.0,
-      "count": 12,
+      "amount": 1232.0,
+      "count": 16,
       "period_key": "2026-12"
     },
     {
