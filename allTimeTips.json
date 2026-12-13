@@ -1,10 +1,10 @@
 {
   "data_type": "all_time_tips",
-  "last_updated": "2026-12-13T17:02:45.879106+00:00",
-  "last_updated_timestamp": 1797181365,
+  "last_updated": "2026-12-13T17:12:45.619862+00:00",
+  "last_updated_timestamp": 1797181965,
   "summary": {
-    "total_tips_sent": 5586,
-    "total_amount_sent": 125472.35999999999,
+    "total_tips_sent": 5588,
+    "total_amount_sent": 125812.35999999999,
     "by_type": {
       "milestone": {
         "total_amount": 31835.2,
@@ -19,8 +19,8 @@
         "tip_count": 80
       },
       "manual": {
-        "total_amount": 52126.57,
-        "tip_count": 677
+        "total_amount": 52466.57,
+        "tip_count": 679
       },
       "roo_vs_flip": {
         "total_amount": 560.0,
@@ -46,8 +46,8 @@
     {
       "user_id": "ec5371fd-0e98-40d0-897f-e389773c0684",
       "username": "Meepflips",
-      "total_received": 11718.8,
-      "total_tips": 305
+      "total_received": 11918.8,
+      "total_tips": 306
     },
     {
       "user_id": "6311d25f-f60d-460c-82e1-a9eb2da0eda4",
@@ -64,8 +64,8 @@
     {
       "user_id": "c07bb1d1-4168-4a9a-85fd-3e12255b4de2",
       "username": "ftsrewards",
-      "total_received": 9169.5,
-      "total_tips": 113
+      "total_received": 9309.5,
+      "total_tips": 114
     },
     {
       "user_id": "a4fd519d-4cb0-478c-b08f-d062a6755b15",
@@ -207,10 +207,10 @@
           "latest_tip": "2026-11-09T17:06:45.939597"
         },
         "manual": {
-          "amount": 1573.1,
-          "count": 58,
+          "amount": 1773.1,
+          "count": 59,
           "first_tip": "2026-06-14T17:38:49.480064",
-          "latest_tip": "2026-12-13T16:59:32.041167"
+          "latest_tip": "2026-12-13T17:11:19.374370"
         },
         "weekly_multiplier": {
           "amount": 140.0,
@@ -231,7 +231,7 @@
           "latest_tip": "2026-08-22T12:19:19.918241"
         }
       },
-      "total_received": 11718.800000000001
+      "total_received": 11918.800000000001
     },
     {
       "user_id": "6311d25f-f60d-460c-82e1-a9eb2da0eda4",
@@ -300,10 +300,10 @@
       "username": "ftsrewards",
       "tips_by_type": {
         "manual": {
-          "amount": 8923.0,
-          "count": 65,
+          "amount": 9063.0,
+          "count": 66,
           "first_tip": "2026-10-21T16:40:01.083900",
-          "latest_tip": "2026-12-13T06:18:49.614074"
+          "latest_tip": "2026-12-13T17:09:22.514369"
         },
         "milestone": {
           "amount": 221.5,
@@ -318,7 +318,7 @@
           "latest_tip": "2026-11-20T00:18:26.158913"
         }
       },
-      "total_received": 9169.5
+      "total_received": 9309.5
     },
     {
       "user_id": "a4fd519d-4cb0-478c-b08f-d062a6755b15",
@@ -2323,8 +2323,8 @@
       "tip_type": "manual",
       "month": 12,
       "year": 2026,
-      "amount": 1232.0,
-      "count": 16,
+      "amount": 1372.0,
+      "count": 17,
       "period_key": "2026-12"
     },
     {
@@ -2338,6 +2338,16 @@
       "period_key": "2026-12"
     },
     {
+      "user_id": "ec5371fd-0e98-40d0-897f-e389773c0684",
+      "username": "Meepflips",
+      "tip_type": "manual",
+      "month": 12,
+      "year": 2026,
+      "amount": 401.0,
+      "count": 3,
+      "period_key": "2026-12"
+    },
+    {
       "user_id": "d57ed2f5-814a-42cd-b347-0675b4dc3dcd",
       "username": "slicksloth97",
       "tip_type": "monthly_leaderboard",
@@ -2345,16 +2355,6 @@
       "year": 2026,
       "amount": 300.0,
       "count": 1,
-      "period_key": "2026-12"
-    },
-    {
-      "user_id": "ec5371fd-0e98-40d0-897f-e389773c0684",
-      "username": "Meepflips",
-      "tip_type": "manual",
-      "month": 12,
-      "year": 2026,
-      "amount": 201.0,
-      "count": 2,
       "period_key": "2026-12"
     },
     {
