@@ -1,18 +1,18 @@
 {
   "data_type": "all_time_tips",
-  "last_updated": "2026-12-15T18:03:27.769297+00:00",
-  "last_updated_timestamp": 1797357807,
+  "last_updated": "2026-12-15T18:13:28.828746+00:00",
+  "last_updated_timestamp": 1797358408,
   "summary": {
-    "total_tips_sent": 5608,
-    "total_amount_sent": 126349.04,
+    "total_tips_sent": 5609,
+    "total_amount_sent": 126389.04,
     "by_type": {
       "milestone": {
         "total_amount": 31995.7,
         "tip_count": 4349
       },
       "monthly_leaderboard": {
-        "total_amount": 32770.0,
-        "tip_count": 214
+        "total_amount": 32810.0,
+        "tip_count": 215
       },
       "slot_challenge": {
         "total_amount": 5965.0,
@@ -58,8 +58,8 @@
     {
       "user_id": "c07bb1d1-4168-4a9a-85fd-3e12255b4de2",
       "username": "ftsrewards",
-      "total_received": 9672.0,
-      "total_tips": 119
+      "total_received": 9712.0,
+      "total_tips": 120
     },
     {
       "user_id": "fb2475ce-e59f-4fd1-8edb-17b3e743423e",
@@ -268,17 +268,17 @@
           "first_tip": "2026-10-21T16:40:01.083900",
           "latest_tip": "2026-12-13T18:16:26.923474"
         },
+        "monthly_leaderboard": {
+          "amount": 240.0,
+          "count": 3,
+          "first_tip": "2026-12-15T17:33:50.700070",
+          "latest_tip": "2026-12-15T18:10:52.143879"
+        },
         "milestone": {
           "amount": 234.0,
           "count": 48,
           "first_tip": "2026-10-21T15:32:51.387629",
           "latest_tip": "2026-12-13T18:44:11.842363"
-        },
-        "monthly_leaderboard": {
-          "amount": 200.0,
-          "count": 2,
-          "first_tip": "2026-12-15T17:33:50.700070",
-          "latest_tip": "2026-12-15T17:43:48.738815"
         },
         "weekly_multiplier": {
           "amount": 25.0,
@@ -287,7 +287,7 @@
           "latest_tip": "2026-11-20T00:18:26.158913"
         }
       },
-      "total_received": 9672.0
+      "total_received": 9712.0
     },
     {
       "user_id": "fb2475ce-e59f-4fd1-8edb-17b3e743423e",
@@ -2375,8 +2375,8 @@
       "tip_type": "monthly_leaderboard",
       "month": 12,
       "year": 2026,
-      "amount": 200.0,
-      "count": 2,
+      "amount": 240.0,
+      "count": 3,
       "period_key": "2026-12"
     },
     {
