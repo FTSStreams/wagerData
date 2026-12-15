@@ -1,11 +1,21 @@
 {
   "data_type": "tip_logs",
-  "last_updated": "2026-12-15T17:33:28.657980+00:00",
-  "last_updated_timestamp": 1797356008,
-  "total_tips": 5606,
+  "last_updated": "2026-12-15T17:43:28.781012+00:00",
+  "last_updated_timestamp": 1797356608,
+  "total_tips": 5607,
   "source_table": "manualtips",
   "used_fallback_query": false,
   "tips": [
+    {
+      "user_id": "c07bb1d1-4168-4a9a-85fd-3e12255b4de2",
+      "username": "ftsrewards",
+      "amount": 100.0,
+      "tip_type": "monthly_leaderboard",
+      "month": 12,
+      "year": 2026,
+      "period_key": "2026-12",
+      "tipped_at": "2026-12-15T17:33:50.700070"
+    },
     {
       "user_id": "f726cbf9-075c-4a2e-8ba9-05817aa24172",
       "username": "Calabaza333",
