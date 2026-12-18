@@ -1,14 +1,14 @@
 {
   "data_type": "all_time_tips",
-  "last_updated": "2026-12-18T09:24:17.607376+00:00",
-  "last_updated_timestamp": 1797585857,
+  "last_updated": "2026-12-18T09:34:18.253651+00:00",
+  "last_updated_timestamp": 1797586458,
   "summary": {
-    "total_tips_sent": 5633,
-    "total_amount_sent": 126811.84,
+    "total_tips_sent": 5634,
+    "total_amount_sent": 126812.84,
     "by_type": {
       "milestone": {
-        "total_amount": 32010.2,
-        "tip_count": 4362
+        "total_amount": 32011.2,
+        "tip_count": 4363
       },
       "monthly_leaderboard": {
         "total_amount": 32810.0,
@@ -1408,17 +1408,17 @@
       "user_id": "3eef6ec4-55e2-4325-9290-11104b59c924",
       "username": "wwMww",
       "tips_by_type": {
+        "milestone": {
+          "amount": 54.5,
+          "count": 41,
+          "first_tip": "2026-09-02T06:14:28.214361",
+          "latest_tip": "2026-12-18T09:25:44.288682"
+        },
         "manual": {
           "amount": 54.5,
           "count": 11,
           "first_tip": "2026-09-07T04:58:14.062079",
           "latest_tip": "2026-12-14T21:36:05.058097"
-        },
-        "milestone": {
-          "amount": 53.5,
-          "count": 40,
-          "first_tip": "2026-09-02T06:14:28.214361",
-          "latest_tip": "2026-12-18T07:35:46.825045"
         },
         "check_in": {
           "amount": 39.82,
@@ -1427,7 +1427,7 @@
           "latest_tip": "2026-12-18T00:08:08.490943"
         }
       },
-      "total_received": 147.82
+      "total_received": 148.82
     },
     {
       "user_id": "cc81a926-c6cc-4e65-accf-5c2f7eaa4aeb",
@@ -2646,8 +2646,8 @@
       "period_key": "2026-12"
     },
     {
-      "user_id": "dc3dc9eb-c862-4241-a546-8fb85437a0d3",
-      "username": "Jakaflip",
+      "user_id": "3eef6ec4-55e2-4325-9290-11104b59c924",
+      "username": "wwMww",
       "tip_type": "milestone",
       "month": 12,
       "year": 2026,
@@ -2656,13 +2656,13 @@
       "period_key": "2026-12"
     },
     {
-      "user_id": "3eef6ec4-55e2-4325-9290-11104b59c924",
-      "username": "wwMww",
+      "user_id": "dc3dc9eb-c862-4241-a546-8fb85437a0d3",
+      "username": "Jakaflip",
       "tip_type": "milestone",
       "month": 12,
       "year": 2026,
-      "amount": 7.0,
-      "count": 7,
+      "amount": 8.0,
+      "count": 8,
       "period_key": "2026-12"
     },
     {
