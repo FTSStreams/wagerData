@@ -1,11 +1,31 @@
 {
   "data_type": "tip_logs",
-  "last_updated": "2026-12-21T01:48:58.397819+00:00",
-  "last_updated_timestamp": 1797817738,
-  "total_tips": 5651,
+  "last_updated": "2026-12-21T01:58:58.520896+00:00",
+  "last_updated_timestamp": 1797818338,
+  "total_tips": 5653,
   "source_table": "manualtips",
   "used_fallback_query": false,
   "tips": [
+    {
+      "user_id": "c07bb1d1-4168-4a9a-85fd-3e12255b4de2",
+      "username": "ftsrewards",
+      "amount": 60.0,
+      "tip_type": "manual",
+      "month": 12,
+      "year": 2026,
+      "period_key": "2026-12",
+      "tipped_at": "2026-12-21T01:58:22.031302"
+    },
+    {
+      "user_id": "c07bb1d1-4168-4a9a-85fd-3e12255b4de2",
+      "username": "ftsrewards",
+      "amount": 100.0,
+      "tip_type": "manual",
+      "month": 12,
+      "year": 2026,
+      "period_key": "2026-12",
+      "tipped_at": "2026-12-21T01:56:39.131787"
+    },
     {
       "user_id": "5b5101c6-5fac-4945-9818-9edce46057a3",
       "username": "jonnyb12345",
