@@ -1,14 +1,14 @@
 {
   "data_type": "all_time_tips",
-  "last_updated": "2026-12-21T00:28:58.409029+00:00",
-  "last_updated_timestamp": 1797812938,
+  "last_updated": "2026-12-21T00:38:58.490545+00:00",
+  "last_updated_timestamp": 1797813538,
   "summary": {
-    "total_tips_sent": 5650,
-    "total_amount_sent": 127104.23,
+    "total_tips_sent": 5651,
+    "total_amount_sent": 127105.23,
     "by_type": {
       "milestone": {
-        "total_amount": 32299.7,
-        "tip_count": 4377
+        "total_amount": 32300.7,
+        "tip_count": 4378
       },
       "monthly_leaderboard": {
         "total_amount": 32810.0,
@@ -1135,10 +1135,10 @@
       "username": "jonnyb12345",
       "tips_by_type": {
         "milestone": {
-          "amount": 239.95,
-          "count": 170,
+          "amount": 240.95,
+          "count": 171,
           "first_tip": "2025-05-05T20:21:45.935208",
-          "latest_tip": "2026-12-19T04:35:44.522759"
+          "latest_tip": "2026-12-21T00:30:25.344633"
         },
         "manual": {
           "amount": 70.0,
@@ -1159,7 +1159,7 @@
           "latest_tip": "2026-02-27T18:10:53.330473"
         }
       },
-      "total_received": 419.95
+      "total_received": 420.95
     },
     {
       "user_id": "bd20777e-c782-4ab8-92c7-da5c25eb191c",
@@ -2689,13 +2689,13 @@
       "period_key": "2026-12"
     },
     {
-      "user_id": "99fe2581-2089-4534-992a-50ab22e7313d",
-      "username": "Rusi46",
+      "user_id": "5b5101c6-5fac-4945-9818-9edce46057a3",
+      "username": "jonnyb12345",
       "tip_type": "milestone",
       "month": 12,
       "year": 2026,
-      "amount": 5.0,
-      "count": 5,
+      "amount": 6.0,
+      "count": 6,
       "period_key": "2026-12"
     },
     {
@@ -2709,16 +2709,6 @@
       "period_key": "2026-12"
     },
     {
-      "user_id": "5b5101c6-5fac-4945-9818-9edce46057a3",
-      "username": "jonnyb12345",
-      "tip_type": "milestone",
-      "month": 12,
-      "year": 2026,
-      "amount": 5.0,
-      "count": 5,
-      "period_key": "2026-12"
-    },
-    {
       "user_id": "68465667-21bf-4cd7-b674-dce075b60755",
       "username": "Laztheraz",
       "tip_type": "monthly_leaderboard",
@@ -2726,6 +2716,16 @@
       "year": 2026,
       "amount": 5.0,
       "count": 1,
+      "period_key": "2026-12"
+    },
+    {
+      "user_id": "99fe2581-2089-4534-992a-50ab22e7313d",
+      "username": "Rusi46",
+      "tip_type": "milestone",
+      "month": 12,
+      "year": 2026,
+      "amount": 5.0,
+      "count": 5,
       "period_key": "2026-12"
     },
     {
