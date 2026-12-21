@@ -1,11 +1,21 @@
 {
   "data_type": "tip_logs",
-  "last_updated": "2026-12-21T20:58:02.306853+00:00",
-  "last_updated_timestamp": 1797886682,
-  "total_tips": 5656,
+  "last_updated": "2026-12-21T21:08:03.333970+00:00",
+  "last_updated_timestamp": 1797887283,
+  "total_tips": 5657,
   "source_table": "manualtips",
   "used_fallback_query": false,
   "tips": [
+    {
+      "user_id": "3eef6ec4-55e2-4325-9290-11104b59c924",
+      "username": "wwMww",
+      "amount": 2.5,
+      "tip_type": "milestone",
+      "month": 12,
+      "year": 2026,
+      "period_key": "2026-12",
+      "tipped_at": "2026-12-21T20:59:32.228040"
+    },
     {
       "user_id": "3eef6ec4-55e2-4325-9290-11104b59c924",
       "username": "wwMww",
