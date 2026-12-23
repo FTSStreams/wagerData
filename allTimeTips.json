@@ -1,14 +1,14 @@
 {
   "data_type": "all_time_tips",
-  "last_updated": "2026-12-23T08:42:28.969942+00:00",
-  "last_updated_timestamp": 1798015348,
+  "last_updated": "2026-12-23T08:52:29.207887+00:00",
+  "last_updated_timestamp": 1798015949,
   "summary": {
-    "total_tips_sent": 5662,
-    "total_amount_sent": 127395.54,
+    "total_tips_sent": 5663,
+    "total_amount_sent": 127396.54,
     "by_type": {
       "milestone": {
-        "total_amount": 32308.7,
-        "tip_count": 4383
+        "total_amount": 32309.7,
+        "tip_count": 4384
       },
       "monthly_leaderboard": {
         "total_amount": 32810.0,
@@ -118,8 +118,8 @@
     {
       "user_id": "9ed55e72-3faa-4fbe-bf35-1291fb365c07",
       "username": "MrBrizz",
-      "total_received": 2368.55,
-      "total_tips": 286
+      "total_received": 2369.55,
+      "total_tips": 287
     },
     {
       "user_id": "9b1238e9-ed68-43f8-8f57-b9c897073844",
@@ -633,10 +633,10 @@
       "username": "MrBrizz",
       "tips_by_type": {
         "milestone": {
-          "amount": 841.75,
-          "count": 238,
+          "amount": 842.75,
+          "count": 239,
           "first_tip": "2025-05-04T16:37:49.184577",
-          "latest_tip": "2026-12-22T18:55:07.716260"
+          "latest_tip": "2026-12-23T08:43:56.764466"
         },
         "monthly_leaderboard": {
           "amount": 765.0,
@@ -675,7 +675,7 @@
           "latest_tip": "2025-06-30T00:46:56.683986"
         }
       },
-      "total_received": 2377.55
+      "total_received": 2378.55
     },
     {
       "user_id": "9b1238e9-ed68-43f8-8f57-b9c897073844",
@@ -2709,6 +2709,16 @@
       "period_key": "2026-12"
     },
     {
+      "user_id": "9ed55e72-3faa-4fbe-bf35-1291fb365c07",
+      "username": "MrBrizz",
+      "tip_type": "milestone",
+      "month": 12,
+      "year": 2026,
+      "amount": 5.0,
+      "count": 5,
+      "period_key": "2026-12"
+    },
+    {
       "user_id": "68465667-21bf-4cd7-b674-dce075b60755",
       "username": "Laztheraz",
       "tip_type": "monthly_leaderboard",
@@ -2729,16 +2739,6 @@
       "period_key": "2026-12"
     },
     {
-      "user_id": "84bcbd5b-a80a-49b0-9dbb-030bfeb0f52a",
-      "username": "Keno8",
-      "tip_type": "milestone",
-      "month": 12,
-      "year": 2026,
-      "amount": 4.0,
-      "count": 4,
-      "period_key": "2026-12"
-    },
-    {
       "user_id": "0df0959d-7648-41f4-bccc-349021c9d165",
       "username": "liq543",
       "tip_type": "milestone",
@@ -2749,8 +2749,8 @@
       "period_key": "2026-12"
     },
     {
-      "user_id": "9ed55e72-3faa-4fbe-bf35-1291fb365c07",
-      "username": "MrBrizz",
+      "user_id": "84bcbd5b-a80a-49b0-9dbb-030bfeb0f52a",
+      "username": "Keno8",
       "tip_type": "milestone",
       "month": 12,
       "year": 2026,
