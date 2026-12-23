@@ -1,11 +1,21 @@
 {
   "data_type": "tip_logs",
-  "last_updated": "2026-12-23T18:42:28.675164+00:00",
-  "last_updated_timestamp": 1798051348,
-  "total_tips": 5667,
+  "last_updated": "2026-12-23T18:52:28.840346+00:00",
+  "last_updated_timestamp": 1798051948,
+  "total_tips": 5668,
   "source_table": "manualtips",
   "used_fallback_query": false,
   "tips": [
+    {
+      "user_id": "ec5371fd-0e98-40d0-897f-e389773c0684",
+      "username": "Meepflips",
+      "amount": 12.0,
+      "tip_type": "manual",
+      "month": 12,
+      "year": 2026,
+      "period_key": "2026-12",
+      "tipped_at": "2026-12-23T18:43:27.900723"
+    },
     {
       "user_id": "9ed55e72-3faa-4fbe-bf35-1291fb365c07",
       "username": "MrBrizz",
