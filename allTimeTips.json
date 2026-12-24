@@ -1,14 +1,14 @@
 {
   "data_type": "all_time_tips",
-  "last_updated": "2026-12-24T16:37:26.452174+00:00",
-  "last_updated_timestamp": 1798130246,
+  "last_updated": "2026-12-24T16:47:25.721552+00:00",
+  "last_updated_timestamp": 1798130845,
   "summary": {
-    "total_tips_sent": 5686,
-    "total_amount_sent": 127550.76999999999,
+    "total_tips_sent": 5687,
+    "total_amount_sent": 127551.76999999999,
     "by_type": {
       "milestone": {
-        "total_amount": 32354.2,
-        "tip_count": 4402
+        "total_amount": 32355.2,
+        "tip_count": 4403
       },
       "monthly_leaderboard": {
         "total_amount": 32810.0,
@@ -1092,10 +1092,10 @@
       "username": "flipmiller",
       "tips_by_type": {
         "milestone": {
-          "amount": 242.0,
-          "count": 83,
+          "amount": 243.0,
+          "count": 84,
           "first_tip": "2026-04-06T07:21:37.988191",
-          "latest_tip": "2026-12-24T16:28:52.042186"
+          "latest_tip": "2026-12-24T16:38:52.229127"
         },
         "slot_challenge": {
           "amount": 140.0,
@@ -1128,7 +1128,7 @@
           "latest_tip": "2026-09-13T16:36:16.718899"
         }
       },
-      "total_received": 574.59
+      "total_received": 575.59
     },
     {
       "user_id": "5b5101c6-5fac-4945-9818-9edce46057a3",
@@ -2749,6 +2749,16 @@
       "period_key": "2026-12"
     },
     {
+      "user_id": "79c0ff7b-dde8-4998-beea-4f3bb4e61c3b",
+      "username": "flipmiller",
+      "tip_type": "milestone",
+      "month": 12,
+      "year": 2026,
+      "amount": 5.0,
+      "count": 5,
+      "period_key": "2026-12"
+    },
+    {
       "user_id": "0df0959d-7648-41f4-bccc-349021c9d165",
       "username": "liq543",
       "tip_type": "milestone",
@@ -2761,16 +2771,6 @@
     {
       "user_id": "84bcbd5b-a80a-49b0-9dbb-030bfeb0f52a",
       "username": "Keno8",
-      "tip_type": "milestone",
-      "month": 12,
-      "year": 2026,
-      "amount": 4.0,
-      "count": 4,
-      "period_key": "2026-12"
-    },
-    {
-      "user_id": "79c0ff7b-dde8-4998-beea-4f3bb4e61c3b",
-      "username": "flipmiller",
       "tip_type": "milestone",
       "month": 12,
       "year": 2026,
