@@ -1,14 +1,14 @@
 {
   "data_type": "all_time_tips",
-  "last_updated": "2026-12-24T01:12:28.820988+00:00",
-  "last_updated_timestamp": 1798074748,
+  "last_updated": "2026-12-24T01:22:29.047853+00:00",
+  "last_updated_timestamp": 1798075349,
   "summary": {
-    "total_tips_sent": 5670,
-    "total_amount_sent": 127504.40999999999,
+    "total_tips_sent": 5673,
+    "total_amount_sent": 127507.40999999999,
     "by_type": {
       "milestone": {
-        "total_amount": 32315.2,
-        "tip_count": 4388
+        "total_amount": 32318.2,
+        "tip_count": 4391
       },
       "monthly_leaderboard": {
         "total_amount": 32810.0,
@@ -1603,13 +1603,13 @@
           "latest_tip": "2026-04-07T23:29:54.300482"
         },
         "milestone": {
-          "amount": 28.0,
-          "count": 23,
+          "amount": 31.0,
+          "count": 26,
           "first_tip": "2026-04-07T23:13:10.213128",
-          "latest_tip": "2026-06-01T01:18:55.388096"
+          "latest_tip": "2026-12-24T01:14:58.557915"
         }
       },
-      "total_received": 78.0
+      "total_received": 81.0
     },
     {
       "user_id": "88a9a813-d9d4-4124-93dd-cfe941688f74",
@@ -1884,19 +1884,6 @@
       "total_received": 16.0
     },
     {
-      "user_id": "b4ae25fb-da28-43c0-99a8-8f5518e19502",
-      "username": "4TIFLIP",
-      "tips_by_type": {
-        "manual": {
-          "amount": 15.0,
-          "count": 3,
-          "first_tip": "2025-06-23T16:12:36.850105",
-          "latest_tip": "2025-07-22T16:07:44.059101"
-        }
-      },
-      "total_received": 15.0
-    },
-    {
       "user_id": "c185a7b0-0d02-4777-9429-46a0d1b45e55",
       "username": "HippoMike",
       "tips_by_type": {
@@ -1905,6 +1892,19 @@
           "count": 13,
           "first_tip": "2025-11-09T22:21:26.283801",
           "latest_tip": "2025-11-17T03:02:08.061438"
+        }
+      },
+      "total_received": 15.0
+    },
+    {
+      "user_id": "b4ae25fb-da28-43c0-99a8-8f5518e19502",
+      "username": "4TIFLIP",
+      "tips_by_type": {
+        "manual": {
+          "amount": 15.0,
+          "count": 3,
+          "first_tip": "2025-06-23T16:12:36.850105",
+          "latest_tip": "2025-07-22T16:07:44.059101"
         }
       },
       "total_received": 15.0
@@ -2499,9 +2499,9 @@
       "period_key": "2026-12"
     },
     {
-      "user_id": "c07bb1d1-4168-4a9a-85fd-3e12255b4de2",
-      "username": "ftsrewards",
-      "tip_type": "weekly_multiplier",
+      "user_id": "b6ea05f7-28b2-4c81-8adc-8afce3b53c64",
+      "username": "F1Fan1997",
+      "tip_type": "monthly_leaderboard",
       "month": 12,
       "year": 2026,
       "amount": 25.0,
@@ -2509,9 +2509,9 @@
       "period_key": "2026-12"
     },
     {
-      "user_id": "b6ea05f7-28b2-4c81-8adc-8afce3b53c64",
-      "username": "F1Fan1997",
-      "tip_type": "monthly_leaderboard",
+      "user_id": "c07bb1d1-4168-4a9a-85fd-3e12255b4de2",
+      "username": "ftsrewards",
+      "tip_type": "weekly_multiplier",
       "month": 12,
       "year": 2026,
       "amount": 25.0,
@@ -2539,16 +2539,6 @@
       "period_key": "2026-12"
     },
     {
-      "user_id": "2077ccc2-5abc-46a2-9b04-4a0eb04aea3b",
-      "username": "smithloic321",
-      "tip_type": "milestone",
-      "month": 12,
-      "year": 2026,
-      "amount": 18.0,
-      "count": 12,
-      "period_key": "2026-12"
-    },
-    {
       "user_id": "b6ea05f7-28b2-4c81-8adc-8afce3b53c64",
       "username": "F1Fan1997",
       "tip_type": "milestone",
@@ -2569,6 +2559,16 @@
       "period_key": "2026-12"
     },
     {
+      "user_id": "2077ccc2-5abc-46a2-9b04-4a0eb04aea3b",
+      "username": "smithloic321",
+      "tip_type": "milestone",
+      "month": 12,
+      "year": 2026,
+      "amount": 18.0,
+      "count": 12,
+      "period_key": "2026-12"
+    },
+    {
       "user_id": "3eef6ec4-55e2-4325-9290-11104b59c924",
       "username": "wwMww",
       "tip_type": "check_in",
@@ -2579,8 +2579,8 @@
       "period_key": "2026-12"
     },
     {
-      "user_id": "cc81a926-c6cc-4e65-accf-5c2f7eaa4aeb",
-      "username": "hubbi911",
+      "user_id": "68465667-21bf-4cd7-b674-dce075b60755",
+      "username": "Laztheraz",
       "tip_type": "weekly_multiplier",
       "month": 12,
       "year": 2026,
@@ -2589,8 +2589,8 @@
       "period_key": "2026-12"
     },
     {
-      "user_id": "68465667-21bf-4cd7-b674-dce075b60755",
-      "username": "Laztheraz",
+      "user_id": "cc81a926-c6cc-4e65-accf-5c2f7eaa4aeb",
+      "username": "hubbi911",
       "tip_type": "weekly_multiplier",
       "month": 12,
       "year": 2026,
@@ -2609,16 +2609,6 @@
       "period_key": "2026-12"
     },
     {
-      "user_id": "3eef6ec4-55e2-4325-9290-11104b59c924",
-      "username": "wwMww",
-      "tip_type": "milestone",
-      "month": 12,
-      "year": 2026,
-      "amount": 13.0,
-      "count": 10,
-      "period_key": "2026-12"
-    },
-    {
       "user_id": "ea574ea5-c03b-4ef5-9461-28a5774097f4",
       "username": "Altforjackpots",
       "tip_type": "milestone",
@@ -2629,8 +2619,18 @@
       "period_key": "2026-12"
     },
     {
-      "user_id": "5b5101c6-5fac-4945-9818-9edce46057a3",
-      "username": "jonnyb12345",
+      "user_id": "3eef6ec4-55e2-4325-9290-11104b59c924",
+      "username": "wwMww",
+      "tip_type": "milestone",
+      "month": 12,
+      "year": 2026,
+      "amount": 13.0,
+      "count": 10,
+      "period_key": "2026-12"
+    },
+    {
+      "user_id": "7284cdab-c1a8-4d1d-8e48-5c50978720d2",
+      "username": "rileywilsonsc",
       "tip_type": "milestone",
       "month": 12,
       "year": 2026,
@@ -2649,8 +2649,8 @@
       "period_key": "2026-12"
     },
     {
-      "user_id": "7284cdab-c1a8-4d1d-8e48-5c50978720d2",
-      "username": "rileywilsonsc",
+      "user_id": "5b5101c6-5fac-4945-9818-9edce46057a3",
+      "username": "jonnyb12345",
       "tip_type": "milestone",
       "month": 12,
       "year": 2026,
@@ -2709,13 +2709,13 @@
       "period_key": "2026-12"
     },
     {
-      "user_id": "99fe2581-2089-4534-992a-50ab22e7313d",
-      "username": "Rusi46",
-      "tip_type": "milestone",
+      "user_id": "68465667-21bf-4cd7-b674-dce075b60755",
+      "username": "Laztheraz",
+      "tip_type": "monthly_leaderboard",
       "month": 12,
       "year": 2026,
       "amount": 5.0,
-      "count": 5,
+      "count": 1,
       "period_key": "2026-12"
     },
     {
@@ -2729,13 +2729,13 @@
       "period_key": "2026-12"
     },
     {
-      "user_id": "68465667-21bf-4cd7-b674-dce075b60755",
-      "username": "Laztheraz",
-      "tip_type": "monthly_leaderboard",
+      "user_id": "99fe2581-2089-4534-992a-50ab22e7313d",
+      "username": "Rusi46",
+      "tip_type": "milestone",
       "month": 12,
       "year": 2026,
       "amount": 5.0,
-      "count": 1,
+      "count": 5,
       "period_key": "2026-12"
     },
     {
@@ -2761,6 +2761,16 @@
     {
       "user_id": "a77a45e6-df2e-4db0-a1e5-d1eaa5eae121",
       "username": "Angelz420",
+      "tip_type": "milestone",
+      "month": 12,
+      "year": 2026,
+      "amount": 3.0,
+      "count": 3,
+      "period_key": "2026-12"
+    },
+    {
+      "user_id": "e7ee94e4-7a18-4a1f-9f38-2db1515b5ebb",
+      "username": "OfficerLawless",
       "tip_type": "milestone",
       "month": 12,
       "year": 2026,
@@ -2959,16 +2969,6 @@
       "period_key": "2026-11"
     },
     {
-      "user_id": "84bcbd5b-a80a-49b0-9dbb-030bfeb0f52a",
-      "username": "Keno8",
-      "tip_type": "manual",
-      "month": 11,
-      "year": 2026,
-      "amount": 40.0,
-      "count": 4,
-      "period_key": "2026-11"
-    },
-    {
       "user_id": "b6ea05f7-28b2-4c81-8adc-8afce3b53c64",
       "username": "F1Fan1997",
       "tip_type": "manual",
@@ -2976,6 +2976,16 @@
       "year": 2026,
       "amount": 40.0,
       "count": 1,
+      "period_key": "2026-11"
+    },
+    {
+      "user_id": "84bcbd5b-a80a-49b0-9dbb-030bfeb0f52a",
+      "username": "Keno8",
+      "tip_type": "manual",
+      "month": 11,
+      "year": 2026,
+      "amount": 40.0,
+      "count": 4,
       "period_key": "2026-11"
     },
     {
@@ -3039,8 +3049,8 @@
       "period_key": "2026-11"
     },
     {
-      "user_id": "88a9a813-d9d4-4124-93dd-cfe941688f74",
-      "username": "Joeyforreal",
+      "user_id": "ea574ea5-c03b-4ef5-9461-28a5774097f4",
+      "username": "Altforjackpots",
       "tip_type": "milestone",
       "month": 11,
       "year": 2026,
@@ -3049,8 +3059,8 @@
       "period_key": "2026-11"
     },
     {
-      "user_id": "ea574ea5-c03b-4ef5-9461-28a5774097f4",
-      "username": "Altforjackpots",
+      "user_id": "88a9a813-d9d4-4124-93dd-cfe941688f74",
+      "username": "Joeyforreal",
       "tip_type": "milestone",
       "month": 11,
       "year": 2026,
@@ -3179,16 +3189,6 @@
       "period_key": "2026-11"
     },
     {
-      "user_id": "a77a45e6-df2e-4db0-a1e5-d1eaa5eae121",
-      "username": "Angelz420",
-      "tip_type": "manual",
-      "month": 11,
-      "year": 2026,
-      "amount": 5.0,
-      "count": 1,
-      "period_key": "2026-11"
-    },
-    {
       "user_id": "7f921117-01a7-4d12-9605-3e33f03c14de",
       "username": "Alxxwilson",
       "tip_type": "manual",
@@ -3229,6 +3229,16 @@
       "period_key": "2026-11"
     },
     {
+      "user_id": "a77a45e6-df2e-4db0-a1e5-d1eaa5eae121",
+      "username": "Angelz420",
+      "tip_type": "manual",
+      "month": 11,
+      "year": 2026,
+      "amount": 5.0,
+      "count": 1,
+      "period_key": "2026-11"
+    },
+    {
       "user_id": "0df0959d-7648-41f4-bccc-349021c9d165",
       "username": "liq543",
       "tip_type": "milestone",
@@ -3239,28 +3249,8 @@
       "period_key": "2026-11"
     },
     {
-      "user_id": "0097beeb-d32b-4788-b48a-7d87400bcf59",
-      "username": "TMandame",
-      "tip_type": "milestone",
-      "month": 11,
-      "year": 2026,
-      "amount": 3.0,
-      "count": 3,
-      "period_key": "2026-11"
-    },
-    {
       "user_id": "9ed55e72-3faa-4fbe-bf35-1291fb365c07",
       "username": "MrBrizz",
-      "tip_type": "milestone",
-      "month": 11,
-      "year": 2026,
-      "amount": 3.0,
-      "count": 3,
-      "period_key": "2026-11"
-    },
-    {
-      "user_id": "f726cbf9-075c-4a2e-8ba9-05817aa24172",
-      "username": "Calabaza333",
       "tip_type": "milestone",
       "month": 11,
       "year": 2026,
@@ -3279,6 +3269,26 @@
       "period_key": "2026-11"
     },
     {
+      "user_id": "0097beeb-d32b-4788-b48a-7d87400bcf59",
+      "username": "TMandame",
+      "tip_type": "milestone",
+      "month": 11,
+      "year": 2026,
+      "amount": 3.0,
+      "count": 3,
+      "period_key": "2026-11"
+    },
+    {
+      "user_id": "f726cbf9-075c-4a2e-8ba9-05817aa24172",
+      "username": "Calabaza333",
+      "tip_type": "milestone",
+      "month": 11,
+      "year": 2026,
+      "amount": 3.0,
+      "count": 3,
+      "period_key": "2026-11"
+    },
+    {
       "user_id": "fb2475ce-e59f-4fd1-8edb-17b3e743423e",
       "username": "WCDegen",
       "tip_type": "check_in",
@@ -3289,8 +3299,8 @@
       "period_key": "2026-11"
     },
     {
-      "user_id": "fb2475ce-e59f-4fd1-8edb-17b3e743423e",
-      "username": "WCDegen",
+      "user_id": "bd20777e-c782-4ab8-92c7-da5c25eb191c",
+      "username": "Ezeesq96",
       "tip_type": "milestone",
       "month": 11,
       "year": 2026,
@@ -3299,8 +3309,8 @@
       "period_key": "2026-11"
     },
     {
-      "user_id": "bd20777e-c782-4ab8-92c7-da5c25eb191c",
-      "username": "Ezeesq96",
+      "user_id": "fb2475ce-e59f-4fd1-8edb-17b3e743423e",
+      "username": "WCDegen",
       "tip_type": "milestone",
       "month": 11,
       "year": 2026,
@@ -3429,6 +3439,16 @@
       "period_key": "2026-10"
     },
     {
+      "user_id": "68465667-21bf-4cd7-b674-dce075b60755",
+      "username": "Laztheraz",
+      "tip_type": "milestone",
+      "month": 10,
+      "year": 2026,
+      "amount": 153.0,
+      "count": 19,
+      "period_key": "2026-10"
+    },
+    {
       "user_id": "2077ccc2-5abc-46a2-9b04-4a0eb04aea3b",
       "username": "smithloic321",
       "tip_type": "milestone",
@@ -3441,16 +3461,6 @@
     {
       "user_id": "d6a0ca4d-0f66-47f2-a05b-464abdaa808b",
       "username": "ProxyWoxy",
-      "tip_type": "milestone",
-      "month": 10,
-      "year": 2026,
-      "amount": 153.0,
-      "count": 19,
-      "period_key": "2026-10"
-    },
-    {
-      "user_id": "68465667-21bf-4cd7-b674-dce075b60755",
-      "username": "Laztheraz",
       "tip_type": "milestone",
       "month": 10,
       "year": 2026,
@@ -3539,8 +3549,8 @@
       "period_key": "2026-10"
     },
     {
-      "user_id": "fb2475ce-e59f-4fd1-8edb-17b3e743423e",
-      "username": "WCDegen",
+      "user_id": "bd20777e-c782-4ab8-92c7-da5c25eb191c",
+      "username": "Ezeesq96",
       "tip_type": "milestone",
       "month": 10,
       "year": 2026,
@@ -3549,8 +3559,8 @@
       "period_key": "2026-10"
     },
     {
-      "user_id": "bd20777e-c782-4ab8-92c7-da5c25eb191c",
-      "username": "Ezeesq96",
+      "user_id": "fb2475ce-e59f-4fd1-8edb-17b3e743423e",
+      "username": "WCDegen",
       "tip_type": "milestone",
       "month": 10,
       "year": 2026,
@@ -3569,16 +3579,6 @@
       "period_key": "2026-10"
     },
     {
-      "user_id": "68465667-21bf-4cd7-b674-dce075b60755",
-      "username": "Laztheraz",
-      "tip_type": "weekly_multiplier",
-      "month": 10,
-      "year": 2026,
-      "amount": 40.0,
-      "count": 2,
-      "period_key": "2026-10"
-    },
-    {
       "user_id": "cc81a926-c6cc-4e65-accf-5c2f7eaa4aeb",
       "username": "hubbi911",
       "tip_type": "monthly_leaderboard",
@@ -3586,6 +3586,16 @@
       "year": 2026,
       "amount": 40.0,
       "count": 1,
+      "period_key": "2026-10"
+    },
+    {
+      "user_id": "68465667-21bf-4cd7-b674-dce075b60755",
+      "username": "Laztheraz",
+      "tip_type": "weekly_multiplier",
+      "month": 10,
+      "year": 2026,
+      "amount": 40.0,
+      "count": 2,
       "period_key": "2026-10"
     },
     {
@@ -3629,8 +3639,8 @@
       "period_key": "2026-10"
     },
     {
-      "user_id": "b6ea05f7-28b2-4c81-8adc-8afce3b53c64",
-      "username": "F1Fan1997",
+      "user_id": "7f921117-01a7-4d12-9605-3e33f03c14de",
+      "username": "Alxxwilson",
       "tip_type": "manual",
       "month": 10,
       "year": 2026,
@@ -3649,8 +3659,8 @@
       "period_key": "2026-10"
     },
     {
-      "user_id": "7f921117-01a7-4d12-9605-3e33f03c14de",
-      "username": "Alxxwilson",
+      "user_id": "b6ea05f7-28b2-4c81-8adc-8afce3b53c64",
+      "username": "F1Fan1997",
       "tip_type": "manual",
       "month": 10,
       "year": 2026,
@@ -3669,16 +3679,6 @@
       "period_key": "2026-10"
     },
     {
-      "user_id": "3eef6ec4-55e2-4325-9290-11104b59c924",
-      "username": "wwMww",
-      "tip_type": "milestone",
-      "month": 10,
-      "year": 2026,
-      "amount": 18.0,
-      "count": 12,
-      "period_key": "2026-10"
-    },
-    {
       "user_id": "a77a45e6-df2e-4db0-a1e5-d1eaa5eae121",
       "username": "Angelz420",
       "tip_type": "milestone",
@@ -3689,23 +3689,13 @@
       "period_key": "2026-10"
     },
     {
-      "user_id": "bd20777e-c782-4ab8-92c7-da5c25eb191c",
-      "username": "Ezeesq96",
-      "tip_type": "weekly_multiplier",
+      "user_id": "3eef6ec4-55e2-4325-9290-11104b59c924",
+      "username": "wwMww",
+      "tip_type": "milestone",
       "month": 10,
       "year": 2026,
-      "amount": 15.0,
-      "count": 1,
-      "period_key": "2026-10"
-    },
-    {
-      "user_id": "fb2475ce-e59f-4fd1-8edb-17b3e743423e",
-      "username": "WCDegen",
-      "tip_type": "weekly_multiplier",
-      "month": 10,
-      "year": 2026,
-      "amount": 15.0,
-      "count": 1,
+      "amount": 18.0,
+      "count": 12,
       "period_key": "2026-10"
     },
     {
@@ -3722,6 +3712,26 @@
       "user_id": "b2e58746-e262-46fd-9de4-3c85af75daf7",
       "username": "ohmyramm",
       "tip_type": "manual",
+      "month": 10,
+      "year": 2026,
+      "amount": 15.0,
+      "count": 1,
+      "period_key": "2026-10"
+    },
+    {
+      "user_id": "bd20777e-c782-4ab8-92c7-da5c25eb191c",
+      "username": "Ezeesq96",
+      "tip_type": "weekly_multiplier",
+      "month": 10,
+      "year": 2026,
+      "amount": 15.0,
+      "count": 1,
+      "period_key": "2026-10"
+    },
+    {
+      "user_id": "fb2475ce-e59f-4fd1-8edb-17b3e743423e",
+      "username": "WCDegen",
+      "tip_type": "weekly_multiplier",
       "month": 10,
       "year": 2026,
       "amount": 15.0,
@@ -3759,8 +3769,8 @@
       "period_key": "2026-10"
     },
     {
-      "user_id": "b6ea05f7-28b2-4c81-8adc-8afce3b53c64",
-      "username": "F1Fan1997",
+      "user_id": "d57ed2f5-814a-42cd-b347-0675b4dc3dcd",
+      "username": "slicksloth97",
       "tip_type": "weekly_multiplier",
       "month": 10,
       "year": 2026,
@@ -3769,8 +3779,8 @@
       "period_key": "2026-10"
     },
     {
-      "user_id": "d57ed2f5-814a-42cd-b347-0675b4dc3dcd",
-      "username": "slicksloth97",
+      "user_id": "b6ea05f7-28b2-4c81-8adc-8afce3b53c64",
+      "username": "F1Fan1997",
       "tip_type": "weekly_multiplier",
       "month": 10,
       "year": 2026,
@@ -3799,18 +3809,8 @@
       "period_key": "2026-10"
     },
     {
-      "user_id": "7f921117-01a7-4d12-9605-3e33f03c14de",
-      "username": "Alxxwilson",
-      "tip_type": "milestone",
-      "month": 10,
-      "year": 2026,
-      "amount": 7.0,
-      "count": 7,
-      "period_key": "2026-10"
-    },
-    {
-      "user_id": "b2e58746-e262-46fd-9de4-3c85af75daf7",
-      "username": "ohmyramm",
+      "user_id": "7284cdab-c1a8-4d1d-8e48-5c50978720d2",
+      "username": "rileywilsonsc",
       "tip_type": "milestone",
       "month": 10,
       "year": 2026,
@@ -3829,13 +3829,33 @@
       "period_key": "2026-10"
     },
     {
-      "user_id": "7284cdab-c1a8-4d1d-8e48-5c50978720d2",
-      "username": "rileywilsonsc",
+      "user_id": "b2e58746-e262-46fd-9de4-3c85af75daf7",
+      "username": "ohmyramm",
       "tip_type": "milestone",
       "month": 10,
       "year": 2026,
       "amount": 7.0,
       "count": 7,
+      "period_key": "2026-10"
+    },
+    {
+      "user_id": "7f921117-01a7-4d12-9605-3e33f03c14de",
+      "username": "Alxxwilson",
+      "tip_type": "milestone",
+      "month": 10,
+      "year": 2026,
+      "amount": 7.0,
+      "count": 7,
+      "period_key": "2026-10"
+    },
+    {
+      "user_id": "c92f1498-d979-4ce8-b538-68234d5f0f2d",
+      "username": "MrExcitable",
+      "tip_type": "milestone",
+      "month": 10,
+      "year": 2026,
+      "amount": 6.0,
+      "count": 6,
       "period_key": "2026-10"
     },
     {
@@ -3851,16 +3871,6 @@
     {
       "user_id": "84bcbd5b-a80a-49b0-9dbb-030bfeb0f52a",
       "username": "Keno8",
-      "tip_type": "milestone",
-      "month": 10,
-      "year": 2026,
-      "amount": 6.0,
-      "count": 6,
-      "period_key": "2026-10"
-    },
-    {
-      "user_id": "c92f1498-d979-4ce8-b538-68234d5f0f2d",
-      "username": "MrExcitable",
       "tip_type": "milestone",
       "month": 10,
       "year": 2026,
@@ -3909,8 +3919,8 @@
       "period_key": "2026-10"
     },
     {
-      "user_id": "4c3b9e0e-cbed-48b6-9286-414dbe49ddd2",
-      "username": "tremor11",
+      "user_id": "05955851-d561-4108-81cd-d6a92727c15e",
+      "username": "chikytun",
       "tip_type": "milestone",
       "month": 10,
       "year": 2026,
@@ -3919,8 +3929,8 @@
       "period_key": "2026-10"
     },
     {
-      "user_id": "05955851-d561-4108-81cd-d6a92727c15e",
-      "username": "chikytun",
+      "user_id": "4c3b9e0e-cbed-48b6-9286-414dbe49ddd2",
+      "username": "tremor11",
       "tip_type": "milestone",
       "month": 10,
       "year": 2026,
@@ -4159,26 +4169,6 @@
       "period_key": "2026-09"
     },
     {
-      "user_id": "5b5101c6-5fac-4945-9818-9edce46057a3",
-      "username": "jonnyb12345",
-      "tip_type": "weekly_multiplier",
-      "month": 9,
-      "year": 2026,
-      "amount": 25.0,
-      "count": 1,
-      "period_key": "2026-09"
-    },
-    {
-      "user_id": "b6ea05f7-28b2-4c81-8adc-8afce3b53c64",
-      "username": "F1Fan1997",
-      "tip_type": "monthly_leaderboard",
-      "month": 9,
-      "year": 2026,
-      "amount": 25.0,
-      "count": 1,
-      "period_key": "2026-09"
-    },
-    {
       "user_id": "2077ccc2-5abc-46a2-9b04-4a0eb04aea3b",
       "username": "smithloic321",
       "tip_type": "weekly_multiplier",
@@ -4199,6 +4189,26 @@
       "period_key": "2026-09"
     },
     {
+      "user_id": "5b5101c6-5fac-4945-9818-9edce46057a3",
+      "username": "jonnyb12345",
+      "tip_type": "weekly_multiplier",
+      "month": 9,
+      "year": 2026,
+      "amount": 25.0,
+      "count": 1,
+      "period_key": "2026-09"
+    },
+    {
+      "user_id": "b6ea05f7-28b2-4c81-8adc-8afce3b53c64",
+      "username": "F1Fan1997",
+      "tip_type": "monthly_leaderboard",
+      "month": 9,
+      "year": 2026,
+      "amount": 25.0,
+      "count": 1,
+      "period_key": "2026-09"
+    },
+    {
       "user_id": "4ac628f6-9b06-4716-aa34-b17f8a3e2cca",
       "username": "DNich11",
       "tip_type": "weekly_multiplier",
@@ -4209,8 +4219,8 @@
       "period_key": "2026-09"
     },
     {
-      "user_id": "dc3dc9eb-c862-4241-a546-8fb85437a0d3",
-      "username": "Jakaflip",
+      "user_id": "bd20777e-c782-4ab8-92c7-da5c25eb191c",
+      "username": "Ezeesq96",
       "tip_type": "milestone",
       "month": 9,
       "year": 2026,
@@ -4219,8 +4229,8 @@
       "period_key": "2026-09"
     },
     {
-      "user_id": "bd20777e-c782-4ab8-92c7-da5c25eb191c",
-      "username": "Ezeesq96",
+      "user_id": "dc3dc9eb-c862-4241-a546-8fb85437a0d3",
+      "username": "Jakaflip",
       "tip_type": "milestone",
       "month": 9,
       "year": 2026,
@@ -4249,16 +4259,6 @@
       "period_key": "2026-09"
     },
     {
-      "user_id": "b6ea05f7-28b2-4c81-8adc-8afce3b53c64",
-      "username": "F1Fan1997",
-      "tip_type": "weekly_multiplier",
-      "month": 9,
-      "year": 2026,
-      "amount": 15.0,
-      "count": 1,
-      "period_key": "2026-09"
-    },
-    {
       "user_id": "16a098a3-be65-45a4-bcb5-72716ba74664",
       "username": "Gabtoupin",
       "tip_type": "weekly_multiplier",
@@ -4269,8 +4269,18 @@
       "period_key": "2026-09"
     },
     {
-      "user_id": "0df0959d-7648-41f4-bccc-349021c9d165",
-      "username": "liq543",
+      "user_id": "b6ea05f7-28b2-4c81-8adc-8afce3b53c64",
+      "username": "F1Fan1997",
+      "tip_type": "weekly_multiplier",
+      "month": 9,
+      "year": 2026,
+      "amount": 15.0,
+      "count": 1,
+      "period_key": "2026-09"
+    },
+    {
+      "user_id": "7531f2d4-c277-4209-9ecc-4c71817e08be",
+      "username": "gtggioflip83",
       "tip_type": "milestone",
       "month": 9,
       "year": 2026,
@@ -4279,8 +4289,8 @@
       "period_key": "2026-09"
     },
     {
-      "user_id": "7531f2d4-c277-4209-9ecc-4c71817e08be",
-      "username": "gtggioflip83",
+      "user_id": "0df0959d-7648-41f4-bccc-349021c9d165",
+      "username": "liq543",
       "tip_type": "milestone",
       "month": 9,
       "year": 2026,
@@ -4299,16 +4309,6 @@
       "period_key": "2026-09"
     },
     {
-      "user_id": "ec5371fd-0e98-40d0-897f-e389773c0684",
-      "username": "Meepflips",
-      "tip_type": "weekly_multiplier",
-      "month": 9,
-      "year": 2026,
-      "amount": 10.0,
-      "count": 1,
-      "period_key": "2026-09"
-    },
-    {
       "user_id": "7531f2d4-c277-4209-9ecc-4c71817e08be",
       "username": "gtggioflip83",
       "tip_type": "manual",
@@ -4316,6 +4316,16 @@
       "year": 2026,
       "amount": 10.0,
       "count": 2,
+      "period_key": "2026-09"
+    },
+    {
+      "user_id": "ec5371fd-0e98-40d0-897f-e389773c0684",
+      "username": "Meepflips",
+      "tip_type": "weekly_multiplier",
+      "month": 9,
+      "year": 2026,
+      "amount": 10.0,
+      "count": 1,
       "period_key": "2026-09"
     },
     {
@@ -4359,8 +4369,8 @@
       "period_key": "2026-09"
     },
     {
-      "user_id": "d57ed2f5-814a-42cd-b347-0675b4dc3dcd",
-      "username": "slicksloth97",
+      "user_id": "a77a45e6-df2e-4db0-a1e5-d1eaa5eae121",
+      "username": "Angelz420",
       "tip_type": "milestone",
       "month": 9,
       "year": 2026,
@@ -4369,8 +4379,8 @@
       "period_key": "2026-09"
     },
     {
-      "user_id": "a77a45e6-df2e-4db0-a1e5-d1eaa5eae121",
-      "username": "Angelz420",
+      "user_id": "d57ed2f5-814a-42cd-b347-0675b4dc3dcd",
+      "username": "slicksloth97",
       "tip_type": "milestone",
       "month": 9,
       "year": 2026,
@@ -4389,13 +4399,13 @@
       "period_key": "2026-09"
     },
     {
-      "user_id": "4ac628f6-9b06-4716-aa34-b17f8a3e2cca",
-      "username": "DNich11",
-      "tip_type": "milestone",
+      "user_id": "e5691104-b300-48ea-bf6b-bde10bea2c79",
+      "username": "SwitchAlbania",
+      "tip_type": "manual",
       "month": 9,
       "year": 2026,
       "amount": 5.0,
-      "count": 5,
+      "count": 1,
       "period_key": "2026-09"
     },
     {
@@ -4409,13 +4419,13 @@
       "period_key": "2026-09"
     },
     {
-      "user_id": "e5691104-b300-48ea-bf6b-bde10bea2c79",
-      "username": "SwitchAlbania",
-      "tip_type": "manual",
+      "user_id": "4ac628f6-9b06-4716-aa34-b17f8a3e2cca",
+      "username": "DNich11",
+      "tip_type": "milestone",
       "month": 9,
       "year": 2026,
       "amount": 5.0,
-      "count": 1,
+      "count": 5,
       "period_key": "2026-09"
     },
     {
@@ -4436,16 +4446,6 @@
       "year": 2026,
       "amount": 4.31,
       "count": 3,
-      "period_key": "2026-09"
-    },
-    {
-      "user_id": "84bcbd5b-a80a-49b0-9dbb-030bfeb0f52a",
-      "username": "Keno8",
-      "tip_type": "milestone",
-      "month": 9,
-      "year": 2026,
-      "amount": 4.0,
-      "count": 4,
       "period_key": "2026-09"
     },
     {
@@ -4476,6 +4476,16 @@
       "year": 2026,
       "amount": 4.0,
       "count": 3,
+      "period_key": "2026-09"
+    },
+    {
+      "user_id": "84bcbd5b-a80a-49b0-9dbb-030bfeb0f52a",
+      "username": "Keno8",
+      "tip_type": "milestone",
+      "month": 9,
+      "year": 2026,
+      "amount": 4.0,
+      "count": 4,
       "period_key": "2026-09"
     },
     {
@@ -4679,16 +4689,6 @@
       "period_key": "2026-08"
     },
     {
-      "user_id": "fb2475ce-e59f-4fd1-8edb-17b3e743423e",
-      "username": "WCDegen",
-      "tip_type": "weekly_multiplier",
-      "month": 8,
-      "year": 2026,
-      "amount": 45.0,
-      "count": 3,
-      "period_key": "2026-08"
-    },
-    {
       "user_id": "ec5371fd-0e98-40d0-897f-e389773c0684",
       "username": "Meepflips",
       "tip_type": "manual",
@@ -4696,6 +4696,16 @@
       "year": 2026,
       "amount": 45.0,
       "count": 5,
+      "period_key": "2026-08"
+    },
+    {
+      "user_id": "fb2475ce-e59f-4fd1-8edb-17b3e743423e",
+      "username": "WCDegen",
+      "tip_type": "weekly_multiplier",
+      "month": 8,
+      "year": 2026,
+      "amount": 45.0,
+      "count": 3,
       "period_key": "2026-08"
     },
     {
@@ -4749,8 +4759,8 @@
       "period_key": "2026-08"
     },
     {
-      "user_id": "8f79fff3-052e-4692-9d4f-ae3a36931d21",
-      "username": "Jameskobi10",
+      "user_id": "b6ea05f7-28b2-4c81-8adc-8afce3b53c64",
+      "username": "F1Fan1997",
       "tip_type": "milestone",
       "month": 8,
       "year": 2026,
@@ -4759,8 +4769,8 @@
       "period_key": "2026-08"
     },
     {
-      "user_id": "b6ea05f7-28b2-4c81-8adc-8afce3b53c64",
-      "username": "F1Fan1997",
+      "user_id": "8f79fff3-052e-4692-9d4f-ae3a36931d21",
+      "username": "Jameskobi10",
       "tip_type": "milestone",
       "month": 8,
       "year": 2026,
@@ -4799,6 +4809,16 @@
       "period_key": "2026-08"
     },
     {
+      "user_id": "dc3dc9eb-c862-4241-a546-8fb85437a0d3",
+      "username": "Jakaflip",
+      "tip_type": "weekly_multiplier",
+      "month": 8,
+      "year": 2026,
+      "amount": 25.0,
+      "count": 1,
+      "period_key": "2026-08"
+    },
+    {
       "user_id": "84bcbd5b-a80a-49b0-9dbb-030bfeb0f52a",
       "username": "Keno8",
       "tip_type": "manual",
@@ -4806,26 +4826,6 @@
       "year": 2026,
       "amount": 25.0,
       "count": 4,
-      "period_key": "2026-08"
-    },
-    {
-      "user_id": "d57ed2f5-814a-42cd-b347-0675b4dc3dcd",
-      "username": "slicksloth97",
-      "tip_type": "monthly_leaderboard",
-      "month": 8,
-      "year": 2026,
-      "amount": 25.0,
-      "count": 1,
-      "period_key": "2026-08"
-    },
-    {
-      "user_id": "308ef436-7542-4b42-a13a-799e218e1f26",
-      "username": "gl13",
-      "tip_type": "manual",
-      "month": 8,
-      "year": 2026,
-      "amount": 25.0,
-      "count": 1,
       "period_key": "2026-08"
     },
     {
@@ -4839,9 +4839,19 @@
       "period_key": "2026-08"
     },
     {
-      "user_id": "dc3dc9eb-c862-4241-a546-8fb85437a0d3",
-      "username": "Jakaflip",
-      "tip_type": "weekly_multiplier",
+      "user_id": "308ef436-7542-4b42-a13a-799e218e1f26",
+      "username": "gl13",
+      "tip_type": "manual",
+      "month": 8,
+      "year": 2026,
+      "amount": 25.0,
+      "count": 1,
+      "period_key": "2026-08"
+    },
+    {
+      "user_id": "d57ed2f5-814a-42cd-b347-0675b4dc3dcd",
+      "username": "slicksloth97",
+      "tip_type": "monthly_leaderboard",
       "month": 8,
       "year": 2026,
       "amount": 25.0,
@@ -4879,13 +4889,13 @@
       "period_key": "2026-08"
     },
     {
-      "user_id": "9ed55e72-3faa-4fbe-bf35-1291fb365c07",
-      "username": "MrBrizz",
-      "tip_type": "weekly_multiplier",
+      "user_id": "0df0959d-7648-41f4-bccc-349021c9d165",
+      "username": "liq543",
+      "tip_type": "milestone",
       "month": 8,
       "year": 2026,
       "amount": 15.0,
-      "count": 1,
+      "count": 11,
       "period_key": "2026-08"
     },
     {
@@ -4899,18 +4909,8 @@
       "period_key": "2026-08"
     },
     {
-      "user_id": "0df0959d-7648-41f4-bccc-349021c9d165",
-      "username": "liq543",
-      "tip_type": "milestone",
-      "month": 8,
-      "year": 2026,
-      "amount": 15.0,
-      "count": 11,
-      "period_key": "2026-08"
-    },
-    {
-      "user_id": "7531f2d4-c277-4209-9ecc-4c71817e08be",
-      "username": "gtggioflip83",
+      "user_id": "9ed55e72-3faa-4fbe-bf35-1291fb365c07",
+      "username": "MrBrizz",
       "tip_type": "weekly_multiplier",
       "month": 8,
       "year": 2026,
@@ -4929,12 +4929,12 @@
       "period_key": "2026-08"
     },
     {
-      "user_id": "5b5101c6-5fac-4945-9818-9edce46057a3",
-      "username": "jonnyb12345",
+      "user_id": "7531f2d4-c277-4209-9ecc-4c71817e08be",
+      "username": "gtggioflip83",
       "tip_type": "weekly_multiplier",
       "month": 8,
       "year": 2026,
-      "amount": 10.0,
+      "amount": 15.0,
       "count": 1,
       "period_key": "2026-08"
     },
@@ -4949,18 +4949,18 @@
       "period_key": "2026-08"
     },
     {
-      "user_id": "4ac628f6-9b06-4716-aa34-b17f8a3e2cca",
-      "username": "DNich11",
-      "tip_type": "milestone",
+      "user_id": "5b5101c6-5fac-4945-9818-9edce46057a3",
+      "username": "jonnyb12345",
+      "tip_type": "weekly_multiplier",
       "month": 8,
       "year": 2026,
-      "amount": 8.0,
-      "count": 8,
+      "amount": 10.0,
+      "count": 1,
       "period_key": "2026-08"
     },
     {
-      "user_id": "d6a0ca4d-0f66-47f2-a05b-464abdaa808b",
-      "username": "ProxyWoxy",
+      "user_id": "4ac628f6-9b06-4716-aa34-b17f8a3e2cca",
+      "username": "DNich11",
       "tip_type": "milestone",
       "month": 8,
       "year": 2026,
@@ -4979,13 +4979,23 @@
       "period_key": "2026-08"
     },
     {
-      "user_id": "88a9a813-d9d4-4124-93dd-cfe941688f74",
-      "username": "Joeyforreal",
+      "user_id": "d6a0ca4d-0f66-47f2-a05b-464abdaa808b",
+      "username": "ProxyWoxy",
       "tip_type": "milestone",
       "month": 8,
       "year": 2026,
+      "amount": 8.0,
+      "count": 8,
+      "period_key": "2026-08"
+    },
+    {
+      "user_id": "f3f76c8a-7d8a-4b23-a5a8-31fafb032226",
+      "username": "Modernehustle",
+      "tip_type": "manual",
+      "month": 8,
+      "year": 2026,
       "amount": 7.0,
-      "count": 7,
+      "count": 1,
       "period_key": "2026-08"
     },
     {
@@ -4999,13 +5009,13 @@
       "period_key": "2026-08"
     },
     {
-      "user_id": "f3f76c8a-7d8a-4b23-a5a8-31fafb032226",
-      "username": "Modernehustle",
-      "tip_type": "manual",
+      "user_id": "88a9a813-d9d4-4124-93dd-cfe941688f74",
+      "username": "Joeyforreal",
+      "tip_type": "milestone",
       "month": 8,
       "year": 2026,
       "amount": 7.0,
-      "count": 1,
+      "count": 7,
       "period_key": "2026-08"
     },
     {
@@ -5039,16 +5049,6 @@
       "period_key": "2026-08"
     },
     {
-      "user_id": "f6b590d8-3683-4922-90cd-71dc0c51a08d",
-      "username": "Flipmeover",
-      "tip_type": "manual",
-      "month": 8,
-      "year": 2026,
-      "amount": 5.0,
-      "count": 1,
-      "period_key": "2026-08"
-    },
-    {
       "user_id": "bd20777e-c782-4ab8-92c7-da5c25eb191c",
       "username": "Ezeesq96",
       "tip_type": "manual",
@@ -5066,6 +5066,16 @@
       "year": 2026,
       "amount": 5.0,
       "count": 5,
+      "period_key": "2026-08"
+    },
+    {
+      "user_id": "f6b590d8-3683-4922-90cd-71dc0c51a08d",
+      "username": "Flipmeover",
+      "tip_type": "manual",
+      "month": 8,
+      "year": 2026,
+      "amount": 5.0,
+      "count": 1,
       "period_key": "2026-08"
     },
     {
@@ -5139,16 +5149,6 @@
       "period_key": "2026-08"
     },
     {
-      "user_id": "50ee3f41-b0e6-407d-8f42-16fee9f3db27",
-      "username": "dFxTANK",
-      "tip_type": "milestone",
-      "month": 8,
-      "year": 2026,
-      "amount": 2.0,
-      "count": 2,
-      "period_key": "2026-08"
-    },
-    {
       "user_id": "0097beeb-d32b-4788-b48a-7d87400bcf59",
       "username": "TMandame",
       "tip_type": "check_in",
@@ -5156,6 +5156,16 @@
       "year": 2026,
       "amount": 2.0,
       "count": 1,
+      "period_key": "2026-08"
+    },
+    {
+      "user_id": "50ee3f41-b0e6-407d-8f42-16fee9f3db27",
+      "username": "dFxTANK",
+      "tip_type": "milestone",
+      "month": 8,
+      "year": 2026,
+      "amount": 2.0,
+      "count": 2,
       "period_key": "2026-08"
     },
     {
@@ -5179,9 +5189,9 @@
       "period_key": "2026-08"
     },
     {
-      "user_id": "bd20777e-c782-4ab8-92c7-da5c25eb191c",
-      "username": "Ezeesq96",
-      "tip_type": "check_in",
+      "user_id": "002aa088-f1cc-4641-ac75-045ef2f8d411",
+      "username": "sniperskin",
+      "tip_type": "milestone",
       "month": 8,
       "year": 2026,
       "amount": 1.0,
@@ -5189,9 +5199,9 @@
       "period_key": "2026-08"
     },
     {
-      "user_id": "f3f76c8a-7d8a-4b23-a5a8-31fafb032226",
-      "username": "Modernehustle",
-      "tip_type": "milestone",
+      "user_id": "bd20777e-c782-4ab8-92c7-da5c25eb191c",
+      "username": "Ezeesq96",
+      "tip_type": "check_in",
       "month": 8,
       "year": 2026,
       "amount": 1.0,
@@ -5209,8 +5219,8 @@
       "period_key": "2026-08"
     },
     {
-      "user_id": "002aa088-f1cc-4641-ac75-045ef2f8d411",
-      "username": "sniperskin",
+      "user_id": "f3f76c8a-7d8a-4b23-a5a8-31fafb032226",
+      "username": "Modernehustle",
       "tip_type": "milestone",
       "month": 8,
       "year": 2026,
@@ -5359,8 +5369,8 @@
       "period_key": "2026-07"
     },
     {
-      "user_id": "dc3dc9eb-c862-4241-a546-8fb85437a0d3",
-      "username": "Jakaflip",
+      "user_id": "16a098a3-be65-45a4-bcb5-72716ba74664",
+      "username": "Gabtoupin",
       "tip_type": "milestone",
       "month": 7,
       "year": 2026,
@@ -5369,8 +5379,8 @@
       "period_key": "2026-07"
     },
     {
-      "user_id": "16a098a3-be65-45a4-bcb5-72716ba74664",
-      "username": "Gabtoupin",
+      "user_id": "dc3dc9eb-c862-4241-a546-8fb85437a0d3",
+      "username": "Jakaflip",
       "tip_type": "milestone",
       "month": 7,
       "year": 2026,
@@ -5489,16 +5499,6 @@
       "period_key": "2026-07"
     },
     {
-      "user_id": "9ed55e72-3faa-4fbe-bf35-1291fb365c07",
-      "username": "MrBrizz",
-      "tip_type": "weekly_multiplier",
-      "month": 7,
-      "year": 2026,
-      "amount": 30.0,
-      "count": 2,
-      "period_key": "2026-07"
-    },
-    {
       "user_id": "79c0ff7b-dde8-4998-beea-4f3bb4e61c3b",
       "username": "flipmiller",
       "tip_type": "monthly_leaderboard",
@@ -5506,6 +5506,16 @@
       "year": 2026,
       "amount": 30.0,
       "count": 1,
+      "period_key": "2026-07"
+    },
+    {
+      "user_id": "9ed55e72-3faa-4fbe-bf35-1291fb365c07",
+      "username": "MrBrizz",
+      "tip_type": "weekly_multiplier",
+      "month": 7,
+      "year": 2026,
+      "amount": 30.0,
+      "count": 2,
       "period_key": "2026-07"
     },
     {
@@ -5519,8 +5529,28 @@
       "period_key": "2026-07"
     },
     {
+      "user_id": "ec5371fd-0e98-40d0-897f-e389773c0684",
+      "username": "Meepflips",
+      "tip_type": "monthly_leaderboard",
+      "month": 7,
+      "year": 2026,
+      "amount": 25.0,
+      "count": 1,
+      "period_key": "2026-07"
+    },
+    {
       "user_id": "8f79fff3-052e-4692-9d4f-ae3a36931d21",
       "username": "Jameskobi10",
+      "tip_type": "weekly_multiplier",
+      "month": 7,
+      "year": 2026,
+      "amount": 25.0,
+      "count": 1,
+      "period_key": "2026-07"
+    },
+    {
+      "user_id": "79c0ff7b-dde8-4998-beea-4f3bb4e61c3b",
+      "username": "flipmiller",
       "tip_type": "weekly_multiplier",
       "month": 7,
       "year": 2026,
@@ -5539,26 +5569,6 @@
       "period_key": "2026-07"
     },
     {
-      "user_id": "ec5371fd-0e98-40d0-897f-e389773c0684",
-      "username": "Meepflips",
-      "tip_type": "monthly_leaderboard",
-      "month": 7,
-      "year": 2026,
-      "amount": 25.0,
-      "count": 1,
-      "period_key": "2026-07"
-    },
-    {
-      "user_id": "79c0ff7b-dde8-4998-beea-4f3bb4e61c3b",
-      "username": "flipmiller",
-      "tip_type": "weekly_multiplier",
-      "month": 7,
-      "year": 2026,
-      "amount": 25.0,
-      "count": 1,
-      "period_key": "2026-07"
-    },
-    {
       "user_id": "8ec037ae-a2b4-4266-8239-c31d9c95ef04",
       "username": "WhiteRabbit420",
       "tip_type": "milestone",
@@ -5566,16 +5576,6 @@
       "year": 2026,
       "amount": 24.0,
       "count": 13,
-      "period_key": "2026-07"
-    },
-    {
-      "user_id": "7f921117-01a7-4d12-9605-3e33f03c14de",
-      "username": "Alxxwilson",
-      "tip_type": "milestone",
-      "month": 7,
-      "year": 2026,
-      "amount": 16.0,
-      "count": 12,
       "period_key": "2026-07"
     },
     {
@@ -5591,6 +5591,16 @@
     {
       "user_id": "b6ea05f7-28b2-4c81-8adc-8afce3b53c64",
       "username": "F1Fan1997",
+      "tip_type": "milestone",
+      "month": 7,
+      "year": 2026,
+      "amount": 16.0,
+      "count": 12,
+      "period_key": "2026-07"
+    },
+    {
+      "user_id": "7f921117-01a7-4d12-9605-3e33f03c14de",
+      "username": "Alxxwilson",
       "tip_type": "milestone",
       "month": 7,
       "year": 2026,
@@ -5629,6 +5639,16 @@
       "period_key": "2026-07"
     },
     {
+      "user_id": "e8ef4046-c279-4867-9056-979df9908c63",
+      "username": "FlipTheNutty69",
+      "tip_type": "manual",
+      "month": 7,
+      "year": 2026,
+      "amount": 10.0,
+      "count": 1,
+      "period_key": "2026-07"
+    },
+    {
       "user_id": "0df0959d-7648-41f4-bccc-349021c9d165",
       "username": "liq543",
       "tip_type": "milestone",
@@ -5641,16 +5661,6 @@
     {
       "user_id": "dc3dc9eb-c862-4241-a546-8fb85437a0d3",
       "username": "Jakaflip",
-      "tip_type": "manual",
-      "month": 7,
-      "year": 2026,
-      "amount": 10.0,
-      "count": 1,
-      "period_key": "2026-07"
-    },
-    {
-      "user_id": "e8ef4046-c279-4867-9056-979df9908c63",
-      "username": "FlipTheNutty69",
       "tip_type": "manual",
       "month": 7,
       "year": 2026,
@@ -5675,16 +5685,6 @@
       "month": 7,
       "year": 2026,
       "amount": 6.01,
-      "count": 1,
-      "period_key": "2026-07"
-    },
-    {
-      "user_id": "97dc0179-f275-456b-8626-ecfdeef2d373",
-      "username": "FishFinger",
-      "tip_type": "manual",
-      "month": 7,
-      "year": 2026,
-      "amount": 5.0,
       "count": 1,
       "period_key": "2026-07"
     },
@@ -5721,21 +5721,21 @@
     {
       "user_id": "97dc0179-f275-456b-8626-ecfdeef2d373",
       "username": "FishFinger",
+      "tip_type": "manual",
+      "month": 7,
+      "year": 2026,
+      "amount": 5.0,
+      "count": 1,
+      "period_key": "2026-07"
+    },
+    {
+      "user_id": "97dc0179-f275-456b-8626-ecfdeef2d373",
+      "username": "FishFinger",
       "tip_type": "milestone",
       "month": 7,
       "year": 2026,
       "amount": 4.0,
       "count": 4,
-      "period_key": "2026-07"
-    },
-    {
-      "user_id": "84bcbd5b-a80a-49b0-9dbb-030bfeb0f52a",
-      "username": "Keno8",
-      "tip_type": "milestone",
-      "month": 7,
-      "year": 2026,
-      "amount": 3.0,
-      "count": 3,
       "period_key": "2026-07"
     },
     {
@@ -5746,6 +5746,16 @@
       "year": 2026,
       "amount": 3.0,
       "count": 1,
+      "period_key": "2026-07"
+    },
+    {
+      "user_id": "84bcbd5b-a80a-49b0-9dbb-030bfeb0f52a",
+      "username": "Keno8",
+      "tip_type": "milestone",
+      "month": 7,
+      "year": 2026,
+      "amount": 3.0,
+      "count": 3,
       "period_key": "2026-07"
     },
     {
@@ -5779,16 +5789,6 @@
       "period_key": "2026-07"
     },
     {
-      "user_id": "6b4954e6-e9f6-4096-b3ba-8e924a2631e8",
-      "username": "argnt",
-      "tip_type": "check_in",
-      "month": 7,
-      "year": 2026,
-      "amount": 1.13,
-      "count": 1,
-      "period_key": "2026-07"
-    },
-    {
       "user_id": "79c0ff7b-dde8-4998-beea-4f3bb4e61c3b",
       "username": "flipmiller",
       "tip_type": "check_in",
@@ -5799,12 +5799,12 @@
       "period_key": "2026-07"
     },
     {
-      "user_id": "0dbf266b-1680-4057-86be-22ac6470842e",
-      "username": "hotrunners",
-      "tip_type": "milestone",
+      "user_id": "6b4954e6-e9f6-4096-b3ba-8e924a2631e8",
+      "username": "argnt",
+      "tip_type": "check_in",
       "month": 7,
       "year": 2026,
-      "amount": 1.0,
+      "amount": 1.13,
       "count": 1,
       "period_key": "2026-07"
     },
@@ -5812,6 +5812,16 @@
       "user_id": "fb2475ce-e59f-4fd1-8edb-17b3e743423e",
       "username": "WCDegen",
       "tip_type": "check_in",
+      "month": 7,
+      "year": 2026,
+      "amount": 1.0,
+      "count": 1,
+      "period_key": "2026-07"
+    },
+    {
+      "user_id": "0dbf266b-1680-4057-86be-22ac6470842e",
+      "username": "hotrunners",
+      "tip_type": "milestone",
       "month": 7,
       "year": 2026,
       "amount": 1.0,
@@ -6019,6 +6029,16 @@
       "period_key": "2026-06"
     },
     {
+      "user_id": "b6ea05f7-28b2-4c81-8adc-8afce3b53c64",
+      "username": "F1Fan1997",
+      "tip_type": "weekly_multiplier",
+      "month": 6,
+      "year": 2026,
+      "amount": 25.0,
+      "count": 1,
+      "period_key": "2026-06"
+    },
+    {
       "user_id": "79c0ff7b-dde8-4998-beea-4f3bb4e61c3b",
       "username": "flipmiller",
       "tip_type": "monthly_leaderboard",
@@ -6029,13 +6049,13 @@
       "period_key": "2026-06"
     },
     {
-      "user_id": "b6ea05f7-28b2-4c81-8adc-8afce3b53c64",
-      "username": "F1Fan1997",
-      "tip_type": "weekly_multiplier",
+      "user_id": "7f921117-01a7-4d12-9605-3e33f03c14de",
+      "username": "Alxxwilson",
+      "tip_type": "milestone",
       "month": 6,
       "year": 2026,
-      "amount": 25.0,
-      "count": 1,
+      "amount": 24.0,
+      "count": 13,
       "period_key": "2026-06"
     },
     {
@@ -6051,16 +6071,6 @@
     {
       "user_id": "8ec037ae-a2b4-4266-8239-c31d9c95ef04",
       "username": "WhiteRabbit420",
-      "tip_type": "milestone",
-      "month": 6,
-      "year": 2026,
-      "amount": 24.0,
-      "count": 13,
-      "period_key": "2026-06"
-    },
-    {
-      "user_id": "7f921117-01a7-4d12-9605-3e33f03c14de",
-      "username": "Alxxwilson",
       "tip_type": "milestone",
       "month": 6,
       "year": 2026,
@@ -6169,8 +6179,8 @@
       "period_key": "2026-06"
     },
     {
-      "user_id": "0df0959d-7648-41f4-bccc-349021c9d165",
-      "username": "liq543",
+      "user_id": "e7ee94e4-7a18-4a1f-9f38-2db1515b5ebb",
+      "username": "OfficerLawless",
       "tip_type": "milestone",
       "month": 6,
       "year": 2026,
@@ -6179,8 +6189,8 @@
       "period_key": "2026-06"
     },
     {
-      "user_id": "e7ee94e4-7a18-4a1f-9f38-2db1515b5ebb",
-      "username": "OfficerLawless",
+      "user_id": "0df0959d-7648-41f4-bccc-349021c9d165",
+      "username": "liq543",
       "tip_type": "milestone",
       "month": 6,
       "year": 2026,
@@ -6239,9 +6249,9 @@
       "period_key": "2026-06"
     },
     {
-      "user_id": "a77a45e6-df2e-4db0-a1e5-d1eaa5eae121",
-      "username": "Angelz420",
-      "tip_type": "manual",
+      "user_id": "9ed55e72-3faa-4fbe-bf35-1291fb365c07",
+      "username": "MrBrizz",
+      "tip_type": "monthly_leaderboard",
       "month": 6,
       "year": 2026,
       "amount": 5.0,
@@ -6249,9 +6259,9 @@
       "period_key": "2026-06"
     },
     {
-      "user_id": "9ed55e72-3faa-4fbe-bf35-1291fb365c07",
-      "username": "MrBrizz",
-      "tip_type": "monthly_leaderboard",
+      "user_id": "a77a45e6-df2e-4db0-a1e5-d1eaa5eae121",
+      "username": "Angelz420",
+      "tip_type": "manual",
       "month": 6,
       "year": 2026,
       "amount": 5.0,
@@ -6399,6 +6409,16 @@
       "period_key": "2026-05"
     },
     {
+      "user_id": "d0d74e0f-6c75-4d74-a7cd-4d0a60dac400",
+      "username": "Zopipa",
+      "tip_type": "milestone",
+      "month": 5,
+      "year": 2026,
+      "amount": 144.0,
+      "count": 19,
+      "period_key": "2026-05"
+    },
+    {
       "user_id": "b90bde1d-5c60-45af-930b-d2d1f15cc1a6",
       "username": "smithloic2",
       "tip_type": "milestone",
@@ -6411,11 +6431,11 @@
     {
       "user_id": "d0d74e0f-6c75-4d74-a7cd-4d0a60dac400",
       "username": "Zopipa",
-      "tip_type": "milestone",
+      "tip_type": "roo_vs_flip",
       "month": 5,
       "year": 2026,
-      "amount": 144.0,
-      "count": 19,
+      "amount": 125.0,
+      "count": 1,
       "period_key": "2026-05"
     },
     {
@@ -6431,16 +6451,6 @@
     {
       "user_id": "0dbf266b-1680-4057-86be-22ac6470842e",
       "username": "hotrunners",
-      "tip_type": "roo_vs_flip",
-      "month": 5,
-      "year": 2026,
-      "amount": 125.0,
-      "count": 1,
-      "period_key": "2026-05"
-    },
-    {
-      "user_id": "d0d74e0f-6c75-4d74-a7cd-4d0a60dac400",
-      "username": "Zopipa",
       "tip_type": "roo_vs_flip",
       "month": 5,
       "year": 2026,
@@ -6469,6 +6479,16 @@
       "period_key": "2026-05"
     },
     {
+      "user_id": "0dbf266b-1680-4057-86be-22ac6470842e",
+      "username": "hotrunners",
+      "tip_type": "slot_challenge",
+      "month": 5,
+      "year": 2026,
+      "amount": 100.0,
+      "count": 1,
+      "period_key": "2026-05"
+    },
+    {
       "user_id": "ee7092eb-12c5-4187-89c2-6a970abe4647",
       "username": "MacMacman",
       "tip_type": "slot_challenge",
@@ -6482,16 +6502,6 @@
       "user_id": "0dbf266b-1680-4057-86be-22ac6470842e",
       "username": "hotrunners",
       "tip_type": "manual",
-      "month": 5,
-      "year": 2026,
-      "amount": 100.0,
-      "count": 1,
-      "period_key": "2026-05"
-    },
-    {
-      "user_id": "0dbf266b-1680-4057-86be-22ac6470842e",
-      "username": "hotrunners",
-      "tip_type": "slot_challenge",
       "month": 5,
       "year": 2026,
       "amount": 100.0,
@@ -6519,8 +6529,8 @@
       "period_key": "2026-05"
     },
     {
-      "user_id": "d57ed2f5-814a-42cd-b347-0675b4dc3dcd",
-      "username": "slicksloth97",
+      "user_id": "79c0ff7b-dde8-4998-beea-4f3bb4e61c3b",
+      "username": "flipmiller",
       "tip_type": "milestone",
       "month": 5,
       "year": 2026,
@@ -6529,8 +6539,8 @@
       "period_key": "2026-05"
     },
     {
-      "user_id": "79c0ff7b-dde8-4998-beea-4f3bb4e61c3b",
-      "username": "flipmiller",
+      "user_id": "d57ed2f5-814a-42cd-b347-0675b4dc3dcd",
+      "username": "slicksloth97",
       "tip_type": "milestone",
       "month": 5,
       "year": 2026,
@@ -6549,13 +6559,13 @@
       "period_key": "2026-05"
     },
     {
-      "user_id": "ee7092eb-12c5-4187-89c2-6a970abe4647",
-      "username": "MacMacman",
-      "tip_type": "weekly_multiplier",
+      "user_id": "b6ea05f7-28b2-4c81-8adc-8afce3b53c64",
+      "username": "F1Fan1997",
+      "tip_type": "manual",
       "month": 5,
       "year": 2026,
       "amount": 50.0,
-      "count": 2,
+      "count": 1,
       "period_key": "2026-05"
     },
     {
@@ -6569,13 +6579,13 @@
       "period_key": "2026-05"
     },
     {
-      "user_id": "b6ea05f7-28b2-4c81-8adc-8afce3b53c64",
-      "username": "F1Fan1997",
-      "tip_type": "manual",
+      "user_id": "ee7092eb-12c5-4187-89c2-6a970abe4647",
+      "username": "MacMacman",
+      "tip_type": "weekly_multiplier",
       "month": 5,
       "year": 2026,
       "amount": 50.0,
-      "count": 1,
+      "count": 2,
       "period_key": "2026-05"
     },
     {
@@ -6586,6 +6596,16 @@
       "year": 2026,
       "amount": 44.0,
       "count": 15,
+      "period_key": "2026-05"
+    },
+    {
+      "user_id": "b90bde1d-5c60-45af-930b-d2d1f15cc1a6",
+      "username": "smithloic2",
+      "tip_type": "weekly_multiplier",
+      "month": 5,
+      "year": 2026,
+      "amount": 40.0,
+      "count": 3,
       "period_key": "2026-05"
     },
     {
@@ -6619,18 +6639,8 @@
       "period_key": "2026-05"
     },
     {
-      "user_id": "b90bde1d-5c60-45af-930b-d2d1f15cc1a6",
-      "username": "smithloic2",
-      "tip_type": "weekly_multiplier",
-      "month": 5,
-      "year": 2026,
-      "amount": 40.0,
-      "count": 3,
-      "period_key": "2026-05"
-    },
-    {
-      "user_id": "d0d74e0f-6c75-4d74-a7cd-4d0a60dac400",
-      "username": "Zopipa",
+      "user_id": "9639491d-3e54-47fa-a116-0294790dbe9a",
+      "username": "Foxxy123",
       "tip_type": "weekly_multiplier",
       "month": 5,
       "year": 2026,
@@ -6639,8 +6649,8 @@
       "period_key": "2026-05"
     },
     {
-      "user_id": "9639491d-3e54-47fa-a116-0294790dbe9a",
-      "username": "Foxxy123",
+      "user_id": "d0d74e0f-6c75-4d74-a7cd-4d0a60dac400",
+      "username": "Zopipa",
       "tip_type": "weekly_multiplier",
       "month": 5,
       "year": 2026,
@@ -6699,8 +6709,8 @@
       "period_key": "2026-05"
     },
     {
-      "user_id": "7f921117-01a7-4d12-9605-3e33f03c14de",
-      "username": "Alxxwilson",
+      "user_id": "8f79fff3-052e-4692-9d4f-ae3a36931d21",
+      "username": "Jameskobi10",
       "tip_type": "milestone",
       "month": 5,
       "year": 2026,
@@ -6709,8 +6719,8 @@
       "period_key": "2026-05"
     },
     {
-      "user_id": "8f79fff3-052e-4692-9d4f-ae3a36931d21",
-      "username": "Jameskobi10",
+      "user_id": "7f921117-01a7-4d12-9605-3e33f03c14de",
+      "username": "Alxxwilson",
       "tip_type": "milestone",
       "month": 5,
       "year": 2026,
@@ -6799,8 +6809,8 @@
       "period_key": "2026-05"
     },
     {
-      "user_id": "308ef436-7542-4b42-a13a-799e218e1f26",
-      "username": "gl13",
+      "user_id": "8ec037ae-a2b4-4266-8239-c31d9c95ef04",
+      "username": "WhiteRabbit420",
       "tip_type": "milestone",
       "month": 5,
       "year": 2026,
@@ -6809,8 +6819,8 @@
       "period_key": "2026-05"
     },
     {
-      "user_id": "8ec037ae-a2b4-4266-8239-c31d9c95ef04",
-      "username": "WhiteRabbit420",
+      "user_id": "308ef436-7542-4b42-a13a-799e218e1f26",
+      "username": "gl13",
       "tip_type": "milestone",
       "month": 5,
       "year": 2026,
