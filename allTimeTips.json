@@ -1,14 +1,14 @@
 {
   "data_type": "all_time_tips",
-  "last_updated": "2026-12-26T21:42:01.785849+00:00",
-  "last_updated_timestamp": 1798321321,
+  "last_updated": "2026-12-26T21:52:01.816014+00:00",
+  "last_updated_timestamp": 1798321921,
   "summary": {
-    "total_tips_sent": 5702,
-    "total_amount_sent": 127639.90999999999,
+    "total_tips_sent": 5703,
+    "total_amount_sent": 127640.90999999999,
     "by_type": {
       "milestone": {
-        "total_amount": 32391.2,
-        "tip_count": 4412
+        "total_amount": 32392.2,
+        "tip_count": 4413
       },
       "monthly_leaderboard": {
         "total_amount": 32810.0,
@@ -1178,10 +1178,10 @@
           "latest_tip": "2026-12-01T15:26:38.209508"
         },
         "milestone": {
-          "amount": 54.0,
-          "count": 39,
+          "amount": 55.0,
+          "count": 40,
           "first_tip": "2026-07-24T23:13:47.687597",
-          "latest_tip": "2026-12-26T21:33:28.302233"
+          "latest_tip": "2026-12-26T21:43:28.706022"
         },
         "check_in": {
           "amount": 32.46,
@@ -1196,7 +1196,7 @@
           "latest_tip": "2026-11-13T00:16:53.910382"
         }
       },
-      "total_received": 405.46
+      "total_received": 406.46
     },
     {
       "user_id": "bd20777e-c782-4ab8-92c7-da5c25eb191c",
@@ -2777,8 +2777,8 @@
       "tip_type": "milestone",
       "month": 12,
       "year": 2026,
-      "amount": 7.0,
-      "count": 7,
+      "amount": 8.0,
+      "count": 8,
       "period_key": "2026-12"
     },
     {
@@ -2802,6 +2802,16 @@
       "period_key": "2026-12"
     },
     {
+      "user_id": "e7ee94e4-7a18-4a1f-9f38-2db1515b5ebb",
+      "username": "OfficerLawless",
+      "tip_type": "milestone",
+      "month": 12,
+      "year": 2026,
+      "amount": 5.0,
+      "count": 5,
+      "period_key": "2026-12"
+    },
+    {
       "user_id": "f726cbf9-075c-4a2e-8ba9-05817aa24172",
       "username": "Calabaza333",
       "tip_type": "manual",
@@ -2809,16 +2819,6 @@
       "year": 2026,
       "amount": 5.0,
       "count": 1,
-      "period_key": "2026-12"
-    },
-    {
-      "user_id": "99fe2581-2089-4534-992a-50ab22e7313d",
-      "username": "Rusi46",
-      "tip_type": "milestone",
-      "month": 12,
-      "year": 2026,
-      "amount": 5.0,
-      "count": 5,
       "period_key": "2026-12"
     },
     {
@@ -2832,8 +2832,8 @@
       "period_key": "2026-12"
     },
     {
-      "user_id": "e7ee94e4-7a18-4a1f-9f38-2db1515b5ebb",
-      "username": "OfficerLawless",
+      "user_id": "99fe2581-2089-4534-992a-50ab22e7313d",
+      "username": "Rusi46",
       "tip_type": "milestone",
       "month": 12,
       "year": 2026,
