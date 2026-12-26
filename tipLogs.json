@@ -1,11 +1,21 @@
 {
   "data_type": "tip_logs",
-  "last_updated": "2026-12-26T20:02:02.225723+00:00",
-  "last_updated_timestamp": 1798315322,
-  "total_tips": 5696,
+  "last_updated": "2026-12-26T20:12:02.751544+00:00",
+  "last_updated_timestamp": 1798315922,
+  "total_tips": 5697,
   "source_table": "manualtips",
   "used_fallback_query": false,
   "tips": [
+    {
+      "user_id": "79c0ff7b-dde8-4998-beea-4f3bb4e61c3b",
+      "username": "flipmiller",
+      "amount": 6.44,
+      "tip_type": "check_in",
+      "month": 12,
+      "year": 2026,
+      "period_key": "2026-12",
+      "tipped_at": "2026-12-26T20:08:22.667853"
+    },
     {
       "user_id": "84bcbd5b-a80a-49b0-9dbb-030bfeb0f52a",
       "username": "Keno8",
