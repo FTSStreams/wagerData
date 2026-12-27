@@ -1,14 +1,14 @@
 {
   "data_type": "all_time_tips",
-  "last_updated": "2026-12-27T01:02:01.999106+00:00",
-  "last_updated_timestamp": 1798333321,
+  "last_updated": "2026-12-27T01:12:01.612820+00:00",
+  "last_updated_timestamp": 1798333921,
   "summary": {
-    "total_tips_sent": 5706,
-    "total_amount_sent": 127678.84999999999,
+    "total_tips_sent": 5707,
+    "total_amount_sent": 127681.34999999999,
     "by_type": {
       "milestone": {
-        "total_amount": 32392.2,
-        "tip_count": 4413
+        "total_amount": 32394.7,
+        "tip_count": 4414
       },
       "monthly_leaderboard": {
         "total_amount": 32810.0,
@@ -1135,10 +1135,10 @@
       "username": "jonnyb12345",
       "tips_by_type": {
         "milestone": {
-          "amount": 247.95,
-          "count": 175,
+          "amount": 250.45,
+          "count": 176,
           "first_tip": "2025-05-05T20:21:45.935208",
-          "latest_tip": "2026-12-25T01:08:53.248299"
+          "latest_tip": "2026-12-27T01:03:29.224409"
         },
         "manual": {
           "amount": 96.69,
@@ -1159,7 +1159,7 @@
           "latest_tip": "2026-02-27T18:10:53.330473"
         }
       },
-      "total_received": 454.64
+      "total_received": 457.14
     },
     {
       "user_id": "84bcbd5b-a80a-49b0-9dbb-030bfeb0f52a",
@@ -2632,6 +2632,16 @@
       "period_key": "2026-12"
     },
     {
+      "user_id": "5b5101c6-5fac-4945-9818-9edce46057a3",
+      "username": "jonnyb12345",
+      "tip_type": "milestone",
+      "month": 12,
+      "year": 2026,
+      "amount": 15.5,
+      "count": 11,
+      "period_key": "2026-12"
+    },
+    {
       "user_id": "68465667-21bf-4cd7-b674-dce075b60755",
       "username": "Laztheraz",
       "tip_type": "weekly_multiplier",
@@ -2649,16 +2659,6 @@
       "year": 2026,
       "amount": 15.0,
       "count": 1,
-      "period_key": "2026-12"
-    },
-    {
-      "user_id": "5b5101c6-5fac-4945-9818-9edce46057a3",
-      "username": "jonnyb12345",
-      "tip_type": "milestone",
-      "month": 12,
-      "year": 2026,
-      "amount": 13.0,
-      "count": 10,
       "period_key": "2026-12"
     },
     {
