@@ -1,10 +1,10 @@
 {
   "data_type": "all_time_tips",
-  "last_updated": "2026-12-31T21:04:15.505020+00:00",
-  "last_updated_timestamp": 1798751055,
+  "last_updated": "2026-12-31T21:14:14.909725+00:00",
+  "last_updated_timestamp": 1798751654,
   "summary": {
-    "total_tips_sent": 5738,
-    "total_amount_sent": 128793.37999999999,
+    "total_tips_sent": 5739,
+    "total_amount_sent": 128795.23,
     "by_type": {
       "milestone": {
         "total_amount": 32705.2,
@@ -27,8 +27,8 @@
         "tip_count": 8
       },
       "check_in": {
-        "total_amount": 445.92,
-        "tip_count": 156
+        "total_amount": 447.77,
+        "tip_count": 157
       },
       "weekly_multiplier": {
         "total_amount": 2067.0,
@@ -1184,10 +1184,10 @@
           "latest_tip": "2026-12-27T06:43:29.471914"
         },
         "check_in": {
-          "amount": 32.46,
-          "count": 16,
+          "amount": 34.31,
+          "count": 17,
           "first_tip": "2026-08-05T22:56:00.751841",
-          "latest_tip": "2026-12-26T18:37:26.925079"
+          "latest_tip": "2026-12-31T21:08:03.356180"
         },
         "weekly_multiplier": {
           "amount": 10.0,
@@ -1196,7 +1196,7 @@
           "latest_tip": "2026-11-13T00:16:53.910382"
         }
       },
-      "total_received": 426.46
+      "total_received": 428.31
     },
     {
       "user_id": "bd20777e-c782-4ab8-92c7-da5c25eb191c",
@@ -2752,6 +2752,16 @@
       "period_key": "2026-12"
     },
     {
+      "user_id": "84bcbd5b-a80a-49b0-9dbb-030bfeb0f52a",
+      "username": "Keno8",
+      "tip_type": "check_in",
+      "month": 12,
+      "year": 2026,
+      "amount": 10.4,
+      "count": 4,
+      "period_key": "2026-12"
+    },
+    {
       "user_id": "ec5371fd-0e98-40d0-897f-e389773c0684",
       "username": "Meepflips",
       "tip_type": "weekly_multiplier",
@@ -2779,16 +2789,6 @@
       "year": 2026,
       "amount": 10.0,
       "count": 1,
-      "period_key": "2026-12"
-    },
-    {
-      "user_id": "84bcbd5b-a80a-49b0-9dbb-030bfeb0f52a",
-      "username": "Keno8",
-      "tip_type": "check_in",
-      "month": 12,
-      "year": 2026,
-      "amount": 8.55,
-      "count": 3,
       "period_key": "2026-12"
     },
     {
