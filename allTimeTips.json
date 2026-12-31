@@ -1,14 +1,14 @@
 {
   "data_type": "all_time_tips",
-  "last_updated": "2026-12-31T16:04:14.779896+00:00",
-  "last_updated_timestamp": 1798733054,
+  "last_updated": "2026-12-31T16:14:14.965161+00:00",
+  "last_updated_timestamp": 1798733654,
   "summary": {
-    "total_tips_sent": 5731,
-    "total_amount_sent": 128363.87999999999,
+    "total_tips_sent": 5735,
+    "total_amount_sent": 128393.37999999999,
     "by_type": {
       "milestone": {
-        "total_amount": 32425.7,
-        "tip_count": 4424
+        "total_amount": 32455.2,
+        "tip_count": 4428
       },
       "monthly_leaderboard": {
         "total_amount": 32810.0,
@@ -58,8 +58,8 @@
     {
       "user_id": "c07bb1d1-4168-4a9a-85fd-3e12255b4de2",
       "username": "ftsrewards",
-      "total_received": 10992.0,
-      "total_tips": 138
+      "total_received": 11017.0,
+      "total_tips": 139
     },
     {
       "user_id": "fb2475ce-e59f-4fd1-8edb-17b3e743423e",
@@ -269,10 +269,10 @@
           "latest_tip": "2026-12-29T18:33:25.881370"
         },
         "milestone": {
-          "amount": 284.0,
-          "count": 50,
+          "amount": 309.0,
+          "count": 51,
           "first_tip": "2026-10-21T15:32:51.387629",
-          "latest_tip": "2026-12-26T18:33:30.568692"
+          "latest_tip": "2026-12-31T16:06:12.749001"
         },
         "monthly_leaderboard": {
           "amount": 240.0,
@@ -287,7 +287,7 @@
           "latest_tip": "2026-12-18T00:15:21.005968"
         }
       },
-      "total_received": 10992.0
+      "total_received": 11017.0
     },
     {
       "user_id": "fb2475ce-e59f-4fd1-8edb-17b3e743423e",
@@ -1092,10 +1092,10 @@
       "username": "flipmiller",
       "tips_by_type": {
         "milestone": {
-          "amount": 248.5,
-          "count": 88,
+          "amount": 251.0,
+          "count": 89,
           "first_tip": "2026-04-06T07:21:37.988191",
-          "latest_tip": "2026-12-28T10:38:24.012699"
+          "latest_tip": "2026-12-31T16:06:44.367078"
         },
         "slot_challenge": {
           "amount": 140.0,
@@ -1128,7 +1128,7 @@
           "latest_tip": "2026-12-26T20:08:22.667853"
         }
       },
-      "total_received": 617.53
+      "total_received": 620.03
     },
     {
       "user_id": "5b5101c6-5fac-4945-9818-9edce46057a3",
@@ -1503,10 +1503,10 @@
       "username": "Angelz420",
       "tips_by_type": {
         "milestone": {
-          "amount": 63.0,
-          "count": 53,
+          "amount": 65.0,
+          "count": 55,
           "first_tip": "2026-03-07T01:59:43.872010",
-          "latest_tip": "2026-12-21T00:00:27.790589"
+          "latest_tip": "2026-12-31T16:07:46.942475"
         },
         "manual": {
           "amount": 13.0,
@@ -1527,7 +1527,7 @@
           "latest_tip": "2026-01-05T18:57:04.967191"
         }
       },
-      "total_received": 108.0
+      "total_received": 110.0
     },
     {
       "user_id": "bb392ccd-3ef8-43b7-adc2-28687b06519c",
@@ -2422,6 +2422,16 @@
       "period_key": "2026-12"
     },
     {
+      "user_id": "c07bb1d1-4168-4a9a-85fd-3e12255b4de2",
+      "username": "ftsrewards",
+      "tip_type": "milestone",
+      "month": 12,
+      "year": 2026,
+      "amount": 128.0,
+      "count": 18,
+      "period_key": "2026-12"
+    },
+    {
       "user_id": "7f921117-01a7-4d12-9605-3e33f03c14de",
       "username": "Alxxwilson",
       "tip_type": "monthly_leaderboard",
@@ -2439,16 +2449,6 @@
       "year": 2026,
       "amount": 125.0,
       "count": 1,
-      "period_key": "2026-12"
-    },
-    {
-      "user_id": "c07bb1d1-4168-4a9a-85fd-3e12255b4de2",
-      "username": "ftsrewards",
-      "tip_type": "milestone",
-      "month": 12,
-      "year": 2026,
-      "amount": 103.0,
-      "count": 17,
       "period_key": "2026-12"
     },
     {
@@ -2632,8 +2632,8 @@
       "period_key": "2026-12"
     },
     {
-      "user_id": "2077ccc2-5abc-46a2-9b04-4a0eb04aea3b",
-      "username": "smithloic321",
+      "user_id": "3eef6ec4-55e2-4325-9290-11104b59c924",
+      "username": "wwMww",
       "tip_type": "milestone",
       "month": 12,
       "year": 2026,
@@ -2642,8 +2642,8 @@
       "period_key": "2026-12"
     },
     {
-      "user_id": "3eef6ec4-55e2-4325-9290-11104b59c924",
-      "username": "wwMww",
+      "user_id": "2077ccc2-5abc-46a2-9b04-4a0eb04aea3b",
+      "username": "smithloic321",
       "tip_type": "milestone",
       "month": 12,
       "year": 2026,
@@ -2672,13 +2672,13 @@
       "period_key": "2026-12"
     },
     {
-      "user_id": "07852a83-5a70-4962-ad67-45d91c7b7043",
-      "username": "Deevo911",
-      "tip_type": "manual",
+      "user_id": "cc81a926-c6cc-4e65-accf-5c2f7eaa4aeb",
+      "username": "hubbi911",
+      "tip_type": "weekly_multiplier",
       "month": 12,
       "year": 2026,
       "amount": 15.0,
-      "count": 2,
+      "count": 1,
       "period_key": "2026-12"
     },
     {
@@ -2692,18 +2692,18 @@
       "period_key": "2026-12"
     },
     {
-      "user_id": "cc81a926-c6cc-4e65-accf-5c2f7eaa4aeb",
-      "username": "hubbi911",
-      "tip_type": "weekly_multiplier",
+      "user_id": "07852a83-5a70-4962-ad67-45d91c7b7043",
+      "username": "Deevo911",
+      "tip_type": "manual",
       "month": 12,
       "year": 2026,
       "amount": 15.0,
-      "count": 1,
+      "count": 2,
       "period_key": "2026-12"
     },
     {
-      "user_id": "9ed55e72-3faa-4fbe-bf35-1291fb365c07",
-      "username": "MrBrizz",
+      "user_id": "79c0ff7b-dde8-4998-beea-4f3bb4e61c3b",
+      "username": "flipmiller",
       "tip_type": "milestone",
       "month": 12,
       "year": 2026,
@@ -2714,6 +2714,16 @@
     {
       "user_id": "ea574ea5-c03b-4ef5-9461-28a5774097f4",
       "username": "Altforjackpots",
+      "tip_type": "milestone",
+      "month": 12,
+      "year": 2026,
+      "amount": 13.0,
+      "count": 10,
+      "period_key": "2026-12"
+    },
+    {
+      "user_id": "9ed55e72-3faa-4fbe-bf35-1291fb365c07",
+      "username": "MrBrizz",
       "tip_type": "milestone",
       "month": 12,
       "year": 2026,
@@ -2742,13 +2752,13 @@
       "period_key": "2026-12"
     },
     {
-      "user_id": "79c0ff7b-dde8-4998-beea-4f3bb4e61c3b",
-      "username": "flipmiller",
-      "tip_type": "milestone",
+      "user_id": "ec5371fd-0e98-40d0-897f-e389773c0684",
+      "username": "Meepflips",
+      "tip_type": "weekly_multiplier",
       "month": 12,
       "year": 2026,
-      "amount": 10.5,
-      "count": 9,
+      "amount": 10.0,
+      "count": 1,
       "period_key": "2026-12"
     },
     {
@@ -2765,16 +2775,6 @@
       "user_id": "9ed55e72-3faa-4fbe-bf35-1291fb365c07",
       "username": "MrBrizz",
       "tip_type": "manual",
-      "month": 12,
-      "year": 2026,
-      "amount": 10.0,
-      "count": 1,
-      "period_key": "2026-12"
-    },
-    {
-      "user_id": "ec5371fd-0e98-40d0-897f-e389773c0684",
-      "username": "Meepflips",
-      "tip_type": "weekly_multiplier",
       "month": 12,
       "year": 2026,
       "amount": 10.0,
@@ -2812,8 +2812,8 @@
       "period_key": "2026-12"
     },
     {
-      "user_id": "e7ee94e4-7a18-4a1f-9f38-2db1515b5ebb",
-      "username": "OfficerLawless",
+      "user_id": "a77a45e6-df2e-4db0-a1e5-d1eaa5eae121",
+      "username": "Angelz420",
       "tip_type": "milestone",
       "month": 12,
       "year": 2026,
@@ -2852,6 +2852,16 @@
       "period_key": "2026-12"
     },
     {
+      "user_id": "e7ee94e4-7a18-4a1f-9f38-2db1515b5ebb",
+      "username": "OfficerLawless",
+      "tip_type": "milestone",
+      "month": 12,
+      "year": 2026,
+      "amount": 5.0,
+      "count": 5,
+      "period_key": "2026-12"
+    },
+    {
       "user_id": "0df0959d-7648-41f4-bccc-349021c9d165",
       "username": "liq543",
       "tip_type": "milestone",
@@ -2859,16 +2869,6 @@
       "year": 2026,
       "amount": 4.0,
       "count": 4,
-      "period_key": "2026-12"
-    },
-    {
-      "user_id": "a77a45e6-df2e-4db0-a1e5-d1eaa5eae121",
-      "username": "Angelz420",
-      "tip_type": "milestone",
-      "month": 12,
-      "year": 2026,
-      "amount": 3.0,
-      "count": 3,
       "period_key": "2026-12"
     },
     {
