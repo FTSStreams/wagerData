@@ -1,14 +1,14 @@
 {
   "data_type": "all_time_tips",
-  "last_updated": "2027-01-01T17:31:56.975050+00:00",
-  "last_updated_timestamp": 1798824716,
+  "last_updated": "2027-01-01T17:41:56.398329+00:00",
+  "last_updated_timestamp": 1798825316,
   "summary": {
-    "total_tips_sent": 5767,
-    "total_amount_sent": 128871.34999999999,
+    "total_tips_sent": 5768,
+    "total_amount_sent": 128872.34999999999,
     "by_type": {
       "milestone": {
-        "total_amount": 32729.2,
-        "tip_count": 4453
+        "total_amount": 32730.2,
+        "tip_count": 4454
       },
       "monthly_leaderboard": {
         "total_amount": 32810.0,
@@ -58,8 +58,8 @@
     {
       "user_id": "c07bb1d1-4168-4a9a-85fd-3e12255b4de2",
       "username": "ftsrewards",
-      "total_received": 11172.0,
-      "total_tips": 146
+      "total_received": 11173.0,
+      "total_tips": 147
     },
     {
       "user_id": "fb2475ce-e59f-4fd1-8edb-17b3e743423e",
@@ -269,10 +269,10 @@
           "latest_tip": "2026-12-31T17:00:14.701821"
         },
         "milestone": {
-          "amount": 314.0,
-          "count": 56,
+          "amount": 315.0,
+          "count": 57,
           "first_tip": "2026-10-21T15:32:51.387629",
-          "latest_tip": "2027-01-01T17:23:54.296027"
+          "latest_tip": "2027-01-01T17:33:23.084729"
         },
         "monthly_leaderboard": {
           "amount": 240.0,
@@ -287,7 +287,7 @@
           "latest_tip": "2026-12-18T00:15:21.005968"
         }
       },
-      "total_received": 11172.0
+      "total_received": 11173.0
     },
     {
       "user_id": "fb2475ce-e59f-4fd1-8edb-17b3e743423e",
@@ -2408,6 +2408,16 @@
       "period_key": "2027-01"
     },
     {
+      "user_id": "c07bb1d1-4168-4a9a-85fd-3e12255b4de2",
+      "username": "ftsrewards",
+      "tip_type": "milestone",
+      "month": 1,
+      "year": 2027,
+      "amount": 6.0,
+      "count": 6,
+      "period_key": "2027-01"
+    },
+    {
       "user_id": "d57ed2f5-814a-42cd-b347-0675b4dc3dcd",
       "username": "slicksloth97",
       "tip_type": "milestone",
@@ -2420,16 +2430,6 @@
     {
       "user_id": "ec5371fd-0e98-40d0-897f-e389773c0684",
       "username": "Meepflips",
-      "tip_type": "milestone",
-      "month": 1,
-      "year": 2027,
-      "amount": 5.0,
-      "count": 5,
-      "period_key": "2027-01"
-    },
-    {
-      "user_id": "c07bb1d1-4168-4a9a-85fd-3e12255b4de2",
-      "username": "ftsrewards",
       "tip_type": "milestone",
       "month": 1,
       "year": 2027,
