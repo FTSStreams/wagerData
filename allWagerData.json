@@ -1,45 +1,39 @@
 {
   "data_type": "comprehensive_wager_data",
-  "last_updated": "2026-12-31T23:54:20.423790+00:00",
-  "last_updated_timestamp": 1798761260,
+  "last_updated": "2027-01-01T00:04:20.679751+00:00",
+  "last_updated_timestamp": 1798761860,
   "periods": {
     "lifetime": {
       "start_date": "2025-01-01T00:00:00+00:00",
-      "end_date": "2026-12-31T23:54:14.689230+00:00",
+      "end_date": "2027-01-01T00:04:13.831317+00:00",
       "description": "All wager data since January 1, 2025"
     },
     "current_month": {
-      "start_date": "2026-12-01T00:00:00+00:00",
-      "end_date": "2026-12-31T23:59:59+00:00",
+      "start_date": "2027-01-01T00:00:00+00:00",
+      "end_date": "2027-01-31T23:59:59+00:00",
       "description": "Current month wager data"
     }
   },
   "summary": {
     "lifetime": {
       "total_users": 137,
-      "total_wagered": 13634485.993969187,
-      "total_weighted_wagered": 8445811.65648616,
+      "total_wagered": 13634495.427393664,
+      "total_weighted_wagered": 8445815.911828626,
       "highest_wagerer": {
         "username": "Meepflips",
-        "amount": 2709382.046616913
+        "amount": 2709383.716616905
       },
       "highest_weighted_wagerer": {
         "username": "Meepflips",
-        "amount": 1861302.108719993
+        "amount": 1861302.9507199815
       }
     },
     "current_month": {
-      "total_users": 36,
-      "total_wagered": 754320.923359228,
-      "total_weighted_wagered": 446922.32176817255,
-      "highest_wagerer": {
-        "username": "Meepflips",
-        "amount": 507489.34874421055
-      },
-      "highest_weighted_wagerer": {
-        "username": "Meepflips",
-        "amount": 300322.4401421706
-      }
+      "total_users": 0,
+      "total_wagered": 0,
+      "total_weighted_wagered": 0,
+      "highest_wagerer": null,
+      "highest_weighted_wagerer": null
     }
   },
   "data": {
@@ -48,7 +42,7 @@
         {
           "username": "Meepflips",
           "user_id": "ec5371fd-0e98-40d0-897f-e389773c0684",
-          "wagered": 2709382.046616913,
+          "wagered": 2709383.716616905,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -56,7 +50,7 @@
         {
           "username": "slicksloth97",
           "user_id": "d57ed2f5-814a-42cd-b347-0675b4dc3dcd",
-          "wagered": 2555177.842158228,
+          "wagered": 2555177.842158218,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -64,7 +58,7 @@
         {
           "username": "tremor11",
           "user_id": "4c3b9e0e-cbed-48b6-9286-414dbe49ddd2",
-          "wagered": 1041566.8478372782,
+          "wagered": 1041566.847837277,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -72,7 +66,7 @@
         {
           "username": "MacMacman",
           "user_id": "ee7092eb-12c5-4187-89c2-6a970abe4647",
-          "wagered": 944695.5682454989,
+          "wagered": 944695.5682455084,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -80,7 +74,7 @@
         {
           "username": "enimatekkkk",
           "user_id": "6296748b-68e3-4203-932f-49831e32d53c",
-          "wagered": 588291.8462335475,
+          "wagered": 588291.8462335479,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -88,7 +82,7 @@
         {
           "username": "F1Fan1997",
           "user_id": "b6ea05f7-28b2-4c81-8adc-8afce3b53c64",
-          "wagered": 488329.0622643358,
+          "wagered": 488329.06226433965,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -96,7 +90,7 @@
         {
           "username": "Foxxy123",
           "user_id": "9639491d-3e54-47fa-a116-0294790dbe9a",
-          "wagered": 443515.0876536505,
+          "wagered": 443515.087653646,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -104,7 +98,7 @@
         {
           "username": "GemEventual123",
           "user_id": "b4bfeb0b-880d-4e87-86f1-0d60be1ad5a9",
-          "wagered": 434480.604798005,
+          "wagered": 434480.60479799955,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -112,7 +106,7 @@
         {
           "username": "WhiteRabbit420",
           "user_id": "8ec037ae-a2b4-4266-8239-c31d9c95ef04",
-          "wagered": 408623.14663493825,
+          "wagered": 408623.1466349551,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -120,7 +114,7 @@
         {
           "username": "WCDegen",
           "user_id": "fb2475ce-e59f-4fd1-8edb-17b3e743423e",
-          "wagered": 379552.97283683013,
+          "wagered": 379552.97283683077,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -128,7 +122,7 @@
         {
           "username": "hexta",
           "user_id": "8db52919-093e-4dc2-b3c6-0b8b8ccf9ad7",
-          "wagered": 313274.58543898293,
+          "wagered": 313274.5854388812,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -136,7 +130,7 @@
         {
           "username": "Gabtoupin",
           "user_id": "16a098a3-be65-45a4-bcb5-72716ba74664",
-          "wagered": 305594.9944997788,
+          "wagered": 305594.9944997819,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -144,7 +138,7 @@
         {
           "username": "fliptheswitchop",
           "user_id": "a4fd519d-4cb0-478c-b08f-d062a6755b15",
-          "wagered": 304875.0382976787,
+          "wagered": 304875.0382976849,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -152,7 +146,7 @@
         {
           "username": "gdigital87",
           "user_id": "54ba7542-df9e-486e-9491-3c3e124875c1",
-          "wagered": 213828.73038999765,
+          "wagered": 213828.73038999856,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -160,7 +154,7 @@
         {
           "username": "MrBrizz",
           "user_id": "9ed55e72-3faa-4fbe-bf35-1291fb365c07",
-          "wagered": 184662.2004823687,
+          "wagered": 184662.20048236923,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -168,7 +162,7 @@
         {
           "username": "Laztheraz",
           "user_id": "68465667-21bf-4cd7-b674-dce075b60755",
-          "wagered": 169520.19768876958,
+          "wagered": 169520.19768877252,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -176,7 +170,7 @@
         {
           "username": "hotrunners",
           "user_id": "0dbf266b-1680-4057-86be-22ac6470842e",
-          "wagered": 169100.0515705829,
+          "wagered": 169100.05157058907,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -184,7 +178,7 @@
         {
           "username": "Jameskobi10",
           "user_id": "8f79fff3-052e-4692-9d4f-ae3a36931d21",
-          "wagered": 159016.7874197777,
+          "wagered": 159016.7874197769,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -192,7 +186,7 @@
         {
           "username": "smithloic321",
           "user_id": "2077ccc2-5abc-46a2-9b04-4a0eb04aea3b",
-          "wagered": 157811.72673304216,
+          "wagered": 157811.72673304312,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -200,7 +194,7 @@
         {
           "username": "ftsrewards",
           "user_id": "c07bb1d1-4168-4a9a-85fd-3e12255b4de2",
-          "wagered": 142727.44140326037,
+          "wagered": 142727.4414032611,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -208,7 +202,7 @@
         {
           "username": "Zopipa",
           "user_id": "d0d74e0f-6c75-4d74-a7cd-4d0a60dac400",
-          "wagered": 134823.98000001005,
+          "wagered": 134823.98000004323,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -216,7 +210,7 @@
         {
           "username": "Rusi46",
           "user_id": "99fe2581-2089-4534-992a-50ab22e7313d",
-          "wagered": 132477.4054897112,
+          "wagered": 132477.40548971112,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -224,7 +218,7 @@
         {
           "username": "Ezeesq96",
           "user_id": "bd20777e-c782-4ab8-92c7-da5c25eb191c",
-          "wagered": 90998.03321218242,
+          "wagered": 90998.03321218252,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -232,7 +226,7 @@
         {
           "username": "smithloic2",
           "user_id": "b90bde1d-5c60-45af-930b-d2d1f15cc1a6",
-          "wagered": 81331.01010121379,
+          "wagered": 81331.01010121299,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -240,7 +234,7 @@
         {
           "username": "gl13",
           "user_id": "308ef436-7542-4b42-a13a-799e218e1f26",
-          "wagered": 79957.59998583523,
+          "wagered": 79957.59998583529,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -248,7 +242,7 @@
         {
           "username": "Keno8",
           "user_id": "84bcbd5b-a80a-49b0-9dbb-030bfeb0f52a",
-          "wagered": 77682.01744235135,
+          "wagered": 77686.85086686628,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -256,7 +250,7 @@
         {
           "username": "Deg4Flip",
           "user_id": "bb392ccd-3ef8-43b7-adc2-28687b06519c",
-          "wagered": 71344.09281089544,
+          "wagered": 71344.09281089703,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -264,7 +258,7 @@
         {
           "username": "ProxyWoxy",
           "user_id": "d6a0ca4d-0f66-47f2-a05b-464abdaa808b",
-          "wagered": 71114.7092036753,
+          "wagered": 71114.70920367645,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -272,7 +266,7 @@
         {
           "username": "Jakaflip",
           "user_id": "dc3dc9eb-c862-4241-a546-8fb85437a0d3",
-          "wagered": 67528.46277593519,
+          "wagered": 67528.46277593447,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -280,7 +274,7 @@
         {
           "username": "flipmiller",
           "user_id": "79c0ff7b-dde8-4998-beea-4f3bb4e61c3b",
-          "wagered": 66260.19630617477,
+          "wagered": 66260.19630617471,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -288,7 +282,7 @@
         {
           "username": "degmaster96",
           "user_id": "6311d25f-f60d-460c-82e1-a9eb2da0eda4",
-          "wagered": 54011.84974299898,
+          "wagered": 54011.8497430001,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -296,7 +290,7 @@
         {
           "username": "MaxWeen92",
           "user_id": "734805f3-3084-4811-be99-89a95167d52d",
-          "wagered": 53146.62086200091,
+          "wagered": 53146.62086199993,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -312,7 +306,7 @@
         {
           "username": "Alxxwilson",
           "user_id": "7f921117-01a7-4d12-9605-3e33f03c14de",
-          "wagered": 39401.84904135504,
+          "wagered": 39401.84904135506,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -320,7 +314,7 @@
         {
           "username": "jonnyb12345",
           "user_id": "5b5101c6-5fac-4945-9818-9edce46057a3",
-          "wagered": 37199.30974410432,
+          "wagered": 37199.309744104685,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -336,7 +330,7 @@
         {
           "username": "ftsontop",
           "user_id": "87eae031-80ea-4110-aaf5-19ded331a8e2",
-          "wagered": 32158.963634999887,
+          "wagered": 32158.963634999935,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -344,7 +338,7 @@
         {
           "username": "liq543",
           "user_id": "0df0959d-7648-41f4-bccc-349021c9d165",
-          "wagered": 30889.718882471316,
+          "wagered": 30889.718882471327,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -352,7 +346,7 @@
         {
           "username": "kaswasright123",
           "user_id": "9b1238e9-ed68-43f8-8f57-b9c897073844",
-          "wagered": 30855.424758200323,
+          "wagered": 30855.424758200348,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -360,7 +354,7 @@
         {
           "username": "wwMww",
           "user_id": "3eef6ec4-55e2-4325-9290-11104b59c924",
-          "wagered": 27011.177775704295,
+          "wagered": 27014.10777570716,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -368,7 +362,7 @@
         {
           "username": "hubbi911",
           "user_id": "cc81a926-c6cc-4e65-accf-5c2f7eaa4aeb",
-          "wagered": 20853.575632695134,
+          "wagered": 20853.575632695127,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -376,7 +370,7 @@
         {
           "username": "gtggioflip83",
           "user_id": "7531f2d4-c277-4209-9ecc-4c71817e08be",
-          "wagered": 18736.44182211842,
+          "wagered": 18736.441822118395,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -384,7 +378,7 @@
         {
           "username": "Angelz420",
           "user_id": "a77a45e6-df2e-4db0-a1e5-d1eaa5eae121",
-          "wagered": 16282.146245645386,
+          "wagered": 16282.146245645123,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -392,7 +386,7 @@
         {
           "username": "TheRealMrClean",
           "user_id": "07ae10b6-80ee-469e-9741-bd7189312685",
-          "wagered": 16113.005903525904,
+          "wagered": 16113.005903525962,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -400,7 +394,7 @@
         {
           "username": "SwitchAlbania",
           "user_id": "e5691104-b300-48ea-bf6b-bde10bea2c79",
-          "wagered": 15174.280145288149,
+          "wagered": 15174.280145288158,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -408,7 +402,7 @@
         {
           "username": "nebdubz",
           "user_id": "f1221846-8619-403a-85f1-f867a82967d2",
-          "wagered": 14724.64403766968,
+          "wagered": 14724.64403766961,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -416,7 +410,7 @@
         {
           "username": "Uromax",
           "user_id": "ce261f33-9c86-4a42-85e7-bc13a7d06c59",
-          "wagered": 11604.020000000477,
+          "wagered": 11604.019999999986,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -424,7 +418,7 @@
         {
           "username": "1who1",
           "user_id": "87588145-0b0f-4d7e-923d-e46aa9001736",
-          "wagered": 11291.437833906903,
+          "wagered": 11291.437833907074,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -432,7 +426,7 @@
         {
           "username": "ohmyramm",
           "user_id": "b2e58746-e262-46fd-9de4-3c85af75daf7",
-          "wagered": 10996.121500098461,
+          "wagered": 10996.121500098456,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -440,7 +434,7 @@
         {
           "username": "argnt",
           "user_id": "6b4954e6-e9f6-4096-b3ba-8e924a2631e8",
-          "wagered": 9625.875843996393,
+          "wagered": 9625.875843996402,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -448,7 +442,7 @@
         {
           "username": "Joeyforreal",
           "user_id": "88a9a813-d9d4-4124-93dd-cfe941688f74",
-          "wagered": 9197.98990563165,
+          "wagered": 9197.989905631643,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -456,7 +450,7 @@
         {
           "username": "terrydavis",
           "user_id": "bce53a59-c87c-4a48-b867-3df7b951aca4",
-          "wagered": 8493.693170000228,
+          "wagered": 8493.693170000226,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -464,7 +458,7 @@
         {
           "username": "TwistTorrey",
           "user_id": "f98f25f9-e70f-4912-90d1-65175a33ab14",
-          "wagered": 8197.622745771423,
+          "wagered": 8197.622745771509,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -472,7 +466,7 @@
         {
           "username": "DNich11",
           "user_id": "4ac628f6-9b06-4716-aa34-b17f8a3e2cca",
-          "wagered": 7378.651738948545,
+          "wagered": 7378.651738948538,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -480,7 +474,7 @@
         {
           "username": "Jackboichilin",
           "user_id": "342be084-9d68-4cb2-9274-2a7574b477e2",
-          "wagered": 6424.110948999965,
+          "wagered": 6424.110949000003,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -488,7 +482,7 @@
         {
           "username": "Lujomvpp",
           "user_id": "769e2a8f-34be-439c-9906-1fed77a4d186",
-          "wagered": 5989.711516800014,
+          "wagered": 5989.7115168000055,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -496,7 +490,7 @@
         {
           "username": "rebeltrankil09",
           "user_id": "44cf1fdb-d6a8-41b1-839d-cd5fd564bb0a",
-          "wagered": 5823.9436457133315,
+          "wagered": 5823.943645713331,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -512,7 +506,7 @@
         {
           "username": "OfficerLawless",
           "user_id": "e7ee94e4-7a18-4a1f-9f38-2db1515b5ebb",
-          "wagered": 5108.940000000052,
+          "wagered": 5108.939999999977,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -520,7 +514,7 @@
         {
           "username": "MrWickk",
           "user_id": "7c1a32bb-a6e7-49c6-a708-27191e5dc005",
-          "wagered": 4463.9046782458545,
+          "wagered": 4463.9046782458345,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -528,7 +522,7 @@
         {
           "username": "rileywilsonsc",
           "user_id": "7284cdab-c1a8-4d1d-8e48-5c50978720d2",
-          "wagered": 4431.12790055027,
+          "wagered": 4431.127900550269,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -536,7 +530,7 @@
         {
           "username": "akoswilld0it",
           "user_id": "60aeb302-9f87-4c9e-8f22-c9945e2928ae",
-          "wagered": 4357.929999999996,
+          "wagered": 4357.929999999994,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -544,7 +538,7 @@
         {
           "username": "Flipmeover",
           "user_id": "f6b590d8-3683-4922-90cd-71dc0c51a08d",
-          "wagered": 3642.985718423142,
+          "wagered": 3642.9857184231373,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -552,7 +546,7 @@
         {
           "username": "Lunglolly",
           "user_id": "c349e2e3-ce5c-4587-9d64-9901a2ae9eb5",
-          "wagered": 3394.2179212564506,
+          "wagered": 3394.217921256467,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -560,7 +554,7 @@
         {
           "username": "Calabaza333",
           "user_id": "f726cbf9-075c-4a2e-8ba9-05817aa24172",
-          "wagered": 3201.7645207998703,
+          "wagered": 3201.764520799958,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -568,7 +562,7 @@
         {
           "username": "CastelliFc",
           "user_id": "ace92500-2b44-4ed9-9760-056019c1d3b3",
-          "wagered": 2907.6181219999917,
+          "wagered": 2907.618121999992,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -600,7 +594,7 @@
         {
           "username": "smithloic1",
           "user_id": "d0b54f10-8840-40e5-8a20-2a22fe68ca36",
-          "wagered": 1707.2459262000082,
+          "wagered": 1707.2459262000027,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -608,7 +602,7 @@
         {
           "username": "Rowbitch",
           "user_id": "deb6a668-44ea-4dac-8f44-4b58b89af416",
-          "wagered": 1633.4643450000349,
+          "wagered": 1633.4643450000356,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -624,7 +618,7 @@
         {
           "username": "chikytun",
           "user_id": "05955851-d561-4108-81cd-d6a92727c15e",
-          "wagered": 1464.6559500565395,
+          "wagered": 1464.655950056552,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -632,7 +626,7 @@
         {
           "username": "Meow4Henny",
           "user_id": "0290f8b1-6082-4947-8194-e9200d36ccea",
-          "wagered": 1305.6799999999987,
+          "wagered": 1305.6799999999998,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -648,7 +642,7 @@
         {
           "username": "TMandame",
           "user_id": "0097beeb-d32b-4788-b48a-7d87400bcf59",
-          "wagered": 1119.6228233334189,
+          "wagered": 1119.622823333416,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -672,7 +666,7 @@
         {
           "username": "FlipTheNutty69",
           "user_id": "e8ef4046-c279-4867-9056-979df9908c63",
-          "wagered": 766.9351313750506,
+          "wagered": 766.9351313750504,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -680,7 +674,7 @@
         {
           "username": "LoicSmith",
           "user_id": "38677e5c-6123-4ed8-964e-4e3c2a2f9e9d",
-          "wagered": 719.1611076999992,
+          "wagered": 719.161107699994,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -688,7 +682,7 @@
         {
           "username": "wafflesop22",
           "user_id": "f6a288d0-ec25-4168-86e6-053a5c139efe",
-          "wagered": 709.0834365911902,
+          "wagered": 709.0834365911901,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -728,7 +722,7 @@
         {
           "username": "Nixav2",
           "user_id": "9c98b50b-a2b2-4147-86a7-72ff7680e6c5",
-          "wagered": 345.15999999999934,
+          "wagered": 345.1599999999999,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -736,7 +730,7 @@
         {
           "username": "FishFinger",
           "user_id": "97dc0179-f275-456b-8626-ecfdeef2d373",
-          "wagered": 336.02999999999895,
+          "wagered": 336.0300000000018,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -816,7 +810,7 @@
         {
           "username": "FlipTheNUTZ",
           "user_id": "d16a6f65-5915-4a75-99bb-196ba8c5adb0",
-          "wagered": 113.1384395412851,
+          "wagered": 113.13843954128512,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -832,7 +826,7 @@
         {
           "username": "Niokki",
           "user_id": "ae16d98d-eaf8-468c-82b4-186cac8a1339",
-          "wagered": 95.13283007997603,
+          "wagered": 95.13283007997596,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -864,7 +858,7 @@
         {
           "username": "4TIFLIP",
           "user_id": "b4ae25fb-da28-43c0-99a8-8f5518e19502",
-          "wagered": 68.34756639999988,
+          "wagered": 68.34756640000005,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -880,7 +874,7 @@
         {
           "username": "SnowK77",
           "user_id": "7c6bb3a1-7818-48a9-a7d4-8099d8e3b22f",
-          "wagered": 63.06999999999996,
+          "wagered": 63.06999999999995,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -944,7 +938,7 @@
         {
           "username": "juanchef",
           "user_id": "bb8a11c9-b202-46c1-88f5-69769e3790fb",
-          "wagered": 47.669999999999966,
+          "wagered": 47.66999999999999,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -952,7 +946,7 @@
         {
           "username": "PUMA135",
           "user_id": "2933a68d-cc64-4da4-a238-77afc5a1ddb3",
-          "wagered": 40.56801423040092,
+          "wagered": 40.568014230400934,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -960,7 +954,7 @@
         {
           "username": "Zekedid",
           "user_id": "8999b8c9-3495-437e-86a6-92c7c6ba3643",
-          "wagered": 36.13144800000031,
+          "wagered": 36.131448000000084,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -968,7 +962,7 @@
         {
           "username": "GUNN3RHDD",
           "user_id": "4efe8f59-4d88-4932-ae6f-280acbcbc1c8",
-          "wagered": 31.694280000000052,
+          "wagered": 31.69428000000002,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -976,7 +970,7 @@
         {
           "username": "Dubyfn",
           "user_id": "aa9e0337-9f41-42be-ab22-f2616115acca",
-          "wagered": 31.649999999999956,
+          "wagered": 31.649999999999974,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -984,7 +978,7 @@
         {
           "username": "Imad33",
           "user_id": "0b337395-4f9e-4690-8de8-d819dd4a9bb4",
-          "wagered": 28.88208807186751,
+          "wagered": 28.882088071867514,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -1008,7 +1002,7 @@
         {
           "username": "nasereps",
           "user_id": "519d1063-f059-4f67-bf93-2731347e573a",
-          "wagered": 23.958548,
+          "wagered": 23.958548000000008,
           "sessions": 0,
           "payout": 0,
           "net": 0
@@ -1146,7 +1140,7 @@
         {
           "username": "Meepflips",
           "user_id": "ec5371fd-0e98-40d0-897f-e389773c0684",
-          "weighted_wagered": 1861302.108719993,
+          "weighted_wagered": 1861302.9507199815,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 1845,
@@ -1159,7 +1153,7 @@
         {
           "username": "MacMacman",
           "user_id": "ee7092eb-12c5-4187-89c2-6a970abe4647",
-          "weighted_wagered": 915284.0243454996,
+          "weighted_wagered": 915284.0243455044,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 4116,
@@ -1172,7 +1166,7 @@
         {
           "username": "slicksloth97",
           "user_id": "d57ed2f5-814a-42cd-b347-0675b4dc3dcd",
-          "weighted_wagered": 823452.2410258723,
+          "weighted_wagered": 823452.2410258739,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 1066,
@@ -1185,7 +1179,7 @@
         {
           "username": "tremor11",
           "user_id": "4c3b9e0e-cbed-48b6-9286-414dbe49ddd2",
-          "weighted_wagered": 772906.0352359056,
+          "weighted_wagered": 772906.0352359058,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 1234.2333333333338,
@@ -1198,7 +1192,7 @@
         {
           "username": "GemEventual123",
           "user_id": "b4bfeb0b-880d-4e87-86f1-0d60be1ad5a9",
-          "weighted_wagered": 428834.08842580474,
+          "weighted_wagered": 428834.0884257988,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 51004.80000000001,
@@ -1211,7 +1205,7 @@
         {
           "username": "Foxxy123",
           "user_id": "9639491d-3e54-47fa-a116-0294790dbe9a",
-          "weighted_wagered": 407790.3656859024,
+          "weighted_wagered": 407790.3656858981,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 6300,
@@ -1224,7 +1218,7 @@
         {
           "username": "F1Fan1997",
           "user_id": "b6ea05f7-28b2-4c81-8adc-8afce3b53c64",
-          "weighted_wagered": 372447.3567398659,
+          "weighted_wagered": 372447.35673985956,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 2066.1000000000004,
@@ -1237,7 +1231,7 @@
         {
           "username": "Gabtoupin",
           "user_id": "16a098a3-be65-45a4-bcb5-72716ba74664",
-          "weighted_wagered": 290368.38774174737,
+          "weighted_wagered": 290368.38774175046,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 2261.1000000000004,
@@ -1250,7 +1244,7 @@
         {
           "username": "WhiteRabbit420",
           "user_id": "8ec037ae-a2b4-4266-8239-c31d9c95ef04",
-          "weighted_wagered": 225473.4939926305,
+          "weighted_wagered": 225473.49399263374,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 881.36,
@@ -1263,7 +1257,7 @@
         {
           "username": "MrBrizz",
           "user_id": "9ed55e72-3faa-4fbe-bf35-1291fb365c07",
-          "weighted_wagered": 179019.3996830637,
+          "weighted_wagered": 179019.39968306405,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 4752.433333333333,
@@ -1276,7 +1270,7 @@
         {
           "username": "WCDegen",
           "user_id": "fb2475ce-e59f-4fd1-8edb-17b3e743423e",
-          "weighted_wagered": 173090.5448669393,
+          "weighted_wagered": 173090.54486693803,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 1787.8,
@@ -1289,7 +1283,7 @@
         {
           "username": "Laztheraz",
           "user_id": "68465667-21bf-4cd7-b674-dce075b60755",
-          "weighted_wagered": 153860.55877923965,
+          "weighted_wagered": 153860.55877924061,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 3565.7142857142853,
@@ -1302,7 +1296,7 @@
         {
           "username": "smithloic321",
           "user_id": "2077ccc2-5abc-46a2-9b04-4a0eb04aea3b",
-          "weighted_wagered": 149398.90283642177,
+          "weighted_wagered": 149398.90283642316,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 4558.633333333333,
@@ -1315,7 +1309,7 @@
         {
           "username": "Jameskobi10",
           "user_id": "8f79fff3-052e-4692-9d4f-ae3a36931d21",
-          "weighted_wagered": 145954.01556008853,
+          "weighted_wagered": 145954.0155600887,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 3823.02331682885,
@@ -1328,7 +1322,7 @@
         {
           "username": "gdigital87",
           "user_id": "54ba7542-df9e-486e-9491-3c3e124875c1",
-          "weighted_wagered": 144369.15141729804,
+          "weighted_wagered": 144369.1514172993,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 829.0999999999999,
@@ -1341,7 +1335,7 @@
         {
           "username": "fliptheswitchop",
           "user_id": "a4fd519d-4cb0-478c-b08f-d062a6755b15",
-          "weighted_wagered": 143445.60628949126,
+          "weighted_wagered": 143445.60628949275,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 2022.4709221337969,
@@ -1354,7 +1348,7 @@
         {
           "username": "hotrunners",
           "user_id": "0dbf266b-1680-4057-86be-22ac6470842e",
-          "weighted_wagered": 138071.3540001471,
+          "weighted_wagered": 138071.35400015407,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 12305,
@@ -1367,7 +1361,7 @@
         {
           "username": "Zopipa",
           "user_id": "d0d74e0f-6c75-4d74-a7cd-4d0a60dac400",
-          "weighted_wagered": 114710.18000000928,
+          "weighted_wagered": 114710.18000002147,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 1759.7999999999997,
@@ -1380,7 +1374,7 @@
         {
           "username": "enimatekkkk",
           "user_id": "6296748b-68e3-4203-932f-49831e32d53c",
-          "weighted_wagered": 97855.89736813211,
+          "weighted_wagered": 97855.89736813269,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 1000,
@@ -1393,7 +1387,7 @@
         {
           "username": "Rusi46",
           "user_id": "99fe2581-2089-4534-992a-50ab22e7313d",
-          "weighted_wagered": 86355.10874485386,
+          "weighted_wagered": 86355.10874485389,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 1907.5714285714287,
@@ -1406,7 +1400,7 @@
         {
           "username": "smithloic2",
           "user_id": "b90bde1d-5c60-45af-930b-d2d1f15cc1a6",
-          "weighted_wagered": 79380.40873654862,
+          "weighted_wagered": 79380.40873654818,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 1070.6478754610882,
@@ -1419,7 +1413,7 @@
         {
           "username": "ftsrewards",
           "user_id": "c07bb1d1-4168-4a9a-85fd-3e12255b4de2",
-          "weighted_wagered": 70646.48795452673,
+          "weighted_wagered": 70646.48795452678,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 1945,
@@ -1432,7 +1426,7 @@
         {
           "username": "flipmiller",
           "user_id": "79c0ff7b-dde8-4998-beea-4f3bb4e61c3b",
-          "weighted_wagered": 63849.93308590173,
+          "weighted_wagered": 63849.93308590202,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 62782.692266902886,
@@ -1445,7 +1439,7 @@
         {
           "username": "ProxyWoxy",
           "user_id": "d6a0ca4d-0f66-47f2-a05b-464abdaa808b",
-          "weighted_wagered": 63399.17605581201,
+          "weighted_wagered": 63399.17605581199,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 403.46666666666664,
@@ -1458,7 +1452,7 @@
         {
           "username": "Jakaflip",
           "user_id": "dc3dc9eb-c862-4241-a546-8fb85437a0d3",
-          "weighted_wagered": 61161.08149398394,
+          "weighted_wagered": 61161.08149398373,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 3212.7272727272725,
@@ -1471,7 +1465,7 @@
         {
           "username": "Alxxwilson",
           "user_id": "7f921117-01a7-4d12-9605-3e33f03c14de",
-          "weighted_wagered": 38511.05989761512,
+          "weighted_wagered": 38511.05989761519,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 612.4,
@@ -1484,7 +1478,7 @@
         {
           "username": "ftskick",
           "user_id": "cf701c7e-34ba-4ec3-bee8-b59c5bd302ac",
-          "weighted_wagered": 37793.87575798496,
+          "weighted_wagered": 37793.87575798498,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 3282.872780725656,
@@ -1497,7 +1491,7 @@
         {
           "username": "jonnyb12345",
           "user_id": "5b5101c6-5fac-4945-9818-9edce46057a3",
-          "weighted_wagered": 36134.13364939385,
+          "weighted_wagered": 36134.13364939415,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 14096.892857142857,
@@ -1510,7 +1504,7 @@
         {
           "username": "gl13",
           "user_id": "308ef436-7542-4b42-a13a-799e218e1f26",
-          "weighted_wagered": 33826.76298308925,
+          "weighted_wagered": 33826.762983089204,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 456.4,
@@ -1523,7 +1517,7 @@
         {
           "username": "Ezeesq96",
           "user_id": "bd20777e-c782-4ab8-92c7-da5c25eb191c",
-          "weighted_wagered": 32485.415743638336,
+          "weighted_wagered": 32485.41574363842,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 13334,
@@ -1536,7 +1530,7 @@
         {
           "username": "Deg4Flip",
           "user_id": "bb392ccd-3ef8-43b7-adc2-28687b06519c",
-          "weighted_wagered": 27720.418366621732,
+          "weighted_wagered": 27720.41836662342,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 764.25,
@@ -1549,7 +1543,7 @@
         {
           "username": "hubbi911",
           "user_id": "cc81a926-c6cc-4e65-accf-5c2f7eaa4aeb",
-          "weighted_wagered": 19695.759019870275,
+          "weighted_wagered": 19695.75901987026,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 666.6666666666666,
@@ -1562,7 +1556,7 @@
         {
           "username": "liq543",
           "user_id": "0df0959d-7648-41f4-bccc-349021c9d165",
-          "weighted_wagered": 19176.792893925805,
+          "weighted_wagered": 19176.792893925798,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 828.7,
@@ -1575,7 +1569,7 @@
         {
           "username": "kaswasright123",
           "user_id": "9b1238e9-ed68-43f8-8f57-b9c897073844",
-          "weighted_wagered": 17606.07823650046,
+          "weighted_wagered": 17606.078236500478,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 820.7,
@@ -1588,7 +1582,7 @@
         {
           "username": "ftsontop",
           "user_id": "87eae031-80ea-4110-aaf5-19ded331a8e2",
-          "weighted_wagered": 15426.381983000088,
+          "weighted_wagered": 15426.381982999945,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 730.04,
@@ -1601,7 +1595,7 @@
         {
           "username": "hexta",
           "user_id": "8db52919-093e-4dc2-b3c6-0b8b8ccf9ad7",
-          "weighted_wagered": 14222.413681601633,
+          "weighted_wagered": 14222.413681604852,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 3166.25,
@@ -1614,7 +1608,7 @@
         {
           "username": "Keno8",
           "user_id": "84bcbd5b-a80a-49b0-9dbb-030bfeb0f52a",
-          "weighted_wagered": 13615.239091200392,
+          "weighted_wagered": 13615.72243365181,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 1365.9199999999998,
@@ -1627,7 +1621,7 @@
         {
           "username": "degmaster96",
           "user_id": "6311d25f-f60d-460c-82e1-a9eb2da0eda4",
-          "weighted_wagered": 13576.32934099911,
+          "weighted_wagered": 13576.329341000124,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 589.714271333791,
@@ -1640,7 +1634,7 @@
         {
           "username": "TheRealMrClean",
           "user_id": "07ae10b6-80ee-469e-9741-bd7189312685",
-          "weighted_wagered": 13538.904090403466,
+          "weighted_wagered": 13538.904090403481,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 226.70000000000002,
@@ -1653,7 +1647,7 @@
         {
           "username": "wwMww",
           "user_id": "3eef6ec4-55e2-4325-9290-11104b59c924",
-          "weighted_wagered": 13212.380097509318,
+          "weighted_wagered": 13215.310097509644,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 2007.0399999999997,
@@ -1666,7 +1660,7 @@
         {
           "username": "MaxWeen92",
           "user_id": "734805f3-3084-4811-be99-89a95167d52d",
-          "weighted_wagered": 11486.387469999961,
+          "weighted_wagered": 11486.387469999965,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 845.9999999999999,
@@ -1679,7 +1673,7 @@
         {
           "username": "nebdubz",
           "user_id": "f1221846-8619-403a-85f1-f867a82967d2",
-          "weighted_wagered": 11387.404114754474,
+          "weighted_wagered": 11387.404114754527,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 1163.15,
@@ -1692,7 +1686,7 @@
         {
           "username": "Angelz420",
           "user_id": "a77a45e6-df2e-4db0-a1e5-d1eaa5eae121",
-          "weighted_wagered": 10838.06224068459,
+          "weighted_wagered": 10838.062240684558,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 1207,
@@ -1705,7 +1699,7 @@
         {
           "username": "1who1",
           "user_id": "87588145-0b0f-4d7e-923d-e46aa9001736",
-          "weighted_wagered": 9972.003217151958,
+          "weighted_wagered": 9972.003217152002,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 1391.2222222222222,
@@ -1718,7 +1712,7 @@
         {
           "username": "Joeyforreal",
           "user_id": "88a9a813-d9d4-4124-93dd-cfe941688f74",
-          "weighted_wagered": 8657.102721765621,
+          "weighted_wagered": 8657.10272176561,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 484.5277431181106,
@@ -1731,7 +1725,7 @@
         {
           "username": "ohmyramm",
           "user_id": "b2e58746-e262-46fd-9de4-3c85af75daf7",
-          "weighted_wagered": 8373.573394812698,
+          "weighted_wagered": 8373.57339481278,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 2430.36,
@@ -1744,7 +1738,7 @@
         {
           "username": "gtggioflip83",
           "user_id": "7531f2d4-c277-4209-9ecc-4c71817e08be",
-          "weighted_wagered": 8043.578473238447,
+          "weighted_wagered": 8043.578473238448,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 2097.6,
@@ -1757,7 +1751,7 @@
         {
           "username": "argnt",
           "user_id": "6b4954e6-e9f6-4096-b3ba-8e924a2631e8",
-          "weighted_wagered": 6596.111273596752,
+          "weighted_wagered": 6596.111273596738,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 1983.7000000000003,
@@ -1796,7 +1790,7 @@
         {
           "username": "OfficerLawless",
           "user_id": "e7ee94e4-7a18-4a1f-9f38-2db1515b5ebb",
-          "weighted_wagered": 4908.02600000005,
+          "weighted_wagered": 4908.025999999976,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 567.8,
@@ -1809,7 +1803,7 @@
         {
           "username": "MrWickk",
           "user_id": "7c1a32bb-a6e7-49c6-a708-27191e5dc005",
-          "weighted_wagered": 4448.068586407487,
+          "weighted_wagered": 4448.068586407449,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 856.5,
@@ -1835,7 +1829,7 @@
         {
           "username": "Lujomvpp",
           "user_id": "769e2a8f-34be-439c-9906-1fed77a4d186",
-          "weighted_wagered": 3724.8955720000267,
+          "weighted_wagered": 3724.8955720000176,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 463.1,
@@ -1848,7 +1842,7 @@
         {
           "username": "Jackboichilin",
           "user_id": "342be084-9d68-4cb2-9274-2a7574b477e2",
-          "weighted_wagered": 2594.4197250799766,
+          "weighted_wagered": 2594.419725079945,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 665.5250000000001,
@@ -1861,7 +1855,7 @@
         {
           "username": "akoswilld0it",
           "user_id": "60aeb302-9f87-4c9e-8f22-c9945e2928ae",
-          "weighted_wagered": 2572.4179999999988,
+          "weighted_wagered": 2572.417999999999,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 9.6391159884164,
@@ -1874,7 +1868,7 @@
         {
           "username": "SwitchAlbania",
           "user_id": "e5691104-b300-48ea-bf6b-bde10bea2c79",
-          "weighted_wagered": 2462.7420145288106,
+          "weighted_wagered": 2462.7420145288233,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 98,
@@ -1913,7 +1907,7 @@
         {
           "username": "DNich11",
           "user_id": "4ac628f6-9b06-4716-aa34-b17f8a3e2cca",
-          "weighted_wagered": 1720.224043341109,
+          "weighted_wagered": 1720.2240433411102,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 640.5333333333334,
@@ -1926,7 +1920,7 @@
         {
           "username": "smithloic1",
           "user_id": "d0b54f10-8840-40e5-8a20-2a22fe68ca36",
-          "weighted_wagered": 1707.2459262000082,
+          "weighted_wagered": 1707.2459262000027,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 271.81219175082794,
@@ -1952,7 +1946,7 @@
         {
           "username": "TwistTorrey",
           "user_id": "f98f25f9-e70f-4912-90d1-65175a33ab14",
-          "weighted_wagered": 1405.472745771614,
+          "weighted_wagered": 1405.472745771625,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 240,
@@ -1965,7 +1959,7 @@
         {
           "username": "Rowbitch",
           "user_id": "deb6a668-44ea-4dac-8f44-4b58b89af416",
-          "weighted_wagered": 1318.4043638000028,
+          "weighted_wagered": 1318.4043638000035,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 809.4499999999999,
@@ -1978,7 +1972,7 @@
         {
           "username": "Meow4Henny",
           "user_id": "0290f8b1-6082-4947-8194-e9200d36ccea",
-          "weighted_wagered": 1227.6799999999987,
+          "weighted_wagered": 1227.6799999999985,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 96.38,
@@ -2004,7 +1998,7 @@
         {
           "username": "Calabaza333",
           "user_id": "f726cbf9-075c-4a2e-8ba9-05817aa24172",
-          "weighted_wagered": 1064.4894317313199,
+          "weighted_wagered": 1064.4894317312912,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 513.203112745098,
@@ -2069,7 +2063,7 @@
         {
           "username": "CastelliFc",
           "user_id": "ace92500-2b44-4ed9-9760-056019c1d3b3",
-          "weighted_wagered": 739.0845436000044,
+          "weighted_wagered": 739.0845436000045,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 333.55,
@@ -2082,7 +2076,7 @@
         {
           "username": "LoicSmith",
           "user_id": "38677e5c-6123-4ed8-964e-4e3c2a2f9e9d",
-          "weighted_wagered": 719.1611076999992,
+          "weighted_wagered": 719.161107699994,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 112.58333333333331,
@@ -2108,7 +2102,7 @@
         {
           "username": "Flipmeover",
           "user_id": "f6b590d8-3683-4922-90cd-71dc0c51a08d",
-          "weighted_wagered": 435.1075718423121,
+          "weighted_wagered": 435.1075718423122,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 220.8,
@@ -2134,7 +2128,7 @@
         {
           "username": "chikytun",
           "user_id": "05955851-d561-4108-81cd-d6a92727c15e",
-          "weighted_wagered": 392.49252646195436,
+          "weighted_wagered": 392.49252646195026,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 225.10000000000002,
@@ -2160,7 +2154,7 @@
         {
           "username": "FishFinger",
           "user_id": "97dc0179-f275-456b-8626-ecfdeef2d373",
-          "weighted_wagered": 325.049999999999,
+          "weighted_wagered": 325.0499999999979,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 66.1,
@@ -2186,7 +2180,7 @@
         {
           "username": "TMandame",
           "user_id": "0097beeb-d32b-4788-b48a-7d87400bcf59",
-          "weighted_wagered": 239.59128233332603,
+          "weighted_wagered": 239.5912823333261,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 2.12,
@@ -2212,7 +2206,7 @@
         {
           "username": "Lunglolly",
           "user_id": "c349e2e3-ce5c-4587-9d64-9901a2ae9eb5",
-          "weighted_wagered": 147.24354115768546,
+          "weighted_wagered": 147.24354115768617,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 300,
@@ -2238,7 +2232,7 @@
         {
           "username": "FlipTheNUTZ",
           "user_id": "d16a6f65-5915-4a75-99bb-196ba8c5adb0",
-          "weighted_wagered": 113.1384395412851,
+          "weighted_wagered": 113.13843954128512,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 166.60000000000002,
@@ -2277,7 +2271,7 @@
         {
           "username": "wafflesop22",
           "user_id": "f6a288d0-ec25-4168-86e6-053a5c139efe",
-          "weighted_wagered": 103.95814245911902,
+          "weighted_wagered": 103.958142459119,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 44.333333333333336,
@@ -2329,7 +2323,7 @@
         {
           "username": "4TIFLIP",
           "user_id": "b4ae25fb-da28-43c0-99a8-8f5518e19502",
-          "weighted_wagered": 68.34756639999988,
+          "weighted_wagered": 68.34756640000005,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 170.45000000000002,
@@ -2381,7 +2375,7 @@
         {
           "username": "Nixav2",
           "user_id": "9c98b50b-a2b2-4147-86a7-72ff7680e6c5",
-          "weighted_wagered": 46.23199999999998,
+          "weighted_wagered": 46.232000000000006,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 26,
@@ -2394,20 +2388,20 @@
         {
           "username": "Uromax",
           "user_id": "ce261f33-9c86-4a42-85e7-bc13a7d06c59",
-          "weighted_wagered": 45.70799999999964,
+          "weighted_wagered": 45.70799999999968,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 81.5,
             "game": "Keno",
             "game_identifier": null,
-            "wagered": 0.02,
-            "payout": 1.63
+            "wagered": 0.01,
+            "payout": 0.815
           }
         },
         {
           "username": "PUMA135",
           "user_id": "2933a68d-cc64-4da4-a238-77afc5a1ddb3",
-          "weighted_wagered": 38.639075443196624,
+          "weighted_wagered": 38.63907544319662,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 42.333333333333336,
@@ -2446,7 +2440,7 @@
         {
           "username": "GUNN3RHDD",
           "user_id": "4efe8f59-4d88-4932-ae6f-280acbcbc1c8",
-          "weighted_wagered": 31.62478000000005,
+          "weighted_wagered": 31.62478000000002,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 36.699999999999996,
@@ -2459,7 +2453,7 @@
         {
           "username": "Dubyfn",
           "user_id": "aa9e0337-9f41-42be-ab22-f2616115acca",
-          "weighted_wagered": 31.320999999999955,
+          "weighted_wagered": 31.320999999999973,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 28.199999999999996,
@@ -2472,7 +2466,7 @@
         {
           "username": "Zekedid",
           "user_id": "8999b8c9-3495-437e-86a6-92c7c6ba3643",
-          "weighted_wagered": 29.486304000000274,
+          "weighted_wagered": 29.486303999999887,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 50.09649854054399,
@@ -2511,7 +2505,7 @@
         {
           "username": "nasereps",
           "user_id": "519d1063-f059-4f67-bf93-2731347e573a",
-          "weighted_wagered": 23.958548,
+          "weighted_wagered": 23.958548000000008,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 6.6130171363385335,
@@ -2563,7 +2557,7 @@
         {
           "username": "Imad33",
           "user_id": "0b337395-4f9e-4690-8de8-d819dd4a9bb4",
-          "weighted_wagered": 16.443395439186755,
+          "weighted_wagered": 16.44339543918675,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 81.5,
@@ -2732,7 +2726,7 @@
         {
           "username": "takew",
           "user_id": "2927b33c-7e56-42ac-b2a1-d888adc6d899",
-          "weighted_wagered": 4.000000000000001,
+          "weighted_wagered": 4,
           "sessions": 0,
           "highest_multiplier": {
             "multiplier": 3,
@@ -2914,766 +2908,8 @@
       ]
     },
     "current_month": {
-      "total_wager_data": [
-        {
-          "username": "Meepflips",
-          "user_id": "ec5371fd-0e98-40d0-897f-e389773c0684",
-          "wagered": 507489.34874421055,
-          "sessions": 0,
-          "payout": 0,
-          "net": 0
-        },
-        {
-          "username": "slicksloth97",
-          "user_id": "d57ed2f5-814a-42cd-b347-0675b4dc3dcd",
-          "wagered": 91447.09701055223,
-          "sessions": 0,
-          "payout": 0,
-          "net": 0
-        },
-        {
-          "username": "ftsrewards",
-          "user_id": "c07bb1d1-4168-4a9a-85fd-3e12255b4de2",
-          "wagered": 44074.74638151705,
-          "sessions": 0,
-          "payout": 0,
-          "net": 0
-        },
-        {
-          "username": "Keno8",
-          "user_id": "84bcbd5b-a80a-49b0-9dbb-030bfeb0f52a",
-          "wagered": 17981.14513404016,
-          "sessions": 0,
-          "payout": 0,
-          "net": 0
-        },
-        {
-          "username": "smithloic321",
-          "user_id": "2077ccc2-5abc-46a2-9b04-4a0eb04aea3b",
-          "wagered": 17350.556249883062,
-          "sessions": 0,
-          "payout": 0,
-          "net": 0
-        },
-        {
-          "username": "Laztheraz",
-          "user_id": "68465667-21bf-4cd7-b674-dce075b60755",
-          "wagered": 12802.784752473071,
-          "sessions": 0,
-          "payout": 0,
-          "net": 0
-        },
-        {
-          "username": "Gabtoupin",
-          "user_id": "16a098a3-be65-45a4-bcb5-72716ba74664",
-          "wagered": 12640.112733273707,
-          "sessions": 0,
-          "payout": 0,
-          "net": 0
-        },
-        {
-          "username": "F1Fan1997",
-          "user_id": "b6ea05f7-28b2-4c81-8adc-8afce3b53c64",
-          "wagered": 9365.505482528308,
-          "sessions": 0,
-          "payout": 0,
-          "net": 0
-        },
-        {
-          "username": "wwMww",
-          "user_id": "3eef6ec4-55e2-4325-9290-11104b59c924",
-          "wagered": 7442.411204553637,
-          "sessions": 0,
-          "payout": 0,
-          "net": 0
-        },
-        {
-          "username": "Altforjackpots",
-          "user_id": "ea574ea5-c03b-4ef5-9461-28a5774097f4",
-          "wagered": 6579.229274969732,
-          "sessions": 0,
-          "payout": 0,
-          "net": 0
-        },
-        {
-          "username": "Joeyforreal",
-          "user_id": "88a9a813-d9d4-4124-93dd-cfe941688f74",
-          "wagered": 4186.594821537178,
-          "sessions": 0,
-          "payout": 0,
-          "net": 0
-        },
-        {
-          "username": "tremor11",
-          "user_id": "4c3b9e0e-cbed-48b6-9286-414dbe49ddd2",
-          "wagered": 3325.8019410897527,
-          "sessions": 0,
-          "payout": 0,
-          "net": 0
-        },
-        {
-          "username": "jonnyb12345",
-          "user_id": "5b5101c6-5fac-4945-9818-9edce46057a3",
-          "wagered": 2845.4927571006115,
-          "sessions": 0,
-          "payout": 0,
-          "net": 0
-        },
-        {
-          "username": "Rusi46",
-          "user_id": "99fe2581-2089-4534-992a-50ab22e7313d",
-          "wagered": 2564.3854897118554,
-          "sessions": 0,
-          "payout": 0,
-          "net": 0
-        },
-        {
-          "username": "flipmiller",
-          "user_id": "79c0ff7b-dde8-4998-beea-4f3bb4e61c3b",
-          "wagered": 2204.157231398933,
-          "sessions": 0,
-          "payout": 0,
-          "net": 0
-        },
-        {
-          "username": "Calabaza333",
-          "user_id": "f726cbf9-075c-4a2e-8ba9-05817aa24172",
-          "wagered": 2179.7985045813234,
-          "sessions": 0,
-          "payout": 0,
-          "net": 0
-        },
-        {
-          "username": "Jakaflip",
-          "user_id": "dc3dc9eb-c862-4241-a546-8fb85437a0d3",
-          "wagered": 2164.1100103092617,
-          "sessions": 0,
-          "payout": 0,
-          "net": 0
-        },
-        {
-          "username": "MrBrizz",
-          "user_id": "9ed55e72-3faa-4fbe-bf35-1291fb365c07",
-          "wagered": 2143.841703185918,
-          "sessions": 0,
-          "payout": 0,
-          "net": 0
-        },
-        {
-          "username": "rileywilsonsc",
-          "user_id": "7284cdab-c1a8-4d1d-8e48-5c50978720d2",
-          "wagered": 1653.3577892780863,
-          "sessions": 0,
-          "payout": 0,
-          "net": 0
-        },
-        {
-          "username": "hubbi911",
-          "user_id": "cc81a926-c6cc-4e65-accf-5c2f7eaa4aeb",
-          "wagered": 1537.8899999999992,
-          "sessions": 0,
-          "payout": 0,
-          "net": 0
-        },
-        {
-          "username": "Angelz420",
-          "user_id": "a77a45e6-df2e-4db0-a1e5-d1eaa5eae121",
-          "wagered": 755.5796354682703,
-          "sessions": 0,
-          "payout": 0,
-          "net": 0
-        },
-        {
-          "username": "OfficerLawless",
-          "user_id": "e7ee94e4-7a18-4a1f-9f38-2db1515b5ebb",
-          "wagered": 746.3,
-          "sessions": 0,
-          "payout": 0,
-          "net": 0
-        },
-        {
-          "username": "liq543",
-          "user_id": "0df0959d-7648-41f4-bccc-349021c9d165",
-          "wagered": 450.6274826552865,
-          "sessions": 0,
-          "payout": 0,
-          "net": 0
-        },
-        {
-          "username": "Deevo911",
-          "user_id": "07852a83-5a70-4962-ad67-45d91c7b7043",
-          "wagered": 217.82489151913114,
-          "sessions": 0,
-          "payout": 0,
-          "net": 0
-        },
-        {
-          "username": "flipthemax",
-          "user_id": "112a0867-5dce-4cb8-ab0f-7efd0f63cf20",
-          "wagered": 50.492327717151,
-          "sessions": 0,
-          "payout": 0,
-          "net": 0
-        },
-        {
-          "username": "Alxxwilson",
-          "user_id": "7f921117-01a7-4d12-9605-3e33f03c14de",
-          "wagered": 46.461638799911,
-          "sessions": 0,
-          "payout": 0,
-          "net": 0
-        },
-        {
-          "username": "Flipmeover",
-          "user_id": "f6b590d8-3683-4922-90cd-71dc0c51a08d",
-          "wagered": 33.931728334087005,
-          "sessions": 0,
-          "payout": 0,
-          "net": 0
-        },
-        {
-          "username": "SwitchAlbania",
-          "user_id": "e5691104-b300-48ea-bf6b-bde10bea2c79",
-          "wagered": 18.509999999999998,
-          "sessions": 0,
-          "payout": 0,
-          "net": 0
-        },
-        {
-          "username": "WhiteRabbit420",
-          "user_id": "8ec037ae-a2b4-4266-8239-c31d9c95ef04",
-          "wagered": 7.089999999999995,
-          "sessions": 0,
-          "payout": 0,
-          "net": 0
-        },
-        {
-          "username": "kariovexx01",
-          "user_id": "344edad6-4f4d-4828-9817-230c1da6bd96",
-          "wagered": 6.050000000000003,
-          "sessions": 0,
-          "payout": 0,
-          "net": 0
-        },
-        {
-          "username": "fliptherinser",
-          "user_id": "e643d3f9-204b-4d79-ac32-e49b863d1893",
-          "wagered": 5.579999999999997,
-          "sessions": 0,
-          "payout": 0,
-          "net": 0
-        },
-        {
-          "username": "lassiXfliptheS",
-          "user_id": "61a6de4d-693c-4df2-a4e6-efff82b2fcdf",
-          "wagered": 3.46,
-          "sessions": 0,
-          "payout": 0,
-          "net": 0
-        },
-        {
-          "username": "WCDegen",
-          "user_id": "fb2475ce-e59f-4fd1-8edb-17b3e743423e",
-          "wagered": 0.251358307875,
-          "sessions": 0,
-          "payout": 0,
-          "net": 0
-        },
-        {
-          "username": "TMandame",
-          "user_id": "0097beeb-d32b-4788-b48a-7d87400bcf59",
-          "wagered": 0.18282333333414166,
-          "sessions": 0,
-          "payout": 0,
-          "net": 0
-        },
-        {
-          "username": "Ezeesq96",
-          "user_id": "bd20777e-c782-4ab8-92c7-da5c25eb191c",
-          "wagered": 0.12362761750000004,
-          "sessions": 0,
-          "payout": 0,
-          "net": 0
-        },
-        {
-          "username": "ohmyramm",
-          "user_id": "b2e58746-e262-46fd-9de4-3c85af75daf7",
-          "wagered": 0.090629280924,
-          "sessions": 0,
-          "payout": 0,
-          "net": 0
-        }
-      ],
-      "weighted_wager_data": [
-        {
-          "username": "Meepflips",
-          "user_id": "ec5371fd-0e98-40d0-897f-e389773c0684",
-          "weighted_wagered": 300322.4401421706,
-          "sessions": 0,
-          "highest_multiplier": {
-            "multiplier": 794.0333333333333,
-            "game": "Gates of Olympus Super Scatter",
-            "game_identifier": null,
-            "wagered": 0.009202479,
-            "payout": 7.307075075299999
-          }
-        },
-        {
-          "username": "slicksloth97",
-          "user_id": "d57ed2f5-814a-42cd-b347-0675b4dc3dcd",
-          "weighted_wagered": 38162.77930235972,
-          "sessions": 0,
-          "highest_multiplier": {
-            "multiplier": 1049.6252654149305,
-            "game": "Sand and Ashes",
-            "game_identifier": null,
-            "wagered": 1.6816438068,
-            "payout": 1765.0958270458239
-          }
-        },
-        {
-          "username": "ftsrewards",
-          "user_id": "c07bb1d1-4168-4a9a-85fd-3e12255b4de2",
-          "weighted_wagered": 26312.166944484656,
-          "sessions": 0,
-          "highest_multiplier": {
-            "multiplier": 1945,
-            "game": "Wanted Dead or a Wild",
-            "game_identifier": null,
-            "wagered": 0.694613274,
-            "payout": 1351.02281793
-          }
-        },
-        {
-          "username": "smithloic321",
-          "user_id": "2077ccc2-5abc-46a2-9b04-4a0eb04aea3b",
-          "weighted_wagered": 17018.759493604757,
-          "sessions": 0,
-          "highest_multiplier": {
-            "multiplier": 536.9300763827879,
-            "game": "Lazy Viking",
-            "game_identifier": null,
-            "wagered": 2.1005829117,
-            "payout": 1127.86614322746
-          }
-        },
-        {
-          "username": "Gabtoupin",
-          "user_id": "16a098a3-be65-45a4-bcb5-72716ba74664",
-          "weighted_wagered": 12563.629437755986,
-          "sessions": 0,
-          "highest_multiplier": {
-            "multiplier": 1356.3333333333333,
-            "game": "Densho",
-            "game_identifier": null,
-            "wagered": 0.84266704116,
-            "payout": 1142.93739682668
-          }
-        },
-        {
-          "username": "Laztheraz",
-          "user_id": "68465667-21bf-4cd7-b674-dce075b60755",
-          "weighted_wagered": 11744.91865006238,
-          "sessions": 0,
-          "highest_multiplier": {
-            "multiplier": 1411.3,
-            "game": "Wisp Keeper",
-            "game_identifier": null,
-            "wagered": 0.2,
-            "payout": 282.26
-          }
-        },
-        {
-          "username": "F1Fan1997",
-          "user_id": "b6ea05f7-28b2-4c81-8adc-8afce3b53c64",
-          "weighted_wagered": 6238.863570830864,
-          "sessions": 0,
-          "highest_multiplier": {
-            "multiplier": 299.1666418829004,
-            "game": "Duck Hunters 16K",
-            "game_identifier": null,
-            "wagered": 0.6953425952,
-            "payout": 208.02330916412498
-          }
-        },
-        {
-          "username": "Keno8",
-          "user_id": "84bcbd5b-a80a-49b0-9dbb-030bfeb0f52a",
-          "weighted_wagered": 5902.426004682414,
-          "sessions": 0,
-          "highest_multiplier": {
-            "multiplier": 165.0033372521917,
-            "game": "The Post",
-            "game_identifier": null,
-            "wagered": 0.13865635062,
-            "payout": 22.87876058351
-          }
-        },
-        {
-          "username": "wwMww",
-          "user_id": "3eef6ec4-55e2-4325-9290-11104b59c924",
-          "weighted_wagered": 4714.199493513433,
-          "sessions": 0,
-          "highest_multiplier": {
-            "multiplier": 2007.0399999999997,
-            "game": "Coinflip",
-            "game_identifier": null,
-            "wagered": 0.01243222,
-            "payout": 24.9519628288
-          }
-        },
-        {
-          "username": "Joeyforreal",
-          "user_id": "88a9a813-d9d4-4124-93dd-cfe941688f74",
-          "weighted_wagered": 4086.863114650031,
-          "sessions": 0,
-          "highest_multiplier": {
-            "multiplier": 184.1,
-            "game": "Rogues Wake",
-            "game_identifier": null,
-            "wagered": 1.4013502008,
-            "payout": 257.98857196728
-          }
-        },
-        {
-          "username": "jonnyb12345",
-          "user_id": "5b5101c6-5fac-4945-9818-9edce46057a3",
-          "weighted_wagered": 2818.39152029847,
-          "sessions": 0,
-          "highest_multiplier": {
-            "multiplier": 938.2222222222221,
-            "game": "Outsourced 2 - Balkan Engineering",
-            "game_identifier": null,
-            "wagered": 0.188197900524,
-            "payout": 176.571452447184
-          }
-        },
-        {
-          "username": "tremor11",
-          "user_id": "4c3b9e0e-cbed-48b6-9286-414dbe49ddd2",
-          "weighted_wagered": 2569.4170165699184,
-          "sessions": 0,
-          "highest_multiplier": {
-            "multiplier": 150.50000000000003,
-            "game": "Gates of Olympus Super Scatter",
-            "game_identifier": null,
-            "wagered": 2.0919116234999997,
-            "payout": 314.83269933675
-          }
-        },
-        {
-          "username": "Altforjackpots",
-          "user_id": "ea574ea5-c03b-4ef5-9461-28a5774097f4",
-          "weighted_wagered": 2189.250543924847,
-          "sessions": 0,
-          "highest_multiplier": {
-            "multiplier": 1000,
-            "game": "Plinko",
-            "game_identifier": null,
-            "wagered": 0.02,
-            "payout": 20
-          }
-        },
-        {
-          "username": "flipmiller",
-          "user_id": "79c0ff7b-dde8-4998-beea-4f3bb4e61c3b",
-          "weighted_wagered": 2184.629859798535,
-          "sessions": 0,
-          "highest_multiplier": {
-            "multiplier": 2541.667168337976,
-            "game": "Le Gift Grabber",
-            "game_identifier": null,
-            "wagered": 0.836805495,
-            "payout": 2126.8810529263083
-          }
-        },
-        {
-          "username": "MrBrizz",
-          "user_id": "9ed55e72-3faa-4fbe-bf35-1291fb365c07",
-          "weighted_wagered": 2141.3314092377186,
-          "sessions": 0,
-          "highest_multiplier": {
-            "multiplier": 341.85,
-            "game": "Santa Paws",
-            "game_identifier": null,
-            "wagered": 0.8379010578,
-            "payout": 286.43647660893004
-          }
-        },
-        {
-          "username": "Jakaflip",
-          "user_id": "dc3dc9eb-c862-4241-a546-8fb85437a0d3",
-          "weighted_wagered": 1987.5885154419268,
-          "sessions": 0,
-          "highest_multiplier": {
-            "multiplier": 291,
-            "game": "Sleeping Dragon",
-            "game_identifier": null,
-            "wagered": 0.30755635000000003,
-            "payout": 89.49889785
-          }
-        },
-        {
-          "username": "rileywilsonsc",
-          "user_id": "7284cdab-c1a8-4d1d-8e48-5c50978720d2",
-          "weighted_wagered": 1653.3577892780863,
-          "sessions": 0,
-          "highest_multiplier": {
-            "multiplier": 197.48,
-            "game": "Gates of Olympus",
-            "game_identifier": null,
-            "wagered": 0.17273961575,
-            "payout": 34.112619318309996
-          }
-        },
-        {
-          "username": "hubbi911",
-          "user_id": "cc81a926-c6cc-4e65-accf-5c2f7eaa4aeb",
-          "weighted_wagered": 1392.1709999999991,
-          "sessions": 0,
-          "highest_multiplier": {
-            "multiplier": 31.400000000000002,
-            "game": "Double Mummy's Jewels 1000",
-            "game_identifier": null,
-            "wagered": 0.3,
-            "payout": 9.42
-          }
-        },
-        {
-          "username": "Calabaza333",
-          "user_id": "f726cbf9-075c-4a2e-8ba9-05817aa24172",
-          "weighted_wagered": 802.8007290769001,
-          "sessions": 0,
-          "highest_multiplier": {
-            "multiplier": 513.203112745098,
-            "game": "Double Mummy's Jewels 1000",
-            "game_identifier": null,
-            "wagered": 0.0068544,
-            "payout": 3.5176994159999997
-          }
-        },
-        {
-          "username": "Angelz420",
-          "user_id": "a77a45e6-df2e-4db0-a1e5-d1eaa5eae121",
-          "weighted_wagered": 567.937969540719,
-          "sessions": 0,
-          "highest_multiplier": {
-            "multiplier": 54,
-            "game": "Big Bass Splash",
-            "game_identifier": null,
-            "wagered": 0.00191957,
-            "payout": 0.10365678
-          }
-        },
-        {
-          "username": "Rusi46",
-          "user_id": "99fe2581-2089-4534-992a-50ab22e7313d",
-          "weighted_wagered": 563.5327448559302,
-          "sessions": 0,
-          "highest_multiplier": {
-            "multiplier": 180,
-            "game": "Keno",
-            "game_identifier": null,
-            "wagered": 0.9,
-            "payout": 162
-          }
-        },
-        {
-          "username": "OfficerLawless",
-          "user_id": "e7ee94e4-7a18-4a1f-9f38-2db1515b5ebb",
-          "weighted_wagered": 553.4,
-          "sessions": 0,
-          "highest_multiplier": {
-            "multiplier": 47.175,
-            "game": "Krampus",
-            "game_identifier": null,
-            "wagered": 4,
-            "payout": 188.7
-          }
-        },
-        {
-          "username": "liq543",
-          "user_id": "0df0959d-7648-41f4-bccc-349021c9d165",
-          "weighted_wagered": 299.6696653066996,
-          "sessions": 0,
-          "highest_multiplier": {
-            "multiplier": 79.65,
-            "game": "Sugar Megarush",
-            "game_identifier": null,
-            "wagered": 0.4206113586,
-            "payout": 33.50169471249
-          }
-        },
-        {
-          "username": "flipthemax",
-          "user_id": "112a0867-5dce-4cb8-ab0f-7efd0f63cf20",
-          "weighted_wagered": 50.492327717151,
-          "sessions": 0,
-          "highest_multiplier": {
-            "multiplier": 3.9,
-            "game": "Mines",
-            "game_identifier": null,
-            "wagered": 1.8099459799059998,
-            "payout": 7.058789321633399
-          }
-        },
-        {
-          "username": "Alxxwilson",
-          "user_id": "7f921117-01a7-4d12-9605-3e33f03c14de",
-          "weighted_wagered": 42.59264567135101,
-          "sessions": 0,
-          "highest_multiplier": {
-            "multiplier": 63.85000000000001,
-            "game": "PerryTale",
-            "game_identifier": null,
-            "wagered": 0.10457625700499999,
-            "payout": 6.67719400976925
-          }
-        },
-        {
-          "username": "Deevo911",
-          "user_id": "07852a83-5a70-4962-ad67-45d91c7b7043",
-          "weighted_wagered": 21.587373319309297,
-          "sessions": 0,
-          "highest_multiplier": {
-            "multiplier": 48,
-            "game": "Keno",
-            "game_identifier": null,
-            "wagered": 0.02789215498,
-            "payout": 1.33882343904
-          }
-        },
-        {
-          "username": "kariovexx01",
-          "user_id": "344edad6-4f4d-4828-9817-230c1da6bd96",
-          "weighted_wagered": 5.0059999999999985,
-          "sessions": 0,
-          "highest_multiplier": {
-            "multiplier": 4.9,
-            "game": "Mystic Wilds",
-            "game_identifier": null,
-            "wagered": 0.01,
-            "payout": 0.049
-          }
-        },
-        {
-          "username": "lassiXfliptheS",
-          "user_id": "61a6de4d-693c-4df2-a4e6-efff82b2fcdf",
-          "weighted_wagered": 3.46,
-          "sessions": 0,
-          "highest_multiplier": {
-            "multiplier": 0,
-            "game": "Mines",
-            "game_identifier": null,
-            "wagered": 3.46,
-            "payout": 0
-          }
-        },
-        {
-          "username": "Flipmeover",
-          "user_id": "f6b590d8-3683-4922-90cd-71dc0c51a08d",
-          "weighted_wagered": 3.3851728334086952,
-          "sessions": 0,
-          "highest_multiplier": {
-            "multiplier": 50,
-            "game": "Limbo",
-            "game_identifier": null,
-            "wagered": 0.04080768222724565,
-            "payout": 2.0403841113622825
-          }
-        },
-        {
-          "username": "fliptherinser",
-          "user_id": "e643d3f9-204b-4d79-ac32-e49b863d1893",
-          "weighted_wagered": 2.7899999999999987,
-          "sessions": 0,
-          "highest_multiplier": {
-            "multiplier": 8,
-            "game": "Cash The Gold",
-            "game_identifier": null,
-            "wagered": 0.1,
-            "payout": 0.8
-          }
-        },
-        {
-          "username": "SwitchAlbania",
-          "user_id": "e5691104-b300-48ea-bf6b-bde10bea2c79",
-          "weighted_wagered": 1.376,
-          "sessions": 0,
-          "highest_multiplier": {
-            "multiplier": 7.182751488095238,
-            "game": "Hilo",
-            "game_identifier": null,
-            "wagered": 0.625,
-            "payout": 4.489219680059524
-          }
-        },
-        {
-          "username": "WhiteRabbit420",
-          "user_id": "8ec037ae-a2b4-4266-8239-c31d9c95ef04",
-          "weighted_wagered": 0.7050000000000005,
-          "sessions": 0,
-          "highest_multiplier": {
-            "multiplier": 5.666666666666667,
-            "game": "Blackjack",
-            "game_identifier": null,
-            "wagered": 0.06,
-            "payout": 0.34
-          }
-        },
-        {
-          "username": "WCDegen",
-          "user_id": "fb2475ce-e59f-4fd1-8edb-17b3e743423e",
-          "weighted_wagered": 0.251358307875,
-          "sessions": 0,
-          "highest_multiplier": {
-            "multiplier": 0,
-            "game": "Roulette",
-            "game_identifier": null,
-            "wagered": 0.021012302703,
-            "payout": 0
-          }
-        },
-        {
-          "username": "Ezeesq96",
-          "user_id": "bd20777e-c782-4ab8-92c7-da5c25eb191c",
-          "weighted_wagered": 0.12362761750000004,
-          "sessions": 0,
-          "highest_multiplier": {
-            "multiplier": 4,
-            "game": "Big Bass Halloween Splash 1000",
-            "game_identifier": null,
-            "wagered": 0.0019000549999999999,
-            "payout": 0.0076002199999999995
-          }
-        },
-        {
-          "username": "TMandame",
-          "user_id": "0097beeb-d32b-4788-b48a-7d87400bcf59",
-          "weighted_wagered": 0.018282333333414166,
-          "sessions": 0,
-          "highest_multiplier": {
-            "multiplier": 0,
-            "game": "Wheel",
-            "game_identifier": null,
-            "wagered": 0.18282333333414166,
-            "payout": 0
-          }
-        },
-        {
-          "username": "ohmyramm",
-          "user_id": "b2e58746-e262-46fd-9de4-3c85af75daf7",
-          "weighted_wagered": 0.0090629280924,
-          "sessions": 0,
-          "highest_multiplier": {
-            "multiplier": 0,
-            "game": "Keno",
-            "game_identifier": null,
-            "wagered": 0.090629280924,
-            "payout": 0
-          }
-        }
-      ]
+      "total_wager_data": [],
+      "weighted_wager_data": []
     }
   }
 }
