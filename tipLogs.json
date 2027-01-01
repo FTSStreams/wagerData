@@ -1,11 +1,31 @@
 {
   "data_type": "tip_logs",
-  "last_updated": "2027-01-01T00:44:14.320319+00:00",
-  "last_updated_timestamp": 1798764254,
-  "total_tips": 5747,
+  "last_updated": "2027-01-01T00:54:14.264251+00:00",
+  "last_updated_timestamp": 1798764854,
+  "total_tips": 5749,
   "source_table": "manualtips",
   "used_fallback_query": false,
   "tips": [
+    {
+      "user_id": "3eef6ec4-55e2-4325-9290-11104b59c924",
+      "username": "wwMww",
+      "amount": 1.0,
+      "tip_type": "milestone",
+      "month": 1,
+      "year": 2027,
+      "period_key": "2027-01",
+      "tipped_at": "2027-01-01T00:46:12.367787"
+    },
+    {
+      "user_id": "3eef6ec4-55e2-4325-9290-11104b59c924",
+      "username": "wwMww",
+      "amount": 1.0,
+      "tip_type": "milestone",
+      "month": 1,
+      "year": 2027,
+      "period_key": "2027-01",
+      "tipped_at": "2027-01-01T00:45:41.342577"
+    },
     {
       "user_id": "3eef6ec4-55e2-4325-9290-11104b59c924",
       "username": "wwMww",
