@@ -1,11 +1,41 @@
 {
   "data_type": "tip_logs",
-  "last_updated": "2027-01-01T00:14:14.593969+00:00",
-  "last_updated_timestamp": 1798762454,
-  "total_tips": 5740,
+  "last_updated": "2027-01-01T00:24:14.178405+00:00",
+  "last_updated_timestamp": 1798763054,
+  "total_tips": 5743,
   "source_table": "manualtips",
   "used_fallback_query": false,
   "tips": [
+    {
+      "user_id": "84bcbd5b-a80a-49b0-9dbb-030bfeb0f52a",
+      "username": "Keno8",
+      "amount": 10.0,
+      "tip_type": "weekly_multiplier",
+      "month": 1,
+      "year": 2027,
+      "period_key": "2027-01",
+      "tipped_at": "2027-01-01T00:19:44.435518"
+    },
+    {
+      "user_id": "5b5101c6-5fac-4945-9818-9edce46057a3",
+      "username": "jonnyb12345",
+      "amount": 15.0,
+      "tip_type": "weekly_multiplier",
+      "month": 1,
+      "year": 2027,
+      "period_key": "2027-01",
+      "tipped_at": "2027-01-01T00:19:13.639067"
+    },
+    {
+      "user_id": "3eef6ec4-55e2-4325-9290-11104b59c924",
+      "username": "wwMww",
+      "amount": 25.0,
+      "tip_type": "weekly_multiplier",
+      "month": 1,
+      "year": 2027,
+      "period_key": "2027-01",
+      "tipped_at": "2027-01-01T00:18:42.866897"
+    },
     {
       "user_id": "3eef6ec4-55e2-4325-9290-11104b59c924",
       "username": "wwMww",
