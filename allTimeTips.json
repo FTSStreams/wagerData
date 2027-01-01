@@ -1,14 +1,14 @@
 {
   "data_type": "all_time_tips",
-  "last_updated": "2027-01-01T19:11:56.142721+00:00",
-  "last_updated_timestamp": 1798830716,
+  "last_updated": "2027-01-01T19:21:56.451103+00:00",
+  "last_updated_timestamp": 1798831316,
   "summary": {
-    "total_tips_sent": 5772,
-    "total_amount_sent": 128876.34999999999,
+    "total_tips_sent": 5773,
+    "total_amount_sent": 128877.34999999999,
     "by_type": {
       "milestone": {
-        "total_amount": 32734.2,
-        "tip_count": 4458
+        "total_amount": 32735.2,
+        "tip_count": 4459
       },
       "monthly_leaderboard": {
         "total_amount": 32810.0,
@@ -148,8 +148,8 @@
     {
       "user_id": "68465667-21bf-4cd7-b674-dce075b60755",
       "username": "Laztheraz",
-      "total_received": 1509.3,
-      "total_tips": 299
+      "total_received": 1510.3,
+      "total_tips": 300
     },
     {
       "user_id": "2077ccc2-5abc-46a2-9b04-4a0eb04aea3b",
@@ -806,10 +806,10 @@
       "username": "Laztheraz",
       "tips_by_type": {
         "milestone": {
-          "amount": 809.3,
-          "count": 279,
+          "amount": 810.3,
+          "count": 280,
           "first_tip": "2025-05-04T22:21:44.901915",
-          "latest_tip": "2027-01-01T18:23:54.127379"
+          "latest_tip": "2027-01-01T19:13:23.318544"
         },
         "monthly_leaderboard": {
           "amount": 475.0,
@@ -836,7 +836,7 @@
           "latest_tip": "2025-08-13T00:42:24.849547"
         }
       },
-      "total_received": 1509.3
+      "total_received": 1510.3
     },
     {
       "user_id": "2077ccc2-5abc-46a2-9b04-4a0eb04aea3b",
@@ -2438,6 +2438,16 @@
       "period_key": "2027-01"
     },
     {
+      "user_id": "68465667-21bf-4cd7-b674-dce075b60755",
+      "username": "Laztheraz",
+      "tip_type": "milestone",
+      "month": 1,
+      "year": 2027,
+      "amount": 3.0,
+      "count": 3,
+      "period_key": "2027-01"
+    },
+    {
       "user_id": "3eef6ec4-55e2-4325-9290-11104b59c924",
       "username": "wwMww",
       "tip_type": "check_in",
@@ -2445,16 +2455,6 @@
       "year": 2027,
       "amount": 2.12,
       "count": 1,
-      "period_key": "2027-01"
-    },
-    {
-      "user_id": "68465667-21bf-4cd7-b674-dce075b60755",
-      "username": "Laztheraz",
-      "tip_type": "milestone",
-      "month": 1,
-      "year": 2027,
-      "amount": 2.0,
-      "count": 2,
       "period_key": "2027-01"
     },
     {
