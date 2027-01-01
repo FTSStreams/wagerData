@@ -6,37 +6,37 @@
     "start_timestamp": 1798761600,
     "end_timestamp": 1799366399
   },
-  "last_updated": "2027-01-01T08:34:14.241931+00:00",
-  "last_updated_timestamp": 1798792454,
+  "last_updated": "2027-01-01T08:44:14.400483+00:00",
+  "last_updated_timestamp": 1798793054,
   "entries": [
     {
       "rank": 1,
+      "username": "wwMww",
+      "multiplier": 500,
+      "game": "Keno",
+      "game_identifier": null,
+      "wagered": 0.16,
+      "payout": 80,
+      "prize": 25
+    },
+    {
+      "rank": 2,
       "username": "Meepflips",
       "multiplier": 20,
       "game": "Keno",
       "game_identifier": null,
       "wagered": 0.42,
       "payout": 8.4,
-      "prize": 25
+      "prize": 15
     },
     {
-      "rank": 2,
+      "rank": 3,
       "username": "SwitchAlbania",
       "multiplier": 15.104375,
       "game": "Hilo",
       "game_identifier": null,
       "wagered": 0.625,
       "payout": 9.440234375,
-      "prize": 15
-    },
-    {
-      "rank": 3,
-      "username": "slicksloth97",
-      "multiplier": 0.16666666666666669,
-      "game": "Densho",
-      "game_identifier": null,
-      "wagered": 0.83042109264,
-      "payout": 0.13840351544,
       "prize": 10
     }
   ]
